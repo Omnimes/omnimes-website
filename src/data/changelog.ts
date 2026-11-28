@@ -28,6 +28,17 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.3.1",
+      date: "2026-11-28",
+      entries: [
+        {
+          category: "fixed",
+          scope: "Monitoring, Planogram i Hala 3D: bez zarchiwizowanych statusów na kafelkach",
+          body: "Status albo podstatus przeniesiony do archiwum znika z kafelków maszyny w Monitoringu, na Planogramie i w Hali 3D. Wcześniej po zmianie konfiguracji statusów kafelek mógł dalej pokazywać archiwalny podstatus z ostatnią zapisaną wartością.",
+        },
+      ],
+    },
+    {
       version: "5.3.0",
       name: "OmniMES 5.3",
       date: "2026-11-27",
@@ -1314,6 +1325,17 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.3.1",
+      date: "2026-11-28",
+      entries: [
+        {
+          category: "fixed",
+          scope: "Monitoring, Planogram and 3D Hall: no archived statuses on tiles",
+          body: "A status or sub-status moved to the archive no longer appears on machine tiles in Monitoring, the Planogram and the 3D Hall. Before, after the status configuration changed, a tile could still show an archived sub-status with its last stored value.",
+        },
+      ],
+    },
     {
       version: "5.3.0",
       name: "OmniMES 5.3",
