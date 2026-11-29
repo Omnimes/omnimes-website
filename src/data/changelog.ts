@@ -28,6 +28,32 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.3.2",
+      date: "2026-11-29",
+      entries: [
+        {
+          category: "fixed",
+          scope: "OmniEnergy: alarmy odchylenia WEE i CUSUM EnPI znowu się otwierają",
+          body: "W wersjach 5.3.x reguła alarmu „CUSUM EnPI (skumulowane odchylenie)” kończyła się błędem przy każdej ocenie, a „Odchylenie WEE od linii bazowej” — zawsze, gdy warunek był spełniony: „Sprawdź teraz” pokazywało błąd obliczenia, a alarm nigdy się nie otwierał. Teraz obie reguły liczą wynik poprawnie i otwierają alarm, gdy warunek jest spełniony.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy → Nośniki i emisje: widać ustawienia roku i współczynniki emisji CO2",
+          body: "Karta „Ustawienia roku sprawozdawczego” pokazuje zapisane wartości, a tabela „Współczynniki emisji CO2” zapisane współczynniki, które można edytować i usuwać. Wcześniej obie były puste, a ponowne „Zapisz ustawienia roku” kończyło się błędem. Raport ESRS E1 korzystał z zapisanych danych także przed poprawką.",
+        },
+        {
+          category: "fixed",
+          scope: "Aktualizacja: zatrzymanie API i kopia baz tylko przy nowych migracjach",
+          body: "Polecenie `omnimes update` (`aktualizuj.sh`, `aktualizuj.ps1`) przy każdej aktualizacji zgłaszało migracje bazy, także gdy baza się nie zmieniała. Zatrzymywało więc API na czas kopii baz, a `omnimes rollback` odtwarzał potem bazy z tej kopii i tracił dane zapisane po aktualizacji. Teraz krok migracji liczy tylko migracje, których jeszcze nie wykonano: aktualizacja bez migracji nie zatrzymuje API, a wycofanie nie odtwarza baz bez potrzeby.",
+        },
+        {
+          category: "fixed",
+          scope: "Nowa instalacja: więcej pamięci dla Redasha",
+          body: "Czysta instalacja na serwerze z 16 GB RAM mogła zakończyć się wynikiem `WYNIK INSTALACJI: BLAD`, bo system zatrzymywał procesy Redasha, którym brakowało pamięci w limicie 512 MB. Paczka instalki ustawia teraz 1 GB dla serwera i workerów Redasha oraz 512 MB dla schedulera. Dotyczy nowych instalacji z paczki.",
+        },
+      ],
+    },
+    {
       version: "5.3.1",
       date: "2026-11-28",
       entries: [
@@ -1325,6 +1351,32 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.3.2",
+      date: "2026-11-29",
+      entries: [
+        {
+          category: "fixed",
+          scope: "OmniEnergy: EnPI deviation and EnPI CUSUM alarms open again",
+          body: "In 5.3.x the “EnPI CUSUM (cumulative deviation)” alarm rule failed on every evaluation, and “EnPI deviation from baseline” failed whenever its condition was met: “Check now” showed a calculation error and the alarm never opened. Both rules now calculate correctly and open an alarm when the condition is met.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy → Energy carriers and emissions: reporting year settings and CO2 emission factors are visible",
+          body: "The “Reporting year settings” card shows the saved values, and the “CO2 emission factors” table lists the saved factors, which you can edit and delete. Before, both were empty and saving the year settings again ended with an error. The ESRS E1 report used the saved data also before this fix.",
+        },
+        {
+          category: "fixed",
+          scope: "Update: API stop and database backup only when there are new migrations",
+          body: "`omnimes update` (`aktualizuj.sh`, `aktualizuj.ps1`) reported database migrations on every update, even when the database did not change. It therefore stopped the API for the database backup, and `omnimes rollback` then restored the databases from that backup, losing data saved after the update. The migration step now counts only migrations that have not been applied: an update without migrations does not stop the API, and a rollback does not restore databases needlessly.",
+        },
+        {
+          category: "fixed",
+          scope: "New installation: more memory for Redash",
+          body: "A clean installation on a server with 16 GB RAM could end with `WYNIK INSTALACJI: BLAD`, because the system stopped Redash processes that ran out of memory within the 512 MB limit. The installation package now sets 1 GB for the Redash server and workers and 512 MB for the scheduler. Applies to new installations from the package.",
+        },
+      ],
+    },
     {
       version: "5.3.1",
       date: "2026-11-28",
