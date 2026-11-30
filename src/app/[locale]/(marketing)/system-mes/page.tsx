@@ -467,7 +467,9 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                         <p className="mb-2 font-mono text-xs uppercase tracking-wider text-[#7c3aed] dark:text-[#c4a7ff]">
                           {c.tag}
                         </p>
-                        <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">{c.name}</h3>
+                        <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">
+                          {c.name}
+                        </h3>
                         <p className="mb-4 text-gray-600 dark:text-purple-100/75">{c.body}</p>
                         <Link
                           href={c.href}
