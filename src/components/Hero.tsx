@@ -39,21 +39,13 @@ export const Hero = () => {
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#05060f]/40 sm:hidden" />
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 py-8 sm:grid-cols-3 sm:gap-12 sm:px-8 sm:py-12">
-        {/* LEWA STRONA – DUŻE LOGO I ANIMACJA */}
+        {/* LEWA STRONA – ANIMACJA. BO-1557: bez dużego napisu „omnimes” (logo jest w nagłówku) */}
         <div className="flex flex-col gap-6 sm:col-span-2 sm:gap-8">
-          <Image
-            src="/images/hero/omnimes-wordmark.svg"
-            alt="OmniMES"
-            width={2595}
-            height={510}
-            unoptimized
-            className="h-auto w-full drop-shadow-[0_0_28px_rgba(47,155,255,0.55)]"
-          />
           <HeroFactory />
         </div>
 
-        {/* PRAWA STRONA – TEKST */}
-        <div className="text-left">
+        {/* PRAWA STRONA – TEKST. BO-1557: na telefonie tekst i przyciski przed animacją */}
+        <div className="order-first text-left sm:order-none">
           <h1 className="text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl">
             {/* BO-1553: fraza „system MES” w nagłówku H1 strony głównej */}
             <span className="mb-3 block text-sm font-semibold uppercase tracking-widest text-[#c4a7ff] md:text-base">
@@ -67,8 +59,50 @@ export const Hero = () => {
 
           <p className="mt-6 text-xl leading-8 text-gray-200">{t("heroSubtitle")}</p>
 
+          {/* BO-1557: główny przycisk „Umów prezentację”, chmura jako drugi, demo jako link */}
+          <div className="mt-8 flex max-w-sm flex-col gap-3">
+            <Link
+              href="/contact"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg shadow-fuchsia-600/30 transition duration-300 hover:shadow-xl hover:shadow-fuchsia-600/40 hover:brightness-110"
+              aria-label={t("bookDemoAria")}
+            >
+              {t("bookDemo")}
+            </Link>
+            <Link
+              href="https://cloud.omnimes.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10"
+              aria-label={t("contactSalesAria")}
+              title={t("contactSales")}
+            >
+              {t("contactSales")}
+              <svg
+                className="size-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                />
+              </svg>
+            </Link>
+          </div>
+          <Link
+            href="/demo"
+            className="mt-3 inline-block text-sm font-semibold text-gray-300 underline-offset-4 hover:text-white hover:underline"
+            aria-label={t("tryDemoAria")}
+          >
+            {t("tryDemoLink")} →
+          </Link>
+
           {/* Features List */}
-          <div className="mt-6 space-y-3">
+          <div className="mt-8 space-y-3">
             {features.map((feature) => (
               <div key={feature} className="flex items-start gap-3">
                 <svg
@@ -85,53 +119,6 @@ export const Hero = () => {
                 <span className="text-base text-gray-100">{t(feature)}</span>
               </div>
             ))}
-          </div>
-
-          <div className="mt-8 max-w-sm">
-            {/* Przyciski w pionie, tej samej szerokości, z separatorem "lub" pomiędzy */}
-            <div className="flex flex-col gap-3">
-              <Link
-                href="https://cloud.omnimes.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-6 py-3 text-base font-semibold text-white shadow-lg shadow-fuchsia-600/30 transition duration-300 hover:shadow-xl hover:shadow-fuchsia-600/40 hover:brightness-110"
-                aria-label={t("contactSalesAria")}
-                title={t("contactSales")}
-              >
-                {t("contactSales")}
-                <svg className="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                  />
-                </svg>
-              </Link>
-
-              <span className="flex items-center gap-3 text-sm font-medium text-gray-400">
-                <span aria-hidden="true" className="h-px flex-1 bg-white/15" />
-                {t("or")}
-                <span aria-hidden="true" className="h-px flex-1 bg-white/15" />
-              </span>
-
-              <Link
-                href="/demo"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-6 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10"
-                aria-label={t("tryDemoAria")}
-                title={t("tryDemo")}
-              >
-                {t("tryDemo")}
-                <svg className="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M13 7l5 5m0 0l-5 5m5-5H6"
-                  />
-                </svg>
-              </Link>
-            </div>
           </div>
         </div>
       </div>

@@ -5,21 +5,17 @@ import { load } from "outstatic/server"
 
 import { DowntimeCost } from "@/components/DowntimeCost"
 import { EcosystemFlow } from "@/components/EcosystemFlow"
-import { Feature } from "@/components/Feature"
 import { Hero } from "@/components/Hero"
 import HomeBelowFold from "@/components/HomeBelowFold"
 import { HomeFaq } from "@/components/HomeFaq"
-import { InfoEnergyData } from "@/components/InfoEnergyData"
-import { InfoOmniCloud } from "@/components/InfoOmniCloud"
 import { McpSpotlight } from "@/components/McpSpotlight"
 import { OmniProductsShowcase } from "@/components/OmniProductsShowcase"
 import { PromoVideo } from "@/components/PromoVideo"
 import { Roi } from "@/components/Roi"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
-import { TechTrust } from "@/components/TechTrust"
 import { Timeline } from "@/components/Timeline"
+import { TrustedBy } from "@/components/TrustedBy"
 import { WhatIsOmnimes } from "@/components/WhatIsOmnimes"
-import { WhatsNew } from "@/components/WhatsNew"
 import { genPageMetadata } from "@/app/seo"
 
 async function getData(locale: string) {
@@ -47,7 +43,7 @@ async function getData(locale: string) {
       "description",
     ])
     .sort({ publishedAt: -1 })
-    .limit(5)
+    .limit(3)
     .toArray()
 
   return {
@@ -77,7 +73,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <Hero />
-      <div className="home-section">
+      {/* BO-1557: loga klientów i liczby zaraz pod hero (wcześniej przy 88% długości strony) */}
+      <div className="pt-12 sm:pt-16">
+        <TrustedBy />
+      </div>
+      {/* BO-1557: px-3 na telefonie — razem z kontenerem 16 px marginesu */}
+      <div className="home-section px-3 sm:px-0">
         <PromoVideo />
       </div>
       <div className="home-section">
@@ -85,33 +86,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </div>
       {/* BO-1439: kolejność pod sprzedaż — co to jest i co daje, ile kosztują straty,
           co nowego, potem technika dla IT, zwrot z inwestycji i pytania.
-          BO-1444: każda sekcja w .home-section — jeden, równy odstęp między sekcjami */}
-      <div className="home-section">
+          BO-1444: każda sekcja w .home-section — jeden, równy odstęp między sekcjami.
+          BO-1557: strona krótsza o ok. 30% — zdjęte sekcje z treścią na podstronach: lista modułów
+          (Feature → /system-mes), energia szczegółowo (InfoEnergyData → /omnienergy), „Co nowego”
+          (WhatsNew → /lista-zmian) i druga sekcja o chmurze (InfoOmniCloud; zostaje „Chmura czy
+          własny serwer” z kartą OmniCloud) oraz sekcja dla IT (TechTrust — do przeniesienia na
+          /system-mes). Komponenty zostają w repo. */}
+      <div className="home-section px-3 sm:px-0">
         <WhatIsOmnimes />
       </div>
       <div className="home-section">
         <OmniProductsShowcase />
       </div>
       <div className="home-section">
-        <Feature />
-      </div>
-      <div className="home-section">
         <DowntimeCost />
       </div>
       <div className="home-section">
-        <WhatsNew />
-      </div>
-      <div className="home-section">
         <McpSpotlight />
-      </div>
-      <div className="home-section">
-        <InfoEnergyData />
-      </div>
-      <div className="home-section">
-        <TechTrust />
-      </div>
-      <div className="home-section">
-        <InfoOmniCloud />
       </div>
       <div className="home-section">
         <Roi />

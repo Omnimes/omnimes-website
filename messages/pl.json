@@ -769,7 +769,7 @@
     "animationNote": "Animacja poglądowa, dane przykładowe",
     "chipStop": "Postój",
     "chipUnit": "szt.",
-    "contactSalesAria": "Skorzystaj z wersji chmurowej na platformie Omnicloud",
+    "contactSalesAria": "Uruchom OmniMES w chmurze na platformie OmniCloud",
     "learnMore": "Dowiedz się więcej",
     "learnMoreAria": "Dowiedz się więcej o funkcjach platformy Omnicloud",
     "newPlatformBadge": "🎉 Nowa platforma chmurowa już dostępna!",
@@ -786,7 +786,10 @@
     "fullscreen": "Pełny ekran",
     "exitFullscreen": "Zamknij pełny ekran",
     "pause": "Zatrzymaj animację",
-    "play": "Wznów animację"
+    "play": "Wznów animację",
+    "bookDemo": "Umów prezentację (30 min)",
+    "bookDemoAria": "Umów 30-minutową prezentację OmniMES – formularz kontaktowy",
+    "tryDemoLink": "albo zobacz wersję demo"
   },
   "Benefits": {
     "title": "Co zmienia się w zakładzie po wdrożeniu OmniMES",
@@ -830,9 +833,9 @@
       "title": "Chmura czy własny serwer: wybierz, jak uruchomić system",
       "subtitle": "W chmurze zaczynasz w kilka minut. Na własnym serwerze dane zostają u Ciebie, nawet bez dostępu do internetu.",
       "cloud": {
-        "management": "OmniMES w modelu SaaS",
+        "management": "Konto na cloud.omnimes.com: wybierasz plan i system działa w 5–10 minut",
         "saas": "Serwerem, kopiami i aktualizacjami zajmujemy się my",
-        "installation": "Start w 5–10 minut",
+        "installation": "Każda instancja z własnym certyfikatem",
         "system": "Aktualizacje z kopią i powrotem do poprzedniej wersji"
       },
       "premise": {
@@ -1007,7 +1010,8 @@
     "descriptionCard3": "kWh i koszt na sztukę, alarmy odchyleń od linii bazowej i emisje CO2 do raportu ESRS — bez arkuszy kalkulacyjnych i ręcznych odczytów.",
     "title4": "Dział IT",
     "descriptionCard4": "Chmura albo własny serwer, aktualizacja z automatycznym wycofaniem, szyfrowane kopie, dziennik zdarzeń i uprawnienia przygotowane pod CRA.",
-    "gateways": "Poznaj nasze bramki komunikacyjne"
+    "gateways": "Poznaj nasze bramki komunikacyjne",
+    "systemMesLink": "Zobacz, jak działa system MES"
   },
   "EnergyInfo": {
     "smallSubtitle": "OmniEnergy w OmniMES",
@@ -1199,23 +1203,23 @@
     "step4": "Krok 4",
     "step5": "Krok 5",
     "title1": "Zaczynamy od rozmowy o Twojej produkcji",
-    "title2": "Poznaj kluczowe wskazówki do optymalizacji produkcji w swojej fabryce.",
-    "title3": "Zdigitalizuj swoją produkcję już dziś, z korzyścią dla efektywności i konkurencyjności Twojej fabryki.",
-    "title4": "Optymalizacja cyfrowa Twojej produkcji bez dodatkowych kosztów",
-    "title5": "Zapewniamy pełne wsparcie oraz niezbędną wiedzę do pełnego wykorzystania potencjału naszego systemu",
-    "subtitle1": "Skontaktuj się z nami",
-    "subtitle2": "Innowacyjny audyt produkcji",
-    "subtitle3": "Rozwiązanie dla Twoich potrzeb",
-    "subtitle4": "Wycena i darmowe wdrożenie systemu",
-    "subtitle5": "Pełne wsparcie i darmowe szkolenie",
-    "description1": "Zainicjuj proces, dzwoniąc do nas, abyśmy mogli poznać Twoje potrzeby i zaplanować pierwszy krok w transformacji Twojej fabryki.",
-    "description2": "Nasi eksperci przyjeżdżają do Twojej fabryki, przeprowadzając kompleksowy audyt produkcji. W zaledwie kilka dni otrzymasz szczegółowe wyniki, zawierające rekomendacje i potencjalne obszary optymalizacji, umożliwiając Ci szybką ścieżkę do doskonałości w produkcji.",
-    "description3": "Bez względu na to, czy Twoja obecna infrastruktura spełnia warunki potrzebne do wdrożenia MESa, czy też wymaga pewnych dostosowań. Nasza firma zapewnia pełne wsparcie, pomagając dostosować Twoją produkcję do nowoczesnych standardów. Od doboru odpowiednich komponentów po udzielanie technicznego doradztwa, skoncentrujemy się na zmodernizowaniu Twojej fabryki.",
-    "description4": "Jeśli Twoja fabryka jest gotowa do wdrożenia MESa, przystąpimy do indywidualnej wyceny usługi. Nasza oferta uwzględni wszystkie niezbędne elementy, zapewniając Ci transparentność i klarowność co do kosztów. Bez względu na to, czy potrzebujesz podstawowego wdrożenia czy pełnego pakietu dostosowawczego, dostosujemy się do Twoich potrzeb.",
-    "description5": "Zapewniamy bezpłatne szkolenie dla Twojego zespołu, aby wszyscy pracownicy mogli efektywnie korzystać z nowego systemu. Nasza współpraca się nie kończy - pomagamy i aktualizujemy system przez cały okres Twojego abonamentu, zapewniając Ci stały rozwój i doskonałość produkcyjną.",
+    "title2": "Sprawdzasz OmniMES na własnych danych",
+    "title3": "Wiesz, ile to kosztuje i ile potrwa",
+    "title4": "Uruchamiamy system na hali i uczymy zespół",
+    "title5": "System rośnie razem z zakładem",
+    "subtitle1": "Rozmowa i analiza potrzeb",
+    "subtitle2": "Pilotaż na kilku maszynach",
+    "subtitle3": "Wycena i plan wdrożenia",
+    "subtitle4": "Wdrożenie i szkolenie",
+    "subtitle5": "Rozwój",
+    "description1": "Na spotkaniu albo rozmowie online poznajemy Twoje maszyny, procesy i cele: co chcesz mierzyć, gdzie tracisz czas i energię oraz z jakimi systemami (ERP, SCADA) OmniMES ma się połączyć.",
+    "description2": "Podłączamy kilka wybranych maszyn albo liczników energii i uruchamiamy monitoring. Po kilku tygodniach widzisz rzeczywiste przestoje, OEE i zużycie energii i oceniasz, czy system odpowiada na potrzeby zakładu.",
+    "description3": "Na podstawie analizy i wyników pilotażu przygotowujemy wycenę: licencje, sprzęt (bramki komunikacyjne, liczniki), prace wdrożeniowe i szkolenia. Do tego harmonogram, kolejność hal i linii oraz zakres integracji z ERP.",
+    "description4": "Podłączamy maszyny, konfigurujemy pulpity, raporty i alarmy, a potem szkolimy operatorów, brygadzistów, dział utrzymania ruchu i kierownictwo – każdą grupę z tego, czego używa na co dzień.",
+    "description5": "Po uruchomieniu dodajemy kolejne maszyny, moduły (OmniEnergy, utrzymanie ruchu, zlecenia z ERP) i raporty. Klienci z ważną licencją dostają nowe wersje OmniMES, a nasze wsparcie techniczne zostaje z Tobą.",
     "text": "Z nami to proste",
     "textHeading": "Od pierwszego telefonu do działającego systemu w pięciu krokach",
-    "textDesc": "Rozmowa, audyt produkcji, dobór rozwiązania, wycena i szkolenie: prowadzimy Cię przez każdy etap.",
+    "textDesc": "Rozmowa, pilotaż, wycena, wdrożenie ze szkoleniem i dalszy rozwój: prowadzimy Cię przez każdy etap.",
     "dontKnowWhereToStart": "Nie wiesz od czego zaczać",
     "contact": "Skontaktuj się",
     "buttonAria": "Przejdź do strony z formularzem kontaktowym"
@@ -2405,7 +2409,11 @@
   "TrustedBy": {
     "heading": "Zaufali nam",
     "aria": "Loga firm korzystających z OmniMES",
-    "cta": "Zobacz nasze wdrożenia"
+    "cta": "Zobacz nasze wdrożenia",
+    "stat1Value": "20+",
+    "stat1Label": "lat w automatyce przemysłowej",
+    "stat2Value": "3",
+    "stat2Label": "wypalarki w CHP Group z kosztem prądu i sprężonego powietrza na każdą maszynę"
   },
   "About": {
     "eyebrow": "O nas",

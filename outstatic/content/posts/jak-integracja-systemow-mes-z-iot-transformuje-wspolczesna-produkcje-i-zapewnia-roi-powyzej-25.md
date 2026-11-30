@@ -145,7 +145,7 @@ Zespół ekspertów przeprowadzi efektywną implementację systemu, dostosowaną
 
 1. **Analiza potrzeb klienta**: Precyzyjne identyfikowanie tego, co należy zmienić, dostosować lub ulepszyć, aby implementacja systemu była jak najbardziej efektywna.
 2. **Przygotowanie infrastruktury**: Kompleksowe przygotowanie infrastruktury fabryki, zapewniając niezbędne środki do efektywnej implementacji rozwiązań cyfrowych.
-3. **Szkolenie zespołu**: Zapewniamy bezpłatne szkolenia dla zespołu, aby wszyscy pracownicy mogli efektywnie korzystać z nowego systemu.
+3. **Szkolenie zespołu**: Szkolimy zespół tak, aby wszyscy pracownicy mogli efektywnie korzystać z nowego systemu.
 
 ### Rezultaty biznesowe
 

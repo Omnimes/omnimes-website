@@ -50,7 +50,18 @@ export const TrustedBy = () => {
           ))}
         </ul>
       </div>
-      <div className="mt-8 text-center">
+      {/* BO-1557: liczby pod logami, zaraz pod hero */}
+      <dl className="mx-auto mt-8 grid max-w-3xl gap-4 px-4 sm:grid-cols-2">
+        {(["stat1", "stat2"] as const).map((k) => (
+          <div key={k} className="flex items-baseline gap-3">
+            <dt className="bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] bg-clip-text text-3xl font-bold text-transparent">
+              {t(`${k}Value`)}
+            </dt>
+            <dd className="text-sm text-gray-700 dark:text-gray-300">{t(`${k}Label`)}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="mt-6 text-center">
         <Link
           href="/implementation"
           className="text-primary-500 hover:text-primary-600 inline-flex items-center gap-2 text-base font-semibold"

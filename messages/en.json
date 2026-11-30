@@ -768,7 +768,7 @@
     "animationNote": "Illustrative animation, sample data",
     "chipStop": "Downtime",
     "chipUnit": "unit",
-    "contactSalesAria": "Use cloud version on Omnicloud platform",
+    "contactSalesAria": "Run OmniMES in the cloud on the OmniCloud platform",
     "learnMore": "Learn More",
     "learnMoreAria": "Learn more about Omnicloud platform features",
     "newPlatformBadge": "🎉 New cloud platform now available!",
@@ -785,7 +785,10 @@
     "fullscreen": "Full screen",
     "exitFullscreen": "Exit full screen",
     "pause": "Pause animation",
-    "play": "Resume animation"
+    "play": "Resume animation",
+    "bookDemo": "Book a presentation (30 min)",
+    "bookDemoAria": "Book a 30-minute OmniMES presentation – contact form",
+    "tryDemoLink": "or see the demo"
   },
   "Benefits": {
     "title": "What changes in the plant after deploying OmniMES",
@@ -829,9 +832,9 @@
       "title": "Cloud or your own server: choose how to run the system",
       "subtitle": "In the cloud you start in minutes. On your own server data stays with you, even without internet access.",
       "cloud": {
-        "management": "OmniMES as SaaS",
+        "management": "Account on cloud.omnimes.com: pick a plan and the system runs in 5–10 minutes",
         "saas": "We take care of the server, backups and updates",
-        "installation": "Up and running in 5–10 minutes",
+        "installation": "Every instance has its own certificate",
         "system": "Updates with a backup and rollback to the previous version"
       },
       "premise": {
@@ -1006,7 +1009,8 @@
     "descriptionCard3": "kWh and cost per piece, alarms on deviations from the baseline and CO2 emissions for ESRS reporting — without spreadsheets and manual readings.",
     "title4": "IT department",
     "descriptionCard4": "Cloud or your own server, updates with automatic rollback, encrypted backups, an event log and permissions prepared for the CRA.",
-    "gateways": "See our communication gateways"
+    "gateways": "See our communication gateways",
+    "systemMesLink": "See how an MES system works"
   },
   "EnergyInfo": {
     "smallSubtitle": "OmniEnergy in OmniMES",
@@ -1198,23 +1202,23 @@
     "step4": "Step 4",
     "step5": "Step 5",
     "title1": "We start with a conversation about your production",
-    "title2": "Discover key tips for optimizing production in your factory.",
-    "title3": "Digitize your production today, for the benefit of efficiency and competitiveness of your factory.",
-    "title4": "Digital optimization of your production without additional costs",
-    "title5": "We provide full support and necessary knowledge to fully utilize the potential of our system",
-    "subtitle1": "Get in touch with us",
-    "subtitle2": "Innovative production audit",
-    "subtitle3": "Solution tailored to your needs",
-    "subtitle4": "Quotation and free system implementation",
-    "subtitle5": "Full support and free training",
-    "description1": "Initiate the process by calling us so we can understand your needs and plan the first step in transforming your factory.",
-    "description2": "Our experts come to your factory, conducting a comprehensive production audit. In just a few days, you will receive detailed results, including recommendations and potential optimization areas, enabling you to take a quick path to production excellence.",
-    "description3": "Whether your current infrastructure meets the requirements for MES implementation or requires certain adjustments, our company provides full support, helping to adapt your production to modern standards. From selecting the right components to providing technical advice, we will focus on modernizing your factory.",
-    "description4": "If your factory is ready for MES implementation, we will proceed with an individual service quotation. Our offer will include all necessary elements, providing you with transparency and clarity regarding costs. Whether you need basic implementation or a full custom package, we will tailor to your needs.",
-    "description5": "We provide free training for your team so that all employees can effectively use the new system. Our collaboration does not end there - we assist and update the system throughout your subscription period, ensuring continuous development and production excellence.",
+    "title2": "You test OmniMES on your own data",
+    "title3": "You know what it costs and how long it takes",
+    "title4": "We launch the system on the shop floor and train your team",
+    "title5": "The system grows with your plant",
+    "subtitle1": "Conversation and needs analysis",
+    "subtitle2": "Pilot on a few machines",
+    "subtitle3": "Quote and implementation plan",
+    "subtitle4": "Implementation and training",
+    "subtitle5": "Growth",
+    "description1": "In a meeting or online call we get to know your machines, processes and goals: what you want to measure, where you lose time and energy, and which systems (ERP, SCADA) OmniMES should connect to.",
+    "description2": "We connect a few selected machines or energy meters and start monitoring. After a few weeks you see real downtime, OEE and energy use, and you judge whether the system meets your plant’s needs.",
+    "description3": "Based on the analysis and pilot results we prepare a quote: licences, hardware (communication gateways, meters), implementation work and training. Plus a schedule, the order of halls and lines, and the scope of ERP integration.",
+    "description4": "We connect the machines, configure dashboards, reports and alerts, then train operators, supervisors, maintenance and management – each group on what they use every day.",
+    "description5": "After go-live we add more machines, modules (OmniEnergy, maintenance, ERP orders) and reports. Customers with a valid licence receive new OmniMES versions, and our technical support stays with you.",
     "text": "With us, it's simple",
     "textHeading": "From the first call to a running system in five steps",
-    "textDesc": "Call, production audit, choosing the solution, quote and training: we guide you through every stage.",
+    "textDesc": "Conversation, pilot, quote, implementation with training and further growth: we guide you through every stage.",
     "dontKnowWhereToStart": "Don't know where to start",
     "contact": "Contact us",
     "buttonAria": "Go to the contact form page"
@@ -2404,7 +2408,11 @@
   "TrustedBy": {
     "heading": "Trusted by",
     "aria": "Logos of companies using OmniMES",
-    "cta": "See our deployments"
+    "cta": "See our deployments",
+    "stat1Value": "20+",
+    "stat1Label": "years in industrial automation",
+    "stat2Value": "3",
+    "stat2Label": "cutting machines at CHP Group with electricity and compressed air cost per machine"
   },
   "About": {
     "eyebrow": "About us",
