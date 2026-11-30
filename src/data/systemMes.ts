@@ -31,6 +31,8 @@ export type MesBlock =
       items: {
         name: string
         logo: string
+        logoW: number
+        logoH: number
         tag: string
         body: string
         href: string
@@ -137,7 +139,7 @@ const pl: MesContent = {
     answer:
       "To nie wina ludzi, tylko braku danych z maszyn w czasie rzeczywistym. Właśnie to rozwiązuje system MES.",
     more: "Zobacz, jak działa system MES",
-    logosLabel: "Wdrożenia i partnerzy",
+    logosLabel: "Zaufali nam",
   },
   tocTitle: "Spis treści",
   sections: [
@@ -415,14 +417,16 @@ const pl: MesContent = {
     {
       id: "wdrozenia-systemu-mes",
       title: "Wdrożenia systemu MES OmniMES",
-      lead: "Przykłady zakładów i partnerów, którzy pracują z OmniMES.",
+      lead: "To tylko niektóre z naszych wdrożeń – te, na których opis zgodzili się klienci. Więcej pojawi się wkrótce.",
       blocks: [
         {
           type: "cases",
           items: [
             {
               name: "CHP Group",
-              logo: "/images/system-mes/chp-group-logo.png",
+              logo: "/images/clients/chp-group.webp",
+              logoW: 302,
+              logoH: 120,
               tag: "Obróbka blach · OmniMES + OmniEnergy",
               body: "Monitoring trzech wypalarek blach: stan pracy oraz zużycie energii elektrycznej i sprężonego powietrza. Firma zna rzeczywisty koszt cięcia każdą metodą i wycenia usługi na podstawie danych, a nie szacunków.",
               href: "/implementation/chp-group-monitoring-wypalarek-blach",
@@ -430,7 +434,9 @@ const pl: MesContent = {
             },
             {
               name: "Eldrew",
-              logo: "/images/system-mes/eldrew-logo.png",
+              logo: "/images/clients/eldrew.webp",
+              logoW: 161,
+              logoH: 160,
               tag: "Opakowania drewniane · OmniMES",
               body: "OmniMES w wybranych procesach produkcji palet: system zintegrowany z maszynami i dopasowany do specyfiki branży opakowań drewnianych.",
               href: "/implementation/eldrew-producent-opakowan-drewnianych",
@@ -438,11 +444,13 @@ const pl: MesContent = {
             },
             {
               name: "Relpol S.A.",
-              logo: "/images/relpol/relpol-logo.png",
-              tag: "Partner · liczniki energii RMM",
-              body: "Wspólna oferta z producentem przekaźników i liczników energii: sprzęt pomiarowy Relpolu i OmniMES z modułem OmniEnergy. Jeden dostawca sprzętu i oprogramowania, jedno wsparcie techniczne.",
+              logo: "/images/clients/relpol.webp",
+              logoW: 280,
+              logoH: 120,
+              tag: "Liczniki energii RMM · OmniEnergy",
+              body: "Sieć pomiarów energii: liczniki Relpolu serii RMM połączone z OmniMES i modułem OmniEnergy. Sprzęt i oprogramowanie od jednego dostawcy, jedno wsparcie techniczne.",
               href: "/implementation/relpol-partnerstwo-inteligentna-siec-pomiarow-energii",
-              linkLabel: "O partnerstwie",
+              linkLabel: "Opis wdrożenia",
             },
           ],
           all: { label: "Wszystkie realizacje", href: "/implementation" },
@@ -697,7 +705,7 @@ const en: MesContent = {
     answer:
       "It is not the people – it is the lack of real-time machine data. That is exactly what an MES system fixes.",
     more: "See how an MES works",
-    logosLabel: "Implementations and partners",
+    logosLabel: "Trusted by",
   },
   tocTitle: "Contents",
   sections: [
@@ -980,14 +988,16 @@ const en: MesContent = {
     {
       id: "mes-implementations",
       title: "OmniMES MES implementations",
-      lead: "Plants and partners working with OmniMES.",
+      lead: "These are just some of our implementations – the ones whose customers agreed to publish a description. More coming soon.",
       blocks: [
         {
           type: "cases",
           items: [
             {
               name: "CHP Group",
-              logo: "/images/system-mes/chp-group-logo.png",
+              logo: "/images/clients/chp-group.webp",
+              logoW: 302,
+              logoH: 120,
               tag: "Sheet metal processing · OmniMES + OmniEnergy",
               body: "Monitoring of three sheet metal cutting machines: operating status and consumption of electricity and compressed air. The company knows the real cost of each cutting method and prices its services on data, not estimates.",
               href: "/implementation/chp-group-sheet-metal-cutting-machine-monitoring",
@@ -995,7 +1005,9 @@ const en: MesContent = {
             },
             {
               name: "Eldrew",
-              logo: "/images/system-mes/eldrew-logo.png",
+              logo: "/images/clients/eldrew.webp",
+              logoW: 161,
+              logoH: 160,
               tag: "Wooden packaging · OmniMES",
               body: "OmniMES in selected pallet production processes: the system is integrated with the machines and tailored to the wooden packaging industry.",
               href: "/implementation/eldrew-manufacturer-of-wooden-packaging",
@@ -1003,11 +1015,13 @@ const en: MesContent = {
             },
             {
               name: "Relpol S.A.",
-              logo: "/images/relpol/relpol-logo.png",
-              tag: "Partner · RMM energy meters",
-              body: "A joint offering with the maker of relays and energy meters: Relpol metering hardware plus OmniMES with the OmniEnergy module. One vendor for hardware and software, one point of support.",
+              logo: "/images/clients/relpol.webp",
+              logoW: 280,
+              logoH: 120,
+              tag: "RMM energy meters · OmniEnergy",
+              body: "An energy metering network: Relpol RMM-series meters connected to OmniMES with the OmniEnergy module. Hardware and software from one vendor, one point of support.",
               href: "/implementation/relpol-partnership-smart-energy-metering-network",
-              linkLabel: "About the partnership",
+              linkLabel: "Read the case study",
             },
           ],
           all: { label: "All implementations", href: "/implementation" },

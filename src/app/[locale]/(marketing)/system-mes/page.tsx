@@ -436,42 +436,51 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
         </aside>
       )
     case "cases":
-      // 30.11: wdrożenia i partnerzy (dowód społeczny) z linkami do opisów realizacji.
+      // 30.11: wdrożenia z linkami do opisów — przesuwany pasek jak „Zaufali nam” na stronie
+      // głównej (klasy trusted-* w tailwind.css: pętla CSS, stoi po najechaniu i przy
+      // prefers-reduced-motion), karty ciemne z logami na ciemnym tle, z opisem wdrożenia.
       return (
         <div className="space-y-8">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {block.items.map((c) => (
-              <article
-                key={c.name}
-                className="flex flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white transition-shadow hover:shadow-xl dark:border-neutral-800 dark:bg-neutral-900/60"
-              >
-                <div className="flex h-36 items-center justify-center bg-white p-7">
-                  <Image
-                    src={c.logo}
-                    alt={c.name}
-                    width={1200}
-                    height={630}
-                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                    className="h-full w-auto object-contain"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col border-t border-gray-200 p-7 dark:border-neutral-800">
-                  <p className={`mb-2 font-mono text-xs uppercase tracking-wider ${ACCENT_TEXT}`}>
-                    {c.tag}
-                  </p>
-                  <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">
-                    {c.name}
-                  </h3>
-                  <p className="mb-4 text-gray-600 dark:text-neutral-400">{c.body}</p>
-                  <Link
-                    href={c.href}
-                    className={`mt-auto inline-flex items-center gap-1 font-semibold hover:underline ${ACCENT_TEXT}`}
+          <div className="trusted-mask relative overflow-hidden">
+            <ul className="trusted-track flex w-max">
+              {[...block.items, ...block.items].map((c, i) => {
+                const copy = i >= block.items.length
+                return (
+                  <li
+                    key={i}
+                    aria-hidden={copy ? true : undefined}
+                    className="trusted-slot flex shrink-0 px-3"
                   >
-                    {c.linkLabel} →
-                  </Link>
-                </div>
-              </article>
-            ))}
+                    <article className="flex w-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-neutral-900">
+                      <div className="flex h-28 items-center justify-center border-b border-white/10 px-8">
+                        <Image
+                          src={c.logo}
+                          alt={copy ? "" : c.name}
+                          width={c.logoW}
+                          height={c.logoH}
+                          sizes="180px"
+                          className="max-h-16 w-auto object-contain"
+                        />
+                      </div>
+                      <div className="flex flex-1 flex-col p-7">
+                        <p className="mb-2 font-mono text-xs uppercase tracking-wider text-[#c4a7ff]">
+                          {c.tag}
+                        </p>
+                        <h3 className="mb-2 text-xl font-bold text-neutral-100">{c.name}</h3>
+                        <p className="mb-4 text-neutral-400">{c.body}</p>
+                        <Link
+                          href={c.href}
+                          tabIndex={copy ? -1 : undefined}
+                          className="mt-auto inline-flex items-center gap-1 font-semibold text-[#c4a7ff] hover:underline"
+                        >
+                          {c.linkLabel} →
+                        </Link>
+                      </div>
+                    </article>
+                  </li>
+                )
+              })}
+            </ul>
           </div>
           <p className="text-center">
             <Link
@@ -691,15 +700,15 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
                     <li key={item.name}>
                       <a
                         href={`#${cases.id}`}
-                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white p-2 hover:border-[#b249f8] lg:h-20 dark:border-neutral-800"
+                        className="flex h-16 items-center justify-center rounded-2xl border border-white/10 bg-neutral-900 px-4 hover:border-[#b249f8] lg:h-20"
                       >
                         <Image
                           src={item.logo}
                           alt={item.name}
-                          width={1200}
-                          height={630}
+                          width={item.logoW}
+                          height={item.logoH}
                           sizes="160px"
-                          className="h-full w-auto object-contain"
+                          className="max-h-10 w-auto object-contain lg:max-h-12"
                         />
                       </a>
                     </li>
