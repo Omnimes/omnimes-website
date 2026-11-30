@@ -226,7 +226,6 @@ module.exports = {
       },
       fontFamily: {
         sans: ["var(--font-space-grotesk)", ...fontFamily.sans],
-        caveat: ["Caveat", "cursive"],
       },
       colors: {
         primary: colors.pink,

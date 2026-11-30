@@ -29,7 +29,7 @@ export const Subtitle: React.FC<SubtitleProps> = ({
   return (
     <small className={`relative inline-flex ${className}`}>
       <span
-        className={`font-caveat text-primary-500 mb-1 font-medium sm:mb-0 ${sizeClasses[size]}`}
+        className={`text-primary-500 mb-1 font-sans font-semibold tracking-tight sm:mb-0 ${sizeClasses[size]}`}
       >
         {text}
       </span>

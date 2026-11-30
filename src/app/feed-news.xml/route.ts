@@ -32,7 +32,7 @@ export async function GET() {
 
   const pathMappingNews: { [key: string]: string } = {
     en: "news",
-    pl: "aktualności",
+    pl: "news", // BO-1560: wpisy są pod /pl/news/<slug>, /pl/aktualnosci to tylko lista
   }
 
   news.forEach((item) => {

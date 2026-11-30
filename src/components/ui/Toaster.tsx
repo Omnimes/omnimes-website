@@ -9,12 +9,15 @@ import {
   ToastViewport,
 } from "@/components/ui/Toast"
 import { useToast } from "@/components/ui/UseToast"
+import { useTranslations } from "next-intl"
 
 export function Toaster() {
   const { toasts } = useToast()
+  // BO-1560: etykiety dla czytników ekranu w języku strony ({hotkey} podstawia Radix)
+  const t = useTranslations("HeaderLinks")
 
   return (
-    <ToastProvider>
+    <ToastProvider label={t("notification")}>
       {toasts.map(function ({ id, title, description, action, ...props }) {
         return (
           <Toast key={id} {...props}>
@@ -27,7 +30,7 @@ export function Toaster() {
           </Toast>
         )
       })}
-      <ToastViewport />
+      <ToastViewport label={`${t("notifications")} ({hotkey})`} />
     </ToastProvider>
   )
 }

@@ -4,20 +4,20 @@
     "description": "System MES z modułem energii: OEE i przestoje na żywo, zlecenia z ERP, utrzymanie ruchu, identyfikowalność partii, kWh na sztukę i asystent AI. W chmurze lub na Twoim serwerze.",
     "keywords": "system MES, system realizacji produkcji, OmniMES, monitoring maszyn, OEE, ISO 22400, przestoje maszyn, mikroprzestoje, integracja ERP, harmonogram produkcji, utrzymanie ruchu, MTBF, MTTR, identyfikowalność partii, genealogia partii, wycofanie produktu, kWh na sztukę, zarządzanie energią, ISO 50001, ISO 50006, ślad węglowy, ESRS, asystent AI, MCP, Przemysł 4.0, cyfryzacja produkcji",
     "postNotFound": "Artykułu nie znaleziono",
-    "blog_title": "OmniMES Blog: Odkrywaj Świat Przemysłu 4.0",
+    "blog_title": "Blog – system MES i Przemysł 4.0 w praktyce | OmniMES",
     "blog_desc": "Odkryj świat OmniMES i Przemysłu 4.0 na naszym blogu! Eksploruj innowacyjne treści, zgłębiaj tajniki efektywności produkcyjnej i nowoczesnych technologii.",
     "blog_keywords": "Przemysł 4.0, Technologie produkcyjne, Oprogramowanie MES, Innowacje w przemyśle, Efektywność produkcji, Automatyzacja procesów, Zarządzanie produkcją, Digitalizacja przedsiębiorstwa, Analiza danych produkcyjnych, Nowoczesne rozwiązania przemysłowe",
-    "courses_title": "OmniMES Kursy – szkolenia i materiały",
+    "courses_title": "Kursy – szkolenia i materiały | OmniMES",
     "courses_desc": "Aktualna lista kursów i szkoleń OmniMES. Poznaj materiały edukacyjne, przewodniki i praktyczne przykłady.",
     "courses_keywords": "kursy, szkolenia, edukacja, przewodniki, OmniMES",
     "coursesNotFound": "Nie znaleziono kursów",
-    "implementation_title": "Wdrożenia Omnimes",
+    "implementation_title": "Wdrożenia – realizacje systemu MES | OmniMES",
     "implementation_desc": "Aktualna lista wdrożeń OmniMES. Poznaj nasze praktyczne wdrożenia.",
     "implementation_keywords": "Wdrożenia, szkolenia, edukacja, przewodniki, OmniMES",
     "implementationNotFound": "Nie znaleziono wdrożen"
   },
   "DemoOmniMeta": {
-    "title": "Dostęp do Wersji Demo - System OmniMES",
+    "title": "Dostęp do wersji demo | OmniMES",
     "desc": "Uzyskaj bezpłatny dostęp do wersji demonstracyjnej systemu OmniMES. Przetestuj najnowocześniejsze rozwiązanie MES dla przemysłu 4.0.",
     "keywords": "OmniMES demo, system MES, wersja próbna, Industry 4.0, zarządzanie produkcją"
   },
@@ -659,10 +659,15 @@
     "faqShortDesc": "Odpowiedzi na najczęstsze pytania o wdrożenie, licencje i działanie systemu.",
     "newsShortDesc": "Nowe funkcje i zapowiedzi OmniMES.",
     "changelogDesc": "Pełna lista zmian w kolejnych wersjach systemu.",
-    "galleryShortDesc": "Zdjęcia z targów, konferencji i wdrożeń."
+    "galleryShortDesc": "Zdjęcia z targów, konferencji i wdrożeń.",
+    "search": "Szukaj",
+    "themeToggle": "Przełącz tryb jasny/ciemny",
+    "scrollTop": "Przewiń do góry",
+    "notifications": "Powiadomienia",
+    "notification": "Powiadomienie"
   },
   "ChangelogMeta": {
-    "title": "OmniMES – historia zmian (changelog)",
+    "title": "Historia zmian (changelog) | OmniMES",
     "desc": "Najważniejsze zmiany, nowe funkcje i poprawki w systemie OmniMES (api + stream + www). Aktualizowany na bieżąco.",
     "keywords": "OmniMES, changelog, historia zmian, aktualizacje MES, wersje OmniMES, roadmap"
   },
@@ -1305,37 +1310,37 @@
     "desc": "Witaj w naszym FAQ, gdzie gromadzimy odpowiedzi na pytania, które nasi klienci najczęściej zadają. Znajdziesz tutaj kompleksowe informacje na temat naszego systemu, abyś mógł szybko znaleźć potrzebne informacje i rozwiązać ewentualne wątpliwości."
   },
   "AboutMeta": {
-    "title": "OmniMES - O nas - Poznaj Naszą Firmę i Zespół Specjalistów",
+    "title": "O nas – zespół, który tworzy system MES | OmniMES",
     "desc": "Dowiedz się więcej o naszej firmie i zespole specjalistów pracującym nad projektem OmniMES. Poznaj naszą wizję, misję i zaangażowanie w dostarczanie wysokiej jakości rozwiązań dla naszych klientów.",
     "keywords": "o nas, OmniMES, firma, zespół, misja, wizja, jakość, rozwiązania, klient, MES, system, IT, przemysl, przemysł"
   },
   "ContactMeta": {
-    "title": "OmniMES - Kontakt - Skontaktuj się z nami",
+    "title": "Kontakt – umów prezentację systemu MES | OmniMES",
     "desc": "Skontaktuj się z nami za pomocą naszego formularza kontaktowego i dowiedz się więcej o naszej firmie oraz naszych produktach. Jesteśmy gotowi odpowiedzieć na wszystkie Twoje pytania.",
     "keywords": "kontakt, skontaktuj się, formularz kontaktowy, OmniMES, firma, produkty, pytania"
   },
   "DemoMeta": {
-    "title": "OmniMES - Demo - Zobacz jak działają dynamiczne pulpity",
+    "title": "Demo – zobacz system MES w działaniu | OmniMES",
     "desc": "Odwiedź naszą stronę demo, aby zobaczyć jak działają dynamiczne pulpity w systemie OmniMES. Poznaj funkcje i możliwości naszego systemu.",
     "keywords": "demo, dynamiczne pulpity, OmniMES, system zarządzania, funkcje, możliwości"
   },
   "FaqMeta": {
-    "title": "OmniMES - FAQ - Najczęstsze pytania i odpowiedzi",
+    "title": "FAQ – najczęstsze pytania o system MES | OmniMES",
     "desc": "Znajdź odpowiedzi na najczęstsze pytania dotyczące systemu OmniMES. Nasze FAQ zawiera przydatne informacje na temat systemu, obsługi, sprzętu oraz rozwiązywania problemów.",
     "keywords": "FAQ, najczęstsze pytania, odpowiedzi, OmniMES, funkcje, obsługa, problemy"
   },
   "OfferMeta": {
-    "title": "OmniMES - Poznaj ofertę i zrewolucjonizuj swoją produkcję z Systemem OmniMES",
+    "title": "Oferta – system MES i zarządzanie energią | OmniMES",
     "desc": "Zapoznaj się z innowacyjnym systemem OmniMES, który rewolucjonizuje zarządzanie procesami produkcyjnymi. Wykorzystaj zaawansowane funkcje, interaktywne narzędzia analizy danych i elastyczne konfiguracje, aby zoptymalizować wydajność i kontrolę nad produkcją. Dzięki OmniMES możesz szybko reagować na zmiany, optymalizować procesy oraz osiągać doskonałe wyniki biznesowe.",
     "keywords": "System OmniMES, Zarządzanie Produkcją, Optymalizacja Procesów, Narzędzia Analizy Danych, Elastyczna Konfiguracja, Wydajność Produkcji, Kontrola Procesów, Innowacyjne Rozwiązania, Efektywne Zarządzanie, Doskonałe Wyniki Biznesowe"
   },
   "PrivacyMeta": {
-    "title": "OmniMES - Polityka Prywatności",
+    "title": "Polityka prywatności | OmniMES",
     "desc": "Przeczytaj naszą politykę prywatności, aby dowiedzieć się, w jaki sposób chronimy Twoje dane osobowe i jak je wykorzystujemy.",
     "keywords": "polityka prywatności, OmniMES, ochrona danych, dane osobowe, przetwarzanie danych"
   },
   "NewsMeta": {
-    "title": "OmniMES - Aktualności - Bądź na bieżąco z tym co się u nas dzieje!",
+    "title": "Aktualności – nowe wersje i wydarzenia | OmniMES",
     "desc": "Odwiedź naszą stronę, aby poznać najnowsze informacje i aktualności dotyczące OmniMES. Bądź na bieżąco z najnowszymi wydarzeniami, innowacjami i ofertami.",
     "keywords": "OmniMES, aktualności, nowości, wydarzenia, innowacje, oferta"
   },
@@ -1346,72 +1351,72 @@
     "backToNews": "Powrót do aktualności"
   },
   "TermsMeta": {
-    "title": "OmniMES - Regulamin Strony - Zasady Korzystania",
+    "title": "Regulamin strony | OmniMES",
     "desc": "Zapoznaj się z naszym regulaminem strony, aby poznać zasady korzystania z naszych usług oraz obowiązki użytkowników.",
     "keywords": "regulamin, zasady korzystania, OmniMES, usługi, użytkownicy"
   },
   "ProjectMeta": {
-    "title": "OmniMES - Projekt - Poznaj Nasz System, Opisy Funkcjonalności",
+    "title": "Funkcje systemu – opisy modułów | OmniMES",
     "desc": "Przeczytaj opisy funkcjonalności systemu OmniMES i dowiedz się więcej o możliwościach naszego systemu.",
     "keywords": "opisy funkcjonalności, OmniMES, system, możliwości, funkcje"
   },
   "AdministrationMeta": {
-    "title": "OmniMES - Moduł Zarządzania Użytkownikami - Bezpieczeństwo i Efektywność",
+    "title": "Zarządzanie użytkownikami – role i uprawnienia | OmniMES",
     "desc": "Poznaj moduł zarządzania użytkownikami w systemie OmniMES. Zarządzaj uprawnieniami i dostępem użytkowników, zapewniając bezpieczeństwo systemu.",
     "keywords": "moduł zarządzania użytkownikami, zarządzanie uprawnieniami, bezpieczeństwo systemu, efektywność, OmniMES"
   },
   "AnalysisMeta": {
-    "title": "OmniMES - Moduły Analizy - Głębsza Analiza Produkcji",
+    "title": "Analizy produkcji – OEE, przestoje, wydajność | OmniMES",
     "desc": "Korzystaj z różnorodnych modułów analizy danych w systemie OmniMES, aby dokładniej zgłębić wydajność i efektywność swojej produkcji.",
     "keywords": "moduły analizy, analiza danych, wydajność produkcji, efektywność, OmniMES"
   },
   "ConfiguratorMeta": {
-    "title": "OmniMES - Elastyczny Konfigurator - Dostosuj System do Swoich Potrzeb",
+    "title": "Konfigurator – dopasuj system do swojej produkcji | OmniMES",
     "desc": "Dostosuj system OmniMES do swoich indywidualnych potrzeb dzięki elastycznemu konfiguratorowi, który umożliwia łatwe dostosowanie systemu.",
     "keywords": "elastyczny konfigurator, dostosowanie, funkcje, interfejs użytkownika, OmniMES"
   },
   "DashboardMeta": {
-    "title": "Interaktywne Pulpity - OmniMES: Eksploracja i Wizualizacja Danych",
+    "title": "Pulpity – wizualizacja danych produkcyjnych | OmniMES",
     "desc": "Eksploruj i analizuj dane produkcyjne w intuicyjnych interaktywnych pulpitarach, aby podejmować świadome decyzje biznesowe w systemie OmniMES.",
     "keywords": "interaktywne pulpity, eksploracja danych, wizualizacja danych, decyzje biznesowe, OmniMES"
   },
   "GPTMeta": {
-    "title": "OmniMES - System Asystenta GPT - Natychmiastowa Pomoc i Analiza Danych",
+    "title": "Asystent AI – pytania o produkcję w języku naturalnym | OmniMES",
     "desc": "Skorzystaj z zaawansowanej technologii GPT, aby uzyskać natychmiastową pomoc i analizę danych w systemie OmniMES.",
     "keywords": "system asystenta GPT, pomoc, analiza danych, GPT, OmniMES"
   },
   "HistoryMeta": {
-    "title": "OmniMES - Historia Zdarzeń - Śledź Przebieg Procesów",
+    "title": "Historia zdarzeń – przebieg procesów | OmniMES",
     "desc": "Śledź historię zdarzeń w swojej produkcji, aby lepiej zrozumieć przebieg procesów i wykorzystać te informacje do doskonalenia operacji w systemie OmniMES.",
     "keywords": "historia zdarzeń, śledzenie procesów, doskonalenie operacji, produkcja, OmniMES"
   },
   "MonitoringMeta": {
-    "title": "OmniMES - Monitoring w Czasie Rzeczywistym - Szybka Reakcja i Optymalizacja Wydajności",
+    "title": "Monitoring maszyn w czasie rzeczywistym | OmniMES",
     "desc": "Monitoruj swoje procesy produkcyjne w czasie rzeczywistym, aby szybko reagować na wszelkie nieprawidłowości.",
     "keywords": "monitoring w czasie rzeczywistym, procesy produkcyjne, reakcja na nieprawidłowości, optymalizacja wydajności, OmniMES"
   },
   "PlanogramMeta": {
-    "title": "OmniMES - Planogram - Wizualizator Procesów Produkcyjnych - Zrozum swoje procesy",
+    "title": "Planogram – wizualizacja hali i procesów | OmniMES",
     "desc": "Prześledź i zrozum swoje procesy produkcyjne dzięki wizualizacji w Planogramie. Ułatw identyfikację obszarów do optymalizacji w systemie OmniMES.",
     "keywords": "wizualizator procesów produkcyjnych, Planogram, identyfikacja obszarów, optymalizacja procesów, OmniMES"
   },
   "ReportMeta": {
-    "title": "OmniMES - Kreator Raportów - Twórz Spersonalizowane Raporty",
+    "title": "Kreator raportów | OmniMES",
     "desc": "Twórz spersonalizowane raporty z łatwością, aby prezentować kluczowe wskaźniki wydajności i informacje biznesowe związane z produkcją w systemie OmniMES.",
     "keywords": "kreator raportów, spersonalizowane raporty, wskaźniki wydajności, informacje biznesowe, produkcja, OmniMES"
   },
   "ScheduleMeta": {
-    "title": "OmniMES - Harmonogram Produkcji - Planuj Efektywnie",
+    "title": "Harmonogram produkcji | OmniMES",
     "desc": "Planuj i zarządzaj harmonogramem produkcji w sposób efektywny, uwzględniając zmienne czynniki i zapewniając terminową realizację zamówień w systemie OmniMES.",
     "keywords": "harmonogram produkcji, planowanie produkcji, zarządzanie harmonogramem, terminowa realizacja, zamówienia, OmniMES"
   },
   "InstallationMeta": {
-    "title": "OmniMES - Instalacja systemu - Szybkie wdrożenie",
+    "title": "Instalacja systemu | OmniMES",
     "desc": " Zapewniamy błyskawiczny deployment naszego ekosystemu, który obejmuje szeroką gamę mikrousług, zapewniając niezawodność i elastyczność na każdym kroku.",
     "keywords": "OmniMES, instalacja, system, wdrożenie, szybkość, effektywność, działanie"
   },
   "SubscriptionMeta": {
-    "title": "OmniMES - Subskrypcyjna systemu - Klucz licencyjny",
+    "title": "Subskrypcja i klucz licencyjny | OmniMES",
     "desc": "OmnimMES - Subskrypcyjna jest dostosowana do rozmiarów i potrzeb Twojego przedsiębiorstwa.",
     "keywords": "OmniMES, subskrypcja, płatność, ilość maszyn, ilość sygnałów"
   },
@@ -1681,7 +1686,7 @@
     "dashboard": "Dashboard"
   },
   "GalleryMeta": {
-    "title": "Galeria OmniMES – targi, wykłady i wydarzenia",
+    "title": "Galeria – targi, wykłady i wydarzenia | OmniMES",
     "desc": "Zdjęcia z targów Warsaw Industry Week 2026, Warsaw Industry Automatica 2024, Hannover Messe 2024 i wykładów, na których pokazujemy OmniMES i OmniEnergy.",
     "keywords": "galeria OmniMES, Multiprojekt, targi przemysłowe, Warsaw Industry Week 2026, Warsaw Industry Automatica, Hannover Messe, wykład MES, OmniEnergy, zdjęcia z targów"
   },
@@ -2084,7 +2089,7 @@
     "toastSuccessDesc": "Dziękujemy za kontakt! Nasz zespół skontaktuje się z Tobą wkrótce."
   },
   "SupportPageMeta": {
-    "title": "Wsparcie - Skontaktuj się z nami w razie problemów!",
+    "title": "Wsparcie techniczne | OmniMES",
     "desc": "Skontaktuj się z naszym zespołem wsparcia, aby uzyskać pomoc w rozwiązaniu problemów. Wypełnij formularz wsparcia, a nasz zespół skontaktuje się z Tobą wkrótce.",
     "keywords": "wsparcie, pomoc, asysta, obsługa klienta, kontakt, rozwiązanie problemu, zapytanie o nową funkcjonalność, wsparcie techniczne"
   },

@@ -1,8 +1,10 @@
 import { siteMetadata } from "@/data/siteMetadata"
+import { useTranslations } from "next-intl"
 import { AlgoliaButton } from "pliny/search/AlgoliaButton.js"
 import { KBarButton } from "pliny/search/KBarButton.js"
 
 const SearchButton = () => {
+  const t = useTranslations("HeaderLinks")
   if (
     siteMetadata.search &&
     (siteMetadata.search.provider === "algolia" || siteMetadata.search.provider === "kbar")
@@ -12,10 +14,9 @@ const SearchButton = () => {
 
     return (
       <SearchButtonWrapper
-        aria-label="Search"
+        aria-label={t("search")}
         role="button"
-        aria-labelledby="Search"
-        title="Search"
+        title={t("search")}
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"

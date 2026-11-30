@@ -133,6 +133,8 @@ const LoginAndRegisterMiddleware = withAuth(
 // News articles live at /<locale>/news/<slug>; only the list is localized
 // (/pl/aktualności). Search engines already know the old URLs, so redirect them.
 const LEGACY_NEWS_DETAIL = /^\/(pl|en|de)\/(?:aktualności|aktualnosci)\/([^/]+)\/?$/i
+// BO-1560: lista aktualności ma adres bez polskiego znaku (/pl/aktualnosci).
+const LEGACY_NEWS_LIST = /^\/pl\/aktualności\/?$/i
 
 export default function middleware(req: NextRequest) {
   let decodedPath = req.nextUrl.pathname
@@ -140,6 +142,11 @@ export default function middleware(req: NextRequest) {
     decodedPath = decodeURIComponent(decodedPath)
   } catch {
     /* keep raw path */
+  }
+  if (LEGACY_NEWS_LIST.test(decodedPath)) {
+    const target = req.nextUrl.clone()
+    target.pathname = "/pl/aktualnosci"
+    return NextResponse.redirect(target, 308)
   }
   const legacyNews = decodedPath.match(LEGACY_NEWS_DETAIL)
   if (legacyNews) {

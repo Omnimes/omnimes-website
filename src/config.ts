@@ -163,7 +163,7 @@ export const pathnames = {
   },
   "/news": {
     en: "/news",
-    pl: "/aktualności",
+    pl: "/aktualnosci", // BO-1560: bez polskiego znaku w adresie; stary adres → 308 w middleware
   },
   "/gallery": {
     en: "/gallery",

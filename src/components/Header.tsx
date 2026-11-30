@@ -66,7 +66,10 @@ export default function Header() {
         className="navbar !border-border sticky top-0 border-b xl:px-0"
       >
         <NavbarContent className="min-[1024px]:hidden" justify="start">
-          <NavbarMenuToggle aria-label={isMenuOpen ? t("menuClose") : t("menuOpen")} />
+          <NavbarMenuToggle
+            aria-label={isMenuOpen ? t("menuClose") : t("menuOpen")}
+            srOnlyText={isMenuOpen ? t("menuClose") : t("menuOpen")}
+          />
         </NavbarContent>
         <NavbarContent className="gap-4" justify="start">
           <li className="text-medium box-border flex grow basis-0 flex-row flex-nowrap items-center justify-start whitespace-nowrap bg-transparent no-underline">

@@ -19,6 +19,8 @@ export default function LocaleSwitcher() {
 
   function onSelectChange(event: ChangeEvent<HTMLSelectElement>) {
     const nextLocale = event.target.value
+    // BO-1560: kliknięcie zaznaczonego języka nie może zostawić pustego pola
+    if (!nextLocale || nextLocale === locale) return
     startTransition(() => {
       router.replace(
         // @ts-expect-error -- TypeScript will validate that only known `params`
@@ -35,10 +37,10 @@ export default function LocaleSwitcher() {
       size="sm"
       className="w-[110px]"
       selectionMode={"single"}
-      aria-label={"Select a country"}
-      aria-labelledby={"Select a country"}
+      aria-label={t("label")}
       labelPlacement="outside-left"
-      defaultSelectedKeys={[locale]}
+      selectedKeys={[locale]}
+      disallowEmptySelection
       startContent={isPending ? <Spinner size="sm" labelColor="danger" color="danger" /> : null}
       popoverProps={{ classNames: { content: "min-w-[155px]" }, placement: "bottom-start" }}
       onChange={(e) => onSelectChange(e)}
@@ -52,7 +54,7 @@ export default function LocaleSwitcher() {
               alt={t("locale", { locale: cur })}
               className="h-4 !w-4"
               src={
-                cur == "en" ? `https://flagcdn.com/gb-eng.svg` : `https://flagcdn.com/${cur}.svg`
+                cur == "en" ? `https://flagcdn.com/gb.svg` : `https://flagcdn.com/${cur}.svg`
               }
             />
           }

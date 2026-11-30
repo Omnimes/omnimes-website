@@ -4,20 +4,20 @@
     "description": "MES with an energy module: live OEE and downtime, orders from ERP, maintenance, batch traceability, kWh per piece and an AI assistant. In the cloud or on your server.",
     "keywords": "MES software, manufacturing execution system, OmniMES, machine monitoring, OEE, ISO 22400, machine downtime, micro-stops, ERP integration, production scheduling, maintenance, MTBF, MTTR, batch traceability, batch genealogy, product recall, kWh per piece, energy management, ISO 50001, ISO 50006, carbon footprint, ESRS, AI assistant, MCP, Industry 4.0, digital manufacturing",
     "postNotFound": "Post Not Found",
-    "blog_title": "OmniMES Blog: Explore the World of Industry 4.0",
+    "blog_title": "Blog – MES and Industry 4.0 in practice | OmniMES",
     "blog_desc": "Discover the world of OmniMES and Industry 4.0 on our blog! Explore innovative content, learn the secrets of production efficiency and modern technologies.",
     "blog_keywords": "Industry 4.0, Manufacturing Technologies, MES Software, Innovations in Industry, Production Efficiency, Process Automation, Production Management, Enterprise Digitalization, Production Data Analysis, Modern Industrial Solutions",
-    "courses_title": "OmniMES Courses – Training and Materials",
+    "courses_title": "Courses – training and materials | OmniMES",
     "courses_desc": "Current list of OmniMES courses and training. Explore educational materials, guides, and practical examples.",
     "courses_keywords": "courses, training, education, guides, OmniMES",
     "coursesNotFound": "No courses found",
-    "implementation_title": "OmniMES Implementations",
+    "implementation_title": "Implementations – MES system case studies | OmniMES",
     "implementation_desc": "Current list of OmniMES implementations. Discover our practical case studies.",
     "implementation_keywords": "implementations, training, education, guides, OmniMES",
     "implementationNotFound": "No implementations found"
   },
   "DemoOmniMeta": {
-    "title": "Demo Access - OmniMES System",
+    "title": "Demo access | OmniMES",
     "desc": "Get free access to the OmniMES system demo version. Test the most advanced MES solution for Industry 4.0.",
     "keywords": "OmniMES demo, MES system, trial version, Industry 4.0, production management"
   },
@@ -658,10 +658,15 @@
     "faqShortDesc": "Answers to the most common questions about implementation, licensing and operation.",
     "newsShortDesc": "New features and OmniMES announcements.",
     "changelogDesc": "The full list of changes in every system version.",
-    "galleryShortDesc": "Photos from trade fairs, conferences and implementations."
+    "galleryShortDesc": "Photos from trade fairs, conferences and implementations.",
+    "search": "Search",
+    "themeToggle": "Toggle dark mode",
+    "scrollTop": "Scroll to top",
+    "notifications": "Notifications",
+    "notification": "Notification"
   },
   "ChangelogMeta": {
-    "title": "OmniMES – Changelog",
+    "title": "Changelog | OmniMES",
     "desc": "All notable changes, new features and fixes in OmniMES (api + stream + www). Kept up to date.",
     "keywords": "OmniMES, changelog, release notes, MES updates, OmniMES versions, roadmap"
   },
@@ -1304,37 +1309,37 @@
     "desc": "Welcome to our FAQ, where we gather answers to the questions our customers frequently ask. Here you'll find comprehensive information about our system, so you can quickly find the information you need and resolve any doubts."
   },
   "AboutMeta": {
-    "title": "OmniMES - About Us - Get to Know Our Company and Team of Specialists",
+    "title": "About us – the team building a MES system | OmniMES",
     "desc": "Learn more about our company and the team of specialists working on the OmniMES project. Discover our vision, mission, and commitment to delivering high-quality solutions for our clients.",
     "keywords": "about us, OmniMES, company, team, mission, vision, quality, solutions, client, MES, system, IT, industry"
   },
   "ContactMeta": {
-    "title": "OmniMES - Contact - Get in Touch with Us",
+    "title": "Contact – book a MES system presentation | OmniMES",
     "desc": "Contact us using our contact form and learn more about our company and our products. We are ready to answer all your questions.",
     "keywords": "contact, get in touch, contact form, OmniMES, company, products, questions"
   },
   "DemoMeta": {
-    "title": "OmniMES - Demo - See How Dynamic Dashboards Work",
+    "title": "Demo – see the MES system in action | OmniMES",
     "desc": "Visit our demo page to see how dynamic dashboards work in the OmniMES system. Learn about the features and capabilities of our system.",
     "keywords": "demo, dynamic dashboards, OmniMES, management system, features, capabilities"
   },
   "FaqMeta": {
-    "title": "OmniMES - FAQ - Frequently Asked Questions",
+    "title": "FAQ – common questions about MES | OmniMES",
     "desc": "Find answers to frequently asked questions about the OmniMES system. Our FAQ contains useful information about the system, support, hardware, and issue resolution.",
     "keywords": "FAQ, frequently asked questions, answers, OmniMES, features, support, issues"
   },
   "OfferMeta": {
-    "title": "OmniMES - Discover the Offer and Revolutionize Your Production with the OmniMES System",
+    "title": "Offer – MES and energy management | OmniMES",
     "desc": "Explore the innovative OmniMES system that revolutionizes production process management. Utilize advanced features, interactive data analysis tools, and flexible configurations to optimize performance and control in production. With OmniMES, you can quickly respond to changes, optimize processes, and achieve excellent business results.",
     "keywords": "OmniMES System, Production Management, Process Optimization, Data Analysis Tools, Flexible Configuration, Production Performance, Process Control, Innovative Solutions, Efficient Management, Excellent Business Results"
   },
   "PrivacyMeta": {
-    "title": "OmniMES - Privacy Policy",
+    "title": "Privacy policy | OmniMES",
     "desc": "Read our privacy policy to learn how we protect your personal data and how we use it.",
     "keywords": "privacy policy, OmniMES, data protection, personal data, data processing"
   },
   "NewsMeta": {
-    "title": "OmniMES - News - Stay Updated with What's Happening Here!",
+    "title": "News – releases and events | OmniMES",
     "desc": "Visit our site to get the latest news and updates about OmniMES. Stay informed about the latest events, innovations, and offers.",
     "keywords": "OmniMES, news, updates, events, innovations, offers"
   },
@@ -1345,72 +1350,72 @@
     "backToNews": "Back to News"
   },
   "TermsMeta": {
-    "title": "OmniMES - Terms of Service - Usage Rules",
+    "title": "Website terms | OmniMES",
     "desc": "Read our terms of service to learn about the rules for using our services and user obligations.",
     "keywords": "terms of service, usage rules, OmniMES, services, users"
   },
   "ProjectMeta": {
-    "title": "OmniMES - Project - Explore Our System, Functional Descriptions",
+    "title": "System features – module descriptions | OmniMES",
     "desc": "Read descriptions of OmniMES system functionalities and learn more about the capabilities of our system.",
     "keywords": "functional descriptions, OmniMES, system, capabilities, features"
   },
   "AdministrationMeta": {
-    "title": "OmniMES - User Management Module - Security and Efficiency",
+    "title": "User management – roles and permissions | OmniMES",
     "desc": "Learn about the user management module in the OmniMES system. Manage user permissions and access to ensure system security.",
     "keywords": "user management module, permission management, system security, efficiency, OmniMES"
   },
   "AnalysisMeta": {
-    "title": "OmniMES - Analysis Modules - Deeper Production Analysis",
+    "title": "Production analytics – OEE, downtime, performance | OmniMES",
     "desc": "Use various data analysis modules in the OmniMES system to delve deeper into the performance and efficiency of your production.",
     "keywords": "analysis modules, data analysis, production performance, efficiency, OmniMES"
   },
   "ConfiguratorMeta": {
-    "title": "OmniMES - Flexible Configurator - Customize the System to Your Needs",
+    "title": "Configurator – fit the system to your production | OmniMES",
     "desc": "Customize the OmniMES system to your individual needs with a flexible configurator that allows easy customization of the system.",
     "keywords": "flexible configurator, customization, user interface, OmniMES"
   },
   "DashboardMeta": {
-    "title": "Interactive Dashboards - OmniMES: Data Exploration and Visualization",
+    "title": "Dashboards – production data visualization | OmniMES",
     "desc": "Explore and analyze production data in intuitive interactive dashboards to make informed business decisions in the OmniMES system.",
     "keywords": "interactive dashboards, data exploration, data visualization, business decisions, OmniMES"
   },
   "GPTMeta": {
-    "title": "OmniMES - GPT Assistant System - Immediate Help and Data Analysis",
+    "title": "AI assistant – ask about production in plain language | OmniMES",
     "desc": "Take advantage of advanced GPT technology to get immediate help and data analysis in the OmniMES system.",
     "keywords": "GPT assistant system, help, data analysis, GPT, OmniMES"
   },
   "HistoryMeta": {
-    "title": "OmniMES - Event History - Track Process Progress",
+    "title": "Event history – process timeline | OmniMES",
     "desc": "Track the event history in your production to better understand the process progress and utilize this information to improve operations in the OmniMES system.",
     "keywords": "event history, process tracking, operation improvement, production, OmniMES"
   },
   "MonitoringMeta": {
-    "title": "OmniMES - Real-Time Monitoring - Quick Reaction and Performance Optimization",
+    "title": "Real-time machine monitoring | OmniMES",
     "desc": "Monitor your production processes in real-time to quickly respond to any anomalies.",
     "keywords": "real-time monitoring, production processes, anomaly response, performance optimization, OmniMES"
   },
   "PlanogramMeta": {
-    "title": "OmniMES - Planogram - Production Process Visualizer - Understand Your Processes",
+    "title": "Planogram – shop floor and process view | OmniMES",
     "desc": "Track and understand your production processes through visualization in Planogram. Facilitate identification of areas for optimization in the OmniMES system.",
     "keywords": "production process visualizer, Planogram, area identification, process optimization, OmniMES"
   },
   "ReportMeta": {
-    "title": "OmniMES - Report Builder - Create Customized Reports",
+    "title": "Report builder | OmniMES",
     "desc": "Easily create customized reports to present key performance indicators and business information related to production in the OmniMES system.",
     "keywords": "report builder, customized reports, performance indicators, business information, production, OmniMES"
   },
   "ScheduleMeta": {
-    "title": "OmniMES - Production Schedule - Plan Efficiently",
+    "title": "Production schedule | OmniMES",
     "desc": "Plan and manage the production schedule efficiently, taking into account variable factors and ensuring timely order fulfillment in the OmniMES system.",
     "keywords": "production schedule, production planning, schedule management, timely fulfillment, orders, OmniMES"
   },
   "InstallationMeta": {
-    "title": "OmniMES - System Installation - Rapid Deployment",
+    "title": "System installation | OmniMES",
     "desc": "We provide rapid deployment of our ecosystem, which includes a wide range of microservices, ensuring reliability and flexibility at every step.",
     "keywords": "OmniMES, installation, system, deployment, speed, efficiency, operation"
   },
   "SubscriptionMeta": {
-    "title": "OmniMES - System Subscription - License Key",
+    "title": "Subscription and license key | OmniMES",
     "desc": "OmniMES - Subscription is tailored to the size and needs of your business.",
     "keywords": "OmniMES, subscription, payment, number of machines, number of signals"
   },
@@ -1680,7 +1685,7 @@
     "dashboard": "Dashboard"
   },
   "GalleryMeta": {
-    "title": "OmniMES gallery – trade fairs, lectures and events",
+    "title": "Gallery – trade fairs, lectures and events | OmniMES",
     "desc": "Photos from Warsaw Industry Week 2026, Warsaw Industry Automatica 2024, Hannover Messe 2024 and lectures where we present OmniMES and OmniEnergy.",
     "keywords": "OmniMES gallery, Multiprojekt, industrial trade fairs, Warsaw Industry Week 2026, Warsaw Industry Automatica, Hannover Messe, MES lecture, OmniEnergy, trade fair photos"
   },
@@ -2083,7 +2088,7 @@
     "toastSuccessDesc": "Thank you for reaching out! Our team will contact you soon."
   },
   "SupportPageMeta": {
-    "title": "Support - Contact us if you have any issues!",
+    "title": "Technical support | OmniMES",
     "desc": "Contact our support team for help resolving issues. Fill out the support form and our team will get back to you soon.",
     "keywords": "support, help, assistance, customer service, contact, issue resolution, feature request, technical support"
   },

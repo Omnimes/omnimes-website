@@ -2,9 +2,11 @@
 
 import { useEffect, useState } from "react"
 import { Skeleton } from "@nextui-org/react"
+import { useTranslations } from "next-intl"
 import { useTheme } from "next-themes"
 
 const ThemeSwitch = () => {
+  const t = useTranslations("HeaderLinks")
   const [mounted, setMounted] = useState(false)
   const { theme, setTheme, resolvedTheme } = useTheme()
   // When mounted on client, now we can show the UI
@@ -14,9 +16,8 @@ const ThemeSwitch = () => {
 
   return (
     <button
-      aria-label="Toggle Dark Mode"
-      aria-labelledby="Toggle Dark Mode"
-      title="Toggle Dark Mode"
+      aria-label={t("themeToggle")}
+      title={t("themeToggle")}
       onClick={() => setTheme(theme === "dark" || resolvedTheme === "dark" ? "light" : "dark")}
     >
       <svg
