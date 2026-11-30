@@ -1,13 +1,13 @@
 "use client"
 
 import { useState } from "react"
+import { tagLabel } from "@/data/tagLabels"
 import { usePathname } from "@/navigation"
 import { slug as slugify } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
 import { LuCalendar, LuSearch } from "react-icons/lu"
 
 import getFormattedDate from "@/lib/getFormattedDate"
-import { tagLabel } from "@/data/tagLabels"
 import { CustomLink } from "@/components/Link"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
 
@@ -166,16 +166,16 @@ export default function ListLayout({
         <h1 className="ol-h1">{title}</h1>
         {intro && <p className="ol-intro">{intro}</p>}
         {showSearch && (
-        <div className="ol-search">
-          <LuSearch aria-hidden />
-          <input
-            aria-label={t("search")}
-            type="text"
-            placeholder={t("search")}
-            value={searchValue}
-            onChange={(e) => setSearchValue(e.target.value)}
-          />
-        </div>
+          <div className="ol-search">
+            <LuSearch aria-hidden />
+            <input
+              aria-label={t("search")}
+              type="text"
+              placeholder={t("search")}
+              value={searchValue}
+              onChange={(e) => setSearchValue(e.target.value)}
+            />
+          </div>
         )}
       </header>
 

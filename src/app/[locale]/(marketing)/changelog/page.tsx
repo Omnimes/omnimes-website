@@ -192,7 +192,11 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
 
           <ol className="relative space-y-14 border-l-2 border-neutral-200 pl-8 sm:pl-12 dark:border-neutral-800">
             {openReleases.map((release, i) => (
-              <li key={release.version} id={anchor(release.version)} className="relative scroll-mt-24">
+              <li
+                key={release.version}
+                id={anchor(release.version)}
+                className="relative scroll-mt-24"
+              >
                 <span
                   aria-hidden
                   className="absolute left-0 top-2 -ml-8 flex size-3.5 -translate-x-1/2 rounded-full border-2 border-white bg-pink-500 sm:-ml-12 dark:border-neutral-950"
@@ -231,7 +235,9 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
                     className="group scroll-mt-24 py-3"
                   >
                     <summary className="flex cursor-pointer list-none flex-wrap items-baseline gap-3 rounded-lg px-2 py-1 hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
-                      <span className="text-neutral-400 transition-transform group-open:rotate-90">›</span>
+                      <span className="text-neutral-400 transition-transform group-open:rotate-90">
+                        ›
+                      </span>
                       <span className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
                         v{release.version}
                       </span>
@@ -260,57 +266,57 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
 
         {/* RIGHT COLUMN — roadmap / upcoming (BO-1559: tylko gdy coś jest w planie) */}
         {upcoming.length > 0 && (
-        <aside className="lg:col-span-1">
-          <div className="lg:sticky lg:top-24">
-            <div className="mb-6 flex items-baseline justify-between border-b border-dashed border-violet-300 pb-3 dark:border-violet-700/60">
-              <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-violet-600 dark:text-violet-400">
-                {t("roadmapTitle")}
-              </h2>
-              <span className="rounded-full bg-violet-500/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-violet-700 dark:text-violet-300">
-                {t("roadmapBadge")}
-              </span>
-            </div>
+          <aside className="lg:col-span-1">
+            <div className="lg:sticky lg:top-24">
+              <div className="mb-6 flex items-baseline justify-between border-b border-dashed border-violet-300 pb-3 dark:border-violet-700/60">
+                <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-violet-600 dark:text-violet-400">
+                  {t("roadmapTitle")}
+                </h2>
+                <span className="rounded-full bg-violet-500/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                  {t("roadmapBadge")}
+                </span>
+              </div>
 
-            <p className="mb-5 text-xs italic leading-relaxed text-neutral-500 dark:text-neutral-400">
-              {t("roadmapDisclaimer")}
-            </p>
-
-            {upcoming.length === 0 ? (
-              <p className="rounded-xl border border-dashed border-neutral-300 p-5 text-sm text-neutral-500 dark:border-neutral-700 dark:text-neutral-400">
-                {t("roadmapEmpty")}
+              <p className="mb-5 text-xs italic leading-relaxed text-neutral-500 dark:text-neutral-400">
+                {t("roadmapDisclaimer")}
               </p>
-            ) : (
-              <ul className="space-y-4">
-                {upcoming.map((item, i) => (
-                  <li
-                    key={i}
-                    className="relative overflow-hidden rounded-xl border border-violet-200 bg-gradient-to-br from-violet-50 to-white p-5 shadow-sm dark:border-violet-800/60 dark:from-violet-950/40 dark:to-neutral-900/40"
-                  >
-                    <div className="mb-3 flex items-start gap-2">
-                      <LuFlaskConical
-                        aria-hidden
-                        className="mt-0.5 size-4 shrink-0 text-violet-600 dark:text-violet-400"
-                      />
-                      <h3 className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
-                        {item.scope}
-                      </h3>
-                    </div>
-                    <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
-                      {item.body}
-                    </p>
-                    {item.eta && (
-                      <div className="mt-4 border-t border-violet-200/60 pt-3 dark:border-violet-800/40">
-                        <span className="font-mono text-[10px] uppercase tracking-wider text-violet-700 dark:text-violet-300">
-                          {t("roadmapEta")}: {item.eta}
-                        </span>
+
+              {upcoming.length === 0 ? (
+                <p className="rounded-xl border border-dashed border-neutral-300 p-5 text-sm text-neutral-500 dark:border-neutral-700 dark:text-neutral-400">
+                  {t("roadmapEmpty")}
+                </p>
+              ) : (
+                <ul className="space-y-4">
+                  {upcoming.map((item, i) => (
+                    <li
+                      key={i}
+                      className="relative overflow-hidden rounded-xl border border-violet-200 bg-gradient-to-br from-violet-50 to-white p-5 shadow-sm dark:border-violet-800/60 dark:from-violet-950/40 dark:to-neutral-900/40"
+                    >
+                      <div className="mb-3 flex items-start gap-2">
+                        <LuFlaskConical
+                          aria-hidden
+                          className="mt-0.5 size-4 shrink-0 text-violet-600 dark:text-violet-400"
+                        />
+                        <h3 className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
+                          {item.scope}
+                        </h3>
                       </div>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-        </aside>
+                      <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
+                        {item.body}
+                      </p>
+                      {item.eta && (
+                        <div className="mt-4 border-t border-violet-200/60 pt-3 dark:border-violet-800/40">
+                          <span className="font-mono text-[10px] uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                            {t("roadmapEta")}: {item.eta}
+                          </span>
+                        </div>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </aside>
         )}
       </div>
 

@@ -104,24 +104,24 @@ export default function ListLayout({
 
       {/* Search Bar — BO-1559: tylko przy większej liczbie realizacji */}
       {posts.length > 6 && (
-      <div className="mb-6 sm:mb-8">
-        <div className="mx-auto mt-3 max-w-2xl">
-          <Input
-            aria-label={t("search")}
-            type="text"
-            onChange={(e) => setSearchValue(e.target.value)}
-            placeholder={t("search")}
-            startContent={<LuSearch className="text-gray-400" />}
-            className="w-full"
-            classNames={{
-              input: "text-base sm:text-lg pl-3 sm:pl-4",
-              innerWrapper: "bg-white dark:bg-gray-800",
-              inputWrapper:
-                "h-11 sm:h-12 bg-white dark:bg-gray-800 shadow-md border border-gray-200 dark:border-gray-600 rounded-xl hover:shadow-lg focus-within:shadow-lg transition-all duration-300",
-            }}
-          />
+        <div className="mb-6 sm:mb-8">
+          <div className="mx-auto mt-3 max-w-2xl">
+            <Input
+              aria-label={t("search")}
+              type="text"
+              onChange={(e) => setSearchValue(e.target.value)}
+              placeholder={t("search")}
+              startContent={<LuSearch className="text-gray-400" />}
+              className="w-full"
+              classNames={{
+                input: "text-base sm:text-lg pl-3 sm:pl-4",
+                innerWrapper: "bg-white dark:bg-gray-800",
+                inputWrapper:
+                  "h-11 sm:h-12 bg-white dark:bg-gray-800 shadow-md border border-gray-200 dark:border-gray-600 rounded-xl hover:shadow-lg focus-within:shadow-lg transition-all duration-300",
+              }}
+            />
+          </div>
         </div>
-      </div>
       )}
 
       {/* Posts List - Horizontal Layout */}

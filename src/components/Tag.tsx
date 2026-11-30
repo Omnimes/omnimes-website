@@ -1,8 +1,8 @@
+import { tagLabel } from "@/data/tagLabels"
 import { slug } from "github-slugger"
 import { useLocale } from "next-intl"
 
 import Link from "@/components/LocaleLink"
-import { tagLabel } from "@/data/tagLabels"
 
 interface Props {
   text: string

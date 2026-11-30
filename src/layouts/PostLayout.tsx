@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import { tagLabel } from "@/data/tagLabels"
 import { slug } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
 
@@ -9,7 +10,6 @@ import { CustomLink } from "@/components/Link"
 import MDXComponent from "@/components/mdx/MdxComponent"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
-import { tagLabel } from "@/data/tagLabels"
 
 interface LayoutProps {
   post: ExtendedOstDocument
@@ -170,7 +170,9 @@ export default function PostLayout({
               <ul className="oe-sb-tags">
                 {tags.map((tag) => (
                   <li key={tag.value}>
-                    <CustomLink href={`/tags/${slug(tag.label)}`}>{tagLabel(tag.label, lang)}</CustomLink>
+                    <CustomLink href={`/tags/${slug(tag.label)}`}>
+                      {tagLabel(tag.label, lang)}
+                    </CustomLink>
                   </li>
                 ))}
               </ul>
