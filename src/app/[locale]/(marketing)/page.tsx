@@ -13,6 +13,7 @@ import { PromoVideo } from "@/components/PromoVideo"
 import { Roi } from "@/components/Roi"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { Timeline } from "@/components/Timeline"
+import { WhatsNew } from "@/components/WhatsNew"
 import { WhatIsOmnimes } from "@/components/WhatIsOmnimes"
 import { genPageMetadata } from "@/app/seo"
 
@@ -83,7 +84,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           BO-1444: każda sekcja w .home-section — jeden, równy odstęp między sekcjami.
           BO-1557: strona krótsza o ok. 30% — zdjęte sekcje z treścią na podstronach: lista modułów
           (Feature → /system-mes), energia szczegółowo (InfoEnergyData → /omnienergy), „Co nowego”
-          (WhatsNew → /lista-zmian) i druga sekcja o chmurze (InfoOmniCloud; zostaje „Chmura czy
+          (WhatsNew — przywrócone w BO-1566) i druga sekcja o chmurze (InfoOmniCloud; zostaje „Chmura czy
           własny serwer” z kartą OmniCloud) oraz sekcja dla IT (TechTrust — do przeniesienia na
           /system-mes). Komponenty zostają w repo. */}
       <div className="home-section px-3 sm:px-0">
@@ -94,6 +95,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </div>
       <div className="home-section">
         <DowntimeCost />
+      </div>
+      {/* BO-1566: „Co nowego” wraca (Martin 30.11) — strona główna promuje produkt: Studio aplikacji
+          (MCP Apps), Hala 3D i asystent MCP z artykułami. */}
+      <div className="home-section">
+        <WhatsNew />
       </div>
       <div className="home-section">
         <McpSpotlight />
