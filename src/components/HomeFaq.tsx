@@ -8,13 +8,15 @@ import { SubtitleNormal } from "./ui/Subtitle"
 
 // BO-1439: najczęstsze pytania na stronie głównej — widoczne dla czytelnika i opisane
 // danymi strukturalnymi FAQPage (renderowane na serwerze, więc roboty widzą je bez JS).
-const COUNT = 7
+// BO-1566: pytania q2 (starsze maszyny) i q3 (chmura czy serwer) są w FAQ strony /system-mes,
+// więc tutaj ich nie powtarzamy — zostają pytania o sam OmniMES.
+const NUMBERS = [1, 4, 5, 6, 7]
 
 export const HomeFaq = () => {
   const t = useTranslations("HomeFaq")
-  const items = Array.from({ length: COUNT }, (_, i) => ({
-    q: t(`q${i + 1}`),
-    a: t(`a${i + 1}`),
+  const items = NUMBERS.map((n) => ({
+    q: t(`q${n}`),
+    a: t(`a${n}`),
   }))
 
   const jsonLd = {
