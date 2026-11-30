@@ -721,8 +721,24 @@ img[data-testid="grid-gallery-item_thumbnail"] {
   margin-bottom: 0 !important;
   padding-bottom: 0 !important;
 }
+/* BO-1566: przy wyłączonych animacjach (Windows: „Pokaż animacje” = wył.) pasek stał
+   ucięty maską na krawędziach i wyglądał na zepsuty. Teraz karty stoją równo obok siebie,
+   bez kopii do pętli i bez wygaszania krawędzi. */
 @media (prefers-reduced-motion: reduce) {
+  .trusted-mask {
+    mask-image: none;
+  }
   .trusted-track {
     animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 1.5rem;
+  }
+  .trusted-track > [aria-hidden="true"] {
+    display: none;
+  }
+  .trusted-slot {
+    width: min(100%, max(18rem, 33cqw));
   }
 }

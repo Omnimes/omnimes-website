@@ -18,7 +18,7 @@ export const headerProductLinks: ProductLink[] = [
     title: "system-mes",
     sub: "system-mes-sub",
     // BO-1566: marka w kolorze produktu (OmniMES niebieski, OmniEnergy zielony)
-    tone: "text-[#1f6feb] dark:text-[#6ea8ff]",
+    tone: "text-[#1a7dff] dark:text-[#6ea8ff]",
   },
   {
     href: "/omnienergy",

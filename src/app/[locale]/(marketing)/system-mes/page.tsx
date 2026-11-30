@@ -72,7 +72,7 @@ const ICONS: Record<MesIcon, IconType> = {
 }
 
 // Kolory OmniMES (odpowiednik zieleni na stronie OmniEnergy).
-const ACCENT_TEXT = "text-[#0d67b5] dark:text-[#7cb8ff]"
+const ACCENT_TEXT = "text-[#1769e8] dark:text-[#7cb8ff]"
 const BAND =
   "mx-4 my-8 rounded-3xl bg-gradient-to-br from-blue-50/70 to-indigo-50/60 py-20 dark:from-blue-950/30 dark:to-indigo-950/20"
 const SOFT_CARD =
@@ -86,7 +86,7 @@ function IconBadge({ icon, size = "md" }: { icon: MesIcon; size?: "md" | "lg" })
   return (
     <span
       aria-hidden="true"
-      className={`${box} flex shrink-0 items-center justify-center bg-blue-100 text-[#0d67b5] dark:bg-blue-900/60 dark:text-[#7cb8ff]`}
+      className={`${box} flex shrink-0 items-center justify-center bg-blue-100 text-[#1769e8] dark:bg-blue-900/60 dark:text-[#7cb8ff]`}
     >
       <Icon className={size === "lg" ? "size-7" : "size-6"} />
     </span>
@@ -128,7 +128,7 @@ function RichText({ text }: { text: string }) {
       <Link
         key={m.index}
         href={m[2]}
-        className="font-medium text-[#0d67b5] underline decoration-[#0d67b5]/40 underline-offset-2 hover:decoration-[#0d67b5] dark:text-[#7cb8ff]"
+        className="font-medium text-[#1769e8] underline decoration-[#1769e8]/40 underline-offset-2 hover:decoration-[#1769e8] dark:text-[#7cb8ff]"
       >
         {m[1]}
       </Link>
@@ -143,7 +143,7 @@ function CheckIcon({ className = "mt-0.5 size-5" }: { className?: string }) {
   return (
     <svg
       aria-hidden="true"
-      className={`${className} shrink-0 text-[#1f6feb]`}
+      className={`${className} shrink-0 text-[#2b7bff]`}
       fill="none"
       viewBox="0 0 24 24"
       stroke="currentColor"
@@ -304,7 +304,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
           {block.items.map((step, i) => (
             <li key={step.title} className={`p-6 ${WHITE_CARD}`}>
               <div className="mb-3 flex items-center gap-3">
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0d67b5] to-[#3b82f6] font-bold text-white">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#1a8cff] to-[#7b3fff] font-bold text-white">
                   {i + 1}
                 </span>
                 <h3 className="text-lg font-bold text-gray-900 dark:text-neutral-100">
@@ -329,7 +329,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                 key={lv.level}
                 className={`mx-auto flex w-full items-center gap-4 rounded-2xl px-5 py-4 ${width} ${
                   mes
-                    ? "bg-gradient-to-tr from-[#0d67b5] to-[#3b82f6] text-white shadow-lg shadow-blue-500/20"
+                    ? "bg-gradient-to-tr from-[#1a8cff] to-[#7b3fff] text-white shadow-lg shadow-blue-500/20"
                     : WHITE_CARD
                 }`}
               >
@@ -419,7 +419,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
           <div className="flex shrink-0 flex-wrap gap-3">
             <Link
               href={block.primary.href}
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#0d67b5] to-[#3b82f6] px-6 py-3 font-semibold text-white shadow-md transition-transform duration-300 hover:scale-105"
+              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#1a8cff] to-[#7b3fff] px-6 py-3 font-semibold text-white shadow-md transition-transform duration-300 hover:scale-105"
             >
               {block.primary.label}
               <Arrow />
@@ -427,7 +427,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
             {block.secondary && (
               <Link
                 href={block.secondary.href}
-                className="rounded-full border-2 border-blue-200 bg-white px-6 py-3 font-semibold text-[#0d67b5] hover:border-blue-400 dark:border-blue-800/60 dark:bg-neutral-900 dark:text-[#7cb8ff]"
+                className="rounded-full border-2 border-blue-200 bg-white px-6 py-3 font-semibold text-[#1769e8] hover:border-blue-400 dark:border-blue-800/60 dark:bg-neutral-900 dark:text-[#7cb8ff]"
               >
                 {block.secondary.label}
               </Link>
@@ -464,7 +464,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                         />
                       </div>
                       <div className="flex flex-1 flex-col p-7">
-                        <p className="mb-2 font-mono text-xs uppercase tracking-wider text-[#0d67b5] dark:text-[#7cb8ff]">
+                        <p className="mb-2 font-mono text-xs uppercase tracking-wider text-[#1769e8] dark:text-[#7cb8ff]">
                           {c.tag}
                         </p>
                         <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">
@@ -474,7 +474,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                         <Link
                           href={c.href}
                           tabIndex={copy ? -1 : undefined}
-                          className="mt-auto inline-flex items-center gap-1 font-semibold text-[#0d67b5] hover:underline dark:text-[#7cb8ff]"
+                          className="mt-auto inline-flex items-center gap-1 font-semibold text-[#1769e8] hover:underline dark:text-[#7cb8ff]"
                         >
                           {c.linkLabel} →
                         </Link>
@@ -595,7 +595,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               </p>
               <h1 className="text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
                 <span className="text-gray-900 dark:text-neutral-50">{c.hero.title}</span>{" "}
-                <span className="bg-gradient-to-r from-[#0d67b5] via-[#1f6feb] to-[#7c3aed] bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-[#1a8cff] via-[#4a6bff] to-[#8b3dff] bg-clip-text text-transparent">
                   {c.hero.titleHighlight}
                 </span>
               </h1>
@@ -605,14 +605,14 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               <div className="flex flex-wrap gap-4">
                 <Link
                   href="/demo"
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#0d67b5] to-[#3b82f6] px-8 py-4 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl"
+                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#1a8cff] to-[#7b3fff] px-8 py-4 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl"
                 >
                   {c.hero.ctaDemo}
                   <Arrow />
                 </Link>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-blue-200 bg-white px-8 py-4 font-semibold text-[#0d67b5] transition-colors duration-300 hover:border-blue-400 dark:border-blue-800/60 dark:bg-neutral-900 dark:text-[#7cb8ff]"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-blue-200 bg-white px-8 py-4 font-semibold text-[#1769e8] transition-colors duration-300 hover:border-blue-400 dark:border-blue-800/60 dark:bg-neutral-900 dark:text-[#7cb8ff]"
                 >
                   {c.hero.ctaContact}
                 </Link>
@@ -623,7 +623,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
                     key={f}
                     className="flex items-center gap-2 font-medium text-gray-700 dark:text-neutral-300"
                   >
-                    <span className="flex size-8 items-center justify-center rounded-full bg-blue-100 text-[#0d67b5] dark:bg-blue-900/50 dark:text-[#7cb8ff]">
+                    <span className="flex size-8 items-center justify-center rounded-full bg-blue-100 text-[#1769e8] dark:bg-blue-900/50 dark:text-[#7cb8ff]">
                       <CheckIcon className="size-5" />
                     </span>
                     {f}
@@ -677,7 +677,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
                   <li key={item} className={`flex items-start gap-3 p-4 ${WHITE_CARD}`}>
                     <span
                       aria-hidden="true"
-                      className="mt-2 size-2 shrink-0 rounded-full bg-gradient-to-tr from-[#0d67b5] to-[#3b82f6]"
+                      className="mt-2 size-2 shrink-0 rounded-full bg-gradient-to-tr from-[#1a8cff] to-[#7b3fff]"
                     />
                     <span className="text-gray-700 dark:text-neutral-300">{item}</span>
                   </li>
@@ -703,7 +703,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
                     <li key={item.name}>
                       <a
                         href={`#${cases.id}`}
-                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white px-4 shadow-sm hover:border-[#1f6feb] lg:h-20 dark:border-white/10"
+                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white px-4 shadow-sm hover:border-[#2b7bff] lg:h-20 dark:border-white/10"
                       >
                         <Image
                           src={item.logo}
@@ -759,7 +759,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               <li key={r.href}>
                 <Link
                   href={r.href}
-                  className="flex h-full items-center rounded-2xl border border-gray-200 bg-gray-50 p-5 font-semibold text-gray-800 transition-colors hover:border-[#1f6feb] hover:text-[#0d67b5] dark:border-neutral-800 dark:bg-neutral-900/60 dark:text-neutral-200 dark:hover:text-[#7cb8ff]"
+                  className="flex h-full items-center rounded-2xl border border-gray-200 bg-gray-50 p-5 font-semibold text-gray-800 transition-colors hover:border-[#2b7bff] hover:text-[#1769e8] dark:border-neutral-800 dark:bg-neutral-900/60 dark:text-neutral-200 dark:hover:text-[#7cb8ff]"
                 >
                   {r.label} →
                 </Link>
@@ -770,7 +770,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
       </section>
 
       {/* CTA */}
-      <section className="mx-4 my-8 rounded-3xl bg-gradient-to-br from-[#0d67b5] via-[#1f6feb] to-[#7c3aed] py-20">
+      <section className="mx-4 my-8 rounded-3xl bg-gradient-to-br from-[#1a8cff] via-[#4466ff] to-[#7b3fff] py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center text-white">
             <h2 className="mb-6 text-3xl font-bold md:text-5xl">{c.cta.title}</h2>
@@ -778,7 +778,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
             <div className="flex flex-wrap justify-center gap-4">
               <Link
                 href="/demo"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-10 py-5 text-lg font-bold text-[#0d67b5] transition-transform duration-300 hover:scale-105 hover:shadow-2xl"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-10 py-5 text-lg font-bold text-[#1769e8] transition-transform duration-300 hover:scale-105 hover:shadow-2xl"
               >
                 {c.cta.demo}
                 <Arrow />
