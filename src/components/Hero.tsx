@@ -13,6 +13,52 @@ export const Hero = () => {
   // Lista funkcji
   const features = ["heroFeature1", "heroFeature2", "heroFeature3"]
 
+  // BO-1557: „Umów prezentację” główny, „Uruchom w chmurze” drugi, demo jako link
+  const cta = (dir: string) => (
+    <>
+            <div className={`mt-8 flex gap-3 ${dir}`}>
+              <Link
+                href="/contact"
+                className="inline-flex w-full items-center sm:w-auto justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg shadow-fuchsia-600/30 transition duration-300 hover:shadow-xl hover:shadow-fuchsia-600/40 hover:brightness-110"
+                aria-label={t("bookDemoAria")}
+              >
+                {t("bookDemo")}
+              </Link>
+              <Link
+                href="https://cloud.omnimes.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full items-center sm:w-auto justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10"
+                aria-label={t("contactSalesAria")}
+                title={t("contactSales")}
+              >
+                {t("contactSales")}
+                <svg
+                  className="size-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                  />
+                </svg>
+              </Link>
+            </div>
+            <Link
+              href="/demo"
+              className="mt-3 inline-block text-sm font-semibold text-gray-300 underline-offset-4 hover:text-white hover:underline"
+              aria-label={t("tryDemoAria")}
+            >
+              {t("tryDemoLink")} →
+            </Link>
+    </>
+  )
+
   return (
     <section className="relative left-1/2 isolate w-screen -translate-x-1/2 overflow-hidden text-white">
       {/* Rozmyte tło z siecią: pas w proporcjach banera przy dolnej krawędzi, wygaszony ku górze
@@ -50,6 +96,7 @@ export const Hero = () => {
             className="h-auto w-full drop-shadow-[0_0_28px_rgba(47,155,255,0.55)]"
           />
           <HeroFactory />
+          <div className="hidden text-center sm:block">{cta("flex-row justify-center")}</div>
         </div>
 
         {/* PRAWA STRONA – TEKST. BO-1557: na telefonie tekst i przyciski przed animacją */}
@@ -67,47 +114,8 @@ export const Hero = () => {
 
           <p className="mt-6 text-xl leading-8 text-gray-200">{t("heroSubtitle")}</p>
 
-          {/* BO-1557: główny przycisk „Umów prezentację”, chmura jako drugi, demo jako link */}
-          <div className="mt-8 flex max-w-sm flex-col gap-3">
-            <Link
-              href="/contact"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg shadow-fuchsia-600/30 transition duration-300 hover:shadow-xl hover:shadow-fuchsia-600/40 hover:brightness-110"
-              aria-label={t("bookDemoAria")}
-            >
-              {t("bookDemo")}
-            </Link>
-            <Link
-              href="https://cloud.omnimes.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10"
-              aria-label={t("contactSalesAria")}
-              title={t("contactSales")}
-            >
-              {t("contactSales")}
-              <svg
-                className="size-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-                aria-hidden
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                />
-              </svg>
-            </Link>
-          </div>
-          <Link
-            href="/demo"
-            className="mt-3 inline-block text-sm font-semibold text-gray-300 underline-offset-4 hover:text-white hover:underline"
-            aria-label={t("tryDemoAria")}
-          >
-            {t("tryDemoLink")} →
-          </Link>
+          {/* BO-1557: na telefonie przyciski pod tekstem (pierwszy ekran), na komputerze pod grafiką */}
+          <div className="sm:hidden">{cta("flex-col")}</div>
 
           {/* Features List */}
           <div className="mt-8 space-y-3">
