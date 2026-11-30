@@ -7,6 +7,9 @@ import { genPageMetadata } from "@/app/seo"
 
 import { ExtendedOstDocument } from "../../page"
 
+// BO-1553: adresy spoza listy z buildu = 404 bez renderowania w funkcji (Vercel dawał 500)
+export const dynamicParams = false
+
 export async function generateStaticParams({
   params,
 }: {

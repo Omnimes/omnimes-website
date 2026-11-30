@@ -14,6 +14,9 @@ import MDXServer from "@/lib/mdxServer"
 import { articleLanguages, metaDescription } from "@/lib/seo"
 import { findTranslatedSlugIn, getArticleLanguages } from "@/lib/translationsServer"
 
+// BO-1553: adresy spoza listy z buildu = 404 bez renderowania w funkcji (Vercel dawał 500)
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   const news = getDocumentSlugs("news")
   return news.map((slug) => ({ slug }))

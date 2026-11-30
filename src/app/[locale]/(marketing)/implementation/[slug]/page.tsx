@@ -16,6 +16,9 @@ import { getArticleLanguages } from "@/lib/translationsServer"
 // typ z listy kursów
 import { ExtendedOstDocument } from "../page"
 
+// BO-1553: adresy spoza listy z buildu = 404 bez renderowania w funkcji (Vercel dawał 500)
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   const implementation = getDocumentSlugs("implementation") // ⬅ tu zmiana
   return implementation.map((slug) => ({ slug }))
