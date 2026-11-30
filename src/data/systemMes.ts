@@ -314,12 +314,12 @@ const pl: MesContent = {
           type: "screens",
           items: [
             {
-              src: "/images/system-mes/pl/monitoring-v3.webp",
-              w: 1800,
-              h: 1069,
+              src: "/images/system-mes/pl/monitoring-v4.webp",
+              w: 1400,
+              h: 1779,
               title: "Monitoring maszyn na żywo",
               caption:
-                "Kafelek każdej maszyny: stan i od kiedy trwa, OEE zmiany z dostępnością, wydajnością i jakością oraz pomiary na żywo – np. temperatura pieca i moc czynna z ostatnich 30 minut.",
+                "Kafelek każdej maszyny: stan i od kiedy trwa, aktualne zlecenie, OEE zmiany z dostępnością, wydajnością i jakością, pomiary na żywo z ostatnich 30 minut i licznik sztuk wyprodukowanych na tej zmianie.",
               alt: "Monitoring maszyn w systemie MES OmniMES: kafelki ze stanem maszyny, OEE zmiany i pomiarami na żywo",
             },
             {
