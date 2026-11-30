@@ -6720,6 +6720,154 @@
         }
       ],
       "title": "App Studio in OmniMES: build your own shop-floor tools by talking to Claude"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/mcp-apps-od-srodka-jak-bezpiecznie-wpuscic-aplikacje-z-danymi-zakladu-do-rozmowy-z-ai.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-pl.png",
+      "description": "MCP Apps pozwala serwerowi MCP pokazać w rozmowie z asystentem AI interaktywną aplikację: wykres OEE, tablicę zleceń, kartę SPC. Opisujemy, jak to działa na poziomie protokołu, jakie warstwy ochrony daje specyfikacja, a jakie trzeba dołożyć samemu, gdy w ramce są dane produkcyjne. Przykład: OmniMES 5.0.",
+      "lang": "pl",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "slug": "mcp-apps-od-srodka-jak-bezpiecznie-wpuscic-aplikacje-z-danymi-zakladu-do-rozmowy-z-ai",
+      "status": "published",
+      "tags": [
+        {
+          "value": "mcp",
+          "label": "MCP"
+        },
+        {
+          "value": "agentAi",
+          "label": "AGENT AI"
+        },
+        {
+          "value": "AI",
+          "label": "AI"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "MCP Apps od środka: jak bezpiecznie wpuścić aplikację z danymi zakładu do rozmowy z AI"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/mcp-apps-under-the-hood-how-to-put-a-plant-data-app-inside-an-ai-chat-safely.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-en.png",
+      "description": "MCP Apps lets an MCP server show an interactive app inside a conversation with an AI assistant: an OEE chart, an order board, an SPC chart. We explain how it works at the protocol level, which protections the specification gives you and which ones you have to add yourself when the frame holds production data. Example: OmniMES 5.0.",
+      "lang": "en",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "slug": "mcp-apps-under-the-hood-how-to-put-a-plant-data-app-inside-an-ai-chat-safely",
+      "status": "published",
+      "tags": [
+        {
+          "value": "mcp",
+          "label": "MCP"
+        },
+        {
+          "value": "agentAi",
+          "label": "AGENT AI"
+        },
+        {
+          "value": "AI",
+          "label": "AI"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "MCP Apps under the hood: how to put a plant-data app inside an AI chat, safely"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/hala-3d-caly-zaklad-w-jednym-widoku-ile-jest-wart-lekki-cyfrowy-blizniak-dla-sredniego-zakladu.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-hala-3d/cover-hala-3d-pl.png",
+      "description": "Duzi producenci wydają na cyfrowe bliźniaki setki milionów euro, a w Polsce korzysta z nich 7% firm przemysłowych. Pokazujemy rozwiązanie pośrednie: model 3D hali, na którym MES pokazuje stany maszyn, OEE, zużycie energii i podpowiedzi. Co to daje kierownikowi i zarządowi, ile kosztuje, gdzie są granice i od czego zacząć.",
+      "lang": "pl",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "slug": "hala-3d-caly-zaklad-w-jednym-widoku-ile-jest-wart-lekki-cyfrowy-blizniak-dla-sredniego-zakladu",
+      "status": "published",
+      "tags": [
+        {
+          "value": "digitalTwin",
+          "label": "Digital Twin"
+        },
+        {
+          "value": "smartFactory",
+          "label": "Smart Factory"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "Hala 3D: cały zakład w jednym widoku. Ile jest wart lekki cyfrowy bliźniak dla średniego zakładu"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/the-3d-hall-the-whole-plant-in-one-view-what-a-light-digital-twin-is-worth-to-a-mid-sized-plant.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-hala-3d/cover-hala-3d-en.png",
+      "description": "Large manufacturers spend hundreds of millions of euros on digital twins, while in Poland only 7% of industrial companies use them. We look at the middle ground: a 3D model of the shop floor on which the MES shows machine states, OEE, energy use and hints. What it gives plant managers and the board, what it costs, where its limits are and how to start.",
+      "lang": "en",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "slug": "the-3d-hall-the-whole-plant-in-one-view-what-a-light-digital-twin-is-worth-to-a-mid-sized-plant",
+      "status": "published",
+      "tags": [
+        {
+          "value": "digitalTwin",
+          "label": "Digital Twin"
+        },
+        {
+          "value": "smartFactory",
+          "label": "Smart Factory"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "The 3D Hall: the whole plant in one view. What a light digital twin is worth to a mid-sized plant"
     }
   ]
 }
