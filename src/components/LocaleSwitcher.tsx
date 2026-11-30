@@ -53,9 +53,7 @@ export default function LocaleSwitcher() {
             <Avatar
               alt={t("locale", { locale: cur })}
               className="h-4 !w-4"
-              src={
-                cur == "en" ? `https://flagcdn.com/gb.svg` : `https://flagcdn.com/${cur}.svg`
-              }
+              src={cur == "en" ? `https://flagcdn.com/gb.svg` : `https://flagcdn.com/${cur}.svg`}
             />
           }
         >

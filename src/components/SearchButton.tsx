@@ -13,11 +13,7 @@ const SearchButton = () => {
       siteMetadata.search.provider === "algolia" ? AlgoliaButton : KBarButton
 
     return (
-      <SearchButtonWrapper
-        aria-label={t("search")}
-        role="button"
-        title={t("search")}
-      >
+      <SearchButtonWrapper aria-label={t("search")} role="button" title={t("search")}>
         <svg
           xmlns="http://www.w3.org/2000/svg"
           fill="none"

@@ -1,5 +1,7 @@
 "use client"
 
+import { useTranslations } from "next-intl"
+
 import {
   Toast,
   ToastClose,
@@ -9,7 +11,6 @@ import {
   ToastViewport,
 } from "@/components/ui/Toast"
 import { useToast } from "@/components/ui/UseToast"
-import { useTranslations } from "next-intl"
 
 export function Toaster() {
   const { toasts } = useToast()
