@@ -703,7 +703,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
                     <li key={item.name}>
                       <a
                         href={`#${cases.id}`}
-                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white px-4 shadow-sm hover:border-[#1f6feb] dark:border-white/10 lg:h-20"
+                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white px-4 shadow-sm hover:border-[#1f6feb] lg:h-20 dark:border-white/10"
                       >
                         <Image
                           src={item.logo}
@@ -774,9 +774,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center text-white">
             <h2 className="mb-6 text-3xl font-bold md:text-5xl">{c.cta.title}</h2>
-            <p className="mx-auto mb-10 max-w-2xl text-lg text-blue-50 md:text-xl">
-              {c.cta.text}
-            </p>
+            <p className="mx-auto mb-10 max-w-2xl text-lg text-blue-50 md:text-xl">{c.cta.text}</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link
                 href="/demo"
