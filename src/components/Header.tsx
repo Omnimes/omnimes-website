@@ -2,7 +2,13 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { headerNavLinks, headerNavLinksDropDown } from "@/data/headerNavLinks"
+import {
+  headerContactLink,
+  headerNavLinks,
+  headerProductLinks,
+  headerResources,
+  resolveResourceHref,
+} from "@/data/headerNavLinks"
 import Logo from "@/data/logo.png"
 import {
   Button,
@@ -22,7 +28,8 @@ import {
 } from "@nextui-org/react"
 import { SessionProvider } from "next-auth/react"
 import { useLocale, useTranslations } from "next-intl"
-import { LuBook, LuChevronDown, LuFileText, LuHistory, LuMessageCircle } from "react-icons/lu"
+import { usePathname } from "next/navigation"
+import { LuChevronDown } from "react-icons/lu"
 
 import { localizeHref } from "@/lib/localizeHref"
 import { Notification } from "@/components/Notification"
@@ -32,320 +39,248 @@ import LocaleSwitcher from "./LocaleSwitcher"
 import SearchButton from "./SearchButton"
 import ThemeSwitch from "./ThemeSwitch"
 
+// BO-1554: menu główne — „System MES” i „Zarządzanie energią” (OmniEnergy) jako dwie pozycje
+// produktowe, linki, jedno menu „Zasoby” (dokumentacja, szkolenia, FAQ, nowości, galeria)
+// i „Kontakt” jako przycisk.
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const t = useTranslations("HeaderLinks")
   const locale = useLocale()
+  const pathname = usePathname() ?? ""
 
-  const resolveDropdownHref = (item: (typeof headerNavLinksDropDown)[number]) =>
-    item.hrefByLocale?.[locale === "en" ? "en" : "pl"] ?? item.href
+  const isActive = (href: string) => {
+    const target = localizeHref(href, locale)
+    return pathname === target || pathname.startsWith(`${target}/`)
+  }
 
   const iconClasses = "text-xl text-default-500 pointer-events-none flex-shrink-0"
-
-  const docsLinks = [
-    {
-      title: t("documentationPL"),
-      href: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/wstep-XMdRkBsh9c",
-      icon: LuFileText,
-      color: "primary",
-      external: true,
-    },
-    {
-      title: t("documentationEN"),
-      href: "https://docs.omnimes.com/s/cb8b19e0-ec6d-4e1a-8690-b0ddd67ad1cd/doc/introduction-98dAKUj3hP",
-      icon: LuBook,
-      color: "secondary",
-      external: true,
-    },
-    {
-      title: t("chatDocs"),
-      href: `https://cloud.omnimes.com/askme?lang=${locale === "pl" ? "pl" : "en"}`,
-      icon: LuMessageCircle,
-      color: "success",
-      external: true,
-    },
-    {
-      title: t("changelog"),
-      href: "/changelog",
-      icon: LuHistory,
-      color: "warning",
-      external: false,
-    },
-  ]
+  const contactHref = localizeHref(headerContactLink.href, locale)
 
   return (
     <SessionProvider>
       <Navbar
         isBordered
+        maxWidth="xl"
         isMenuOpen={isMenuOpen}
         onMenuOpenChange={setIsMenuOpen}
         className="navbar !border-border sticky top-0 border-b xl:px-0"
       >
-        <NavbarContent className="min-[690px]:hidden" justify="start">
+        <NavbarContent className="min-[1024px]:hidden" justify="start">
           <NavbarMenuToggle aria-label={isMenuOpen ? t("menuClose") : t("menuOpen")} />
         </NavbarContent>
-        <NavbarContent className="hidden gap-4 min-[690px]:flex" justify="start">
+        <NavbarContent className="gap-4" justify="start">
           <li className="text-medium box-border flex grow basis-0 flex-row flex-nowrap items-center justify-start whitespace-nowrap bg-transparent no-underline">
-            <Image
-              src={Logo.src}
-              alt={"OmniMES logo"}
-              width={40}
-              height={40}
-              className="mr-2"
-              style={{ width: "40px", height: "40px" }}
-            />
             <Link
               href={localizeHref("/", locale)}
-              className="hidden font-bold text-inherit min-[760px]:flex"
+              className="flex items-center gap-2 font-bold text-inherit"
+              aria-label="OmniMES"
             >
-              OmniMES
+              <Image
+                src={Logo.src}
+                alt=""
+                width={40}
+                height={40}
+                style={{ width: "40px", height: "40px" }}
+              />
+              <span className="hidden min-[1180px]:inline">OmniMES</span>
             </Link>
           </li>
         </NavbarContent>
-        <NavbarContent justify="center" className="hidden gap-4 min-[690px]:flex">
-          {/* Pierwszy dropdown - OmniMES */}
-          <Dropdown
-            type="menu"
-            backdrop="blur"
-            showArrow
-            classNames={{
-              base: "before:bg-default-200",
-              content:
-                "py-1 px-1 border border-default-200 bg-gradient-to-br from-white to-default-200 dark:from-default-50 dark:to-black",
-            }}
-            shouldBlockScroll={false}
-            closeOnSelect
-          >
-            <NavbarItem>
-              <DropdownTrigger>
-                <Button
-                  disableRipple
-                  className="text-medium box-border list-none whitespace-nowrap bg-transparent p-0 data-[hover=true]:bg-transparent data-[active=true]:font-semibold"
-                  endContent={<LuChevronDown />}
-                  aria-label={t("ariaTriger")}
-                  aria-labelledby={t("ariaTriger")}
-                  title={t("ariaTriger")}
-                  role="button"
-                >
-                  OmniMES
-                </Button>
-              </DropdownTrigger>
-            </NavbarItem>
-            <DropdownMenu
-              key={"omniMESDropDown"}
-              aria-label={t("omniMESDropDown")}
-              className="w-[500px]"
-              itemClasses={{
-                base: "gap-4",
-              }}
-              variant="faded"
-            >
-              <DropdownSection title={t("titleSectionDropDown2")} showDivider>
-                {headerNavLinksDropDown.slice(0, 1).map((item) => {
-                  return (
-                    <DropdownItem
-                      key={item.href}
-                      href={localizeHref(resolveDropdownHref(item), locale)}
-                      target={item.external ? "_blank" : undefined}
-                      rel={item.external ? "noopener noreferrer" : undefined}
-                      description={t(item.desc)}
-                      startContent={
-                        <item.icon size={25} color={item.color} className={iconClasses} />
-                      }
-                      classNames={{
-                        base: "gap-4",
-                        description: "text-wrap text-gray-400 whitespace-normal",
-                      }}
-                    >
-                      {t(item.title)}
-                    </DropdownItem>
-                  )
-                })}
-              </DropdownSection>
-              <DropdownSection title={t("titleSectionDropDown4")}>
-                {headerNavLinksDropDown.slice(1).map((item) => {
-                  return (
-                    <DropdownItem
-                      key={item.href}
-                      href={localizeHref(resolveDropdownHref(item), locale)}
-                      target={item.external ? "_blank" : undefined}
-                      rel={item.external ? "noopener noreferrer" : undefined}
-                      description={t(item.desc)}
-                      startContent={
-                        <item.icon size={25} color={item.color} className={iconClasses} />
-                      }
-                      classNames={{
-                        base: "gap-4",
-                        description: "text-wrap text-gray-400 whitespace-normal",
-                      }}
-                    >
-                      {t(item.title)}
-                    </DropdownItem>
-                  )
-                })}
-              </DropdownSection>
-            </DropdownMenu>
-          </Dropdown>
 
-          {/* Drugi dropdown - Dokumentacja */}
-          <Dropdown
-            type="menu"
-            backdrop="blur"
-            showArrow
-            classNames={{
-              base: "before:bg-default-200",
-              content:
-                "py-1 px-1 border border-default-200 bg-gradient-to-br from-white to-default-200 dark:from-default-50 dark:to-black",
-            }}
-            shouldBlockScroll={false}
-            closeOnSelect
-          >
-            <NavbarItem>
-              <DropdownTrigger>
-                <Button
-                  disableRipple
-                  className="text-medium box-border list-none whitespace-nowrap bg-transparent p-0 data-[hover=true]:bg-transparent data-[active=true]:font-semibold"
-                  endContent={<LuChevronDown />}
-                  aria-label={t("documentation")}
-                  title={t("documentation")}
-                  role="button"
+        <NavbarContent justify="center" className="hidden gap-5 min-[1024px]:flex">
+          {headerProductLinks.map((p) => (
+            <NavbarItem key={p.href} isActive={isActive(p.href)}>
+              <Link
+                href={localizeHref(p.href, locale)}
+                color="foreground"
+                title={t(p.aria ?? p.title)}
+                aria-label={t(p.aria ?? p.title)}
+                className="flex flex-col items-start leading-tight"
+              >
+                <span
+                  className={`whitespace-nowrap font-semibold ${
+                    isActive(p.href) ? "text-[#7c3aed] dark:text-[#c4a7ff]" : ""
+                  }`}
                 >
-                  {t("documentation")}
-                </Button>
-              </DropdownTrigger>
+                  {t(p.title)}
+                </span>
+                <span className="text-tiny font-medium uppercase tracking-wider text-default-500">
+                  {t(p.sub)}
+                </span>
+              </Link>
             </NavbarItem>
-            <DropdownMenu
-              key={"docsDropDown"}
-              aria-label={t("documentation")}
-              className="w-[300px]"
-              itemClasses={{
-                base: "gap-4",
-              }}
-              variant="faded"
-            >
-              {docsLinks.map((item) => {
-                return (
-                  <DropdownItem
-                    key={item.href}
-                    href={localizeHref(item.href, locale)}
-                    target={item.external ? "_blank" : undefined}
-                    rel={item.external ? "noopener noreferrer" : undefined}
-                    startContent={
-                      <item.icon size={25} color={item.color} className={iconClasses} />
-                    }
-                    classNames={{
-                      base: "gap-4",
-                    }}
-                  >
-                    {item.title}
-                  </DropdownItem>
-                )
-              })}
-            </DropdownMenu>
-          </Dropdown>
+          ))}
+
+          <li aria-hidden="true" className="h-8 w-px bg-default-200" />
 
           {headerNavLinks
             .filter((link) => link.href !== "/")
             .map((link) => (
-              <NavbarItem key={link.title}>
+              <NavbarItem key={link.title} isActive={isActive(link.href)}>
                 <Link
                   href={localizeHref(link.href, locale)}
                   color="foreground"
-                  isExternal={link.external}
-                  showAnchorIcon={link.external}
-                  target={link.external ? "_blank" : undefined}
-                  rel={link.external ? "noopener noreferrer" : undefined}
+                  className={`whitespace-nowrap ${
+                    isActive(link.href) ? "font-semibold text-[#7c3aed] dark:text-[#c4a7ff]" : ""
+                  }`}
                 >
-                  {t(`${link.title}`)}
+                  {t(link.title)}
                 </Link>
               </NavbarItem>
             ))}
-        </NavbarContent>
-        <NavbarContent justify="end" className="hidden items-center justify-center sm:flex">
-          <li className="flex items-center justify-center">
-            <LocaleSwitcher />
-          </li>
-          <li className="flex items-center justify-center">
-            <UserAccountNavClient />
-          </li>
-          <Notification />
-          <li className="flex items-center justify-center">
-            <SearchButton />
-          </li>
-          <li className="flex items-center justify-center">
-            <ThemeSwitch />
-          </li>
-        </NavbarContent>
-        <NavbarContent justify="center" className="flex sm:hidden">
-          <li className="flex items-center justify-center">
-            <LocaleSwitcher />
-          </li>
-          <li className="flex items-center justify-center">
-            <UserAccountNavClient />
-          </li>
-          <Notification />
-          <li className="flex items-center justify-center">
-            <SearchButton />
-          </li>
-          <li className="flex items-center justify-center">
-            <ThemeSwitch />
-          </li>
-        </NavbarContent>
-        <NavbarMenu>
-          <NavbarMenuItem>
-            <Link href={localizeHref("/", locale)} color="foreground" size="lg">
-              {t("home")}
-            </Link>
-          </NavbarMenuItem>
-          {headerNavLinks
-            .filter((link) => link.href !== "/")
-            .map((link) => (
-              <NavbarMenuItem key={link.title}>
-                <Link
-                  href={localizeHref(link.href, locale)}
-                  color="foreground"
-                  size="lg"
-                  isExternal={link.external}
-                  showAnchorIcon={link.external}
-                  target={link.external ? "_blank" : undefined}
-                  rel={link.external ? "noopener noreferrer" : undefined}
+
+          {/* Menu „Zasoby” */}
+          <Dropdown
+            type="menu"
+            backdrop="blur"
+            showArrow
+            classNames={{
+              base: "before:bg-default-200",
+              content:
+                "py-1 px-1 border border-default-200 bg-gradient-to-br from-white to-default-200 dark:from-default-50 dark:to-black",
+            }}
+            shouldBlockScroll={false}
+            closeOnSelect
+          >
+            <NavbarItem>
+              <DropdownTrigger>
+                <Button
+                  disableRipple
+                  className="text-medium box-border list-none whitespace-nowrap bg-transparent p-0 data-[hover=true]:bg-transparent data-[active=true]:font-semibold"
+                  endContent={<LuChevronDown />}
+                  aria-label={t("resourcesAria")}
+                  title={t("resourcesAria")}
                 >
-                  {t(`${link.title}`)}
-                </Link>
-              </NavbarMenuItem>
-            ))}
-          <Divider />
-          {headerNavLinksDropDown.map((link) => (
-            <NavbarMenuItem key={link.title}>
+                  {t("resources")}
+                </Button>
+              </DropdownTrigger>
+            </NavbarItem>
+            <DropdownMenu
+              key="resourcesDropDown"
+              aria-label={t("resources")}
+              className="w-[min(460px,90vw)]"
+              itemClasses={{ base: "gap-4" }}
+              variant="faded"
+            >
+              {headerResources.map((section, i) => (
+                <DropdownSection
+                  key={section.title}
+                  title={t(section.title)}
+                  showDivider={i < headerResources.length - 1}
+                >
+                  {section.items.map((item) => (
+                    <DropdownItem
+                      key={item.title}
+                      href={localizeHref(resolveResourceHref(item, locale), locale)}
+                      target={item.external ? "_blank" : undefined}
+                      rel={item.external ? "noopener noreferrer" : undefined}
+                      description={t(item.desc)}
+                      startContent={
+                        <item.icon size={25} color={item.color} className={iconClasses} />
+                      }
+                      classNames={{
+                        base: "gap-4",
+                        description: "text-wrap text-gray-500 whitespace-normal",
+                      }}
+                    >
+                      {t(item.title)}
+                    </DropdownItem>
+                  ))}
+                </DropdownSection>
+              ))}
+            </DropdownMenu>
+          </Dropdown>
+
+          <NavbarItem>
+            <Link
+              href={contactHref}
+              className="whitespace-nowrap rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-2 font-semibold text-white shadow-md transition-transform hover:scale-105"
+            >
+              {t(headerContactLink.title)}
+            </Link>
+          </NavbarItem>
+        </NavbarContent>
+
+        <NavbarContent justify="end" className="items-center justify-center gap-2">
+          <li className="flex items-center justify-center">
+            <LocaleSwitcher />
+          </li>
+          <li className="flex items-center justify-center">
+            <UserAccountNavClient />
+          </li>
+          <Notification />
+          <li className="flex items-center justify-center">
+            <SearchButton />
+          </li>
+          <li className="flex items-center justify-center">
+            <ThemeSwitch />
+          </li>
+        </NavbarContent>
+
+        <NavbarMenu>
+          {headerProductLinks.map((p) => (
+            <NavbarMenuItem key={p.href}>
               <Link
-                href={localizeHref(resolveDropdownHref(link), locale)}
+                href={localizeHref(p.href, locale)}
                 color="foreground"
                 size="lg"
-                isExternal={link.external}
-                showAnchorIcon={link.external}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noopener noreferrer" : undefined}
+                className="flex flex-col items-start leading-tight"
+                onPress={() => setIsMenuOpen(false)}
               >
-                {t(`${link.title}`)}
+                <span className="font-semibold">{t(p.title)}</span>
+                <span className="text-tiny uppercase tracking-wider text-default-500">
+                  {t(p.sub)}
+                </span>
               </Link>
             </NavbarMenuItem>
           ))}
           <Divider />
-          {/* Dodanie linków dokumentacji do menu mobilnego */}
-          {docsLinks.map((link) => (
+          {headerNavLinks.map((link) => (
             <NavbarMenuItem key={link.title}>
               <Link
                 href={localizeHref(link.href, locale)}
                 color="foreground"
                 size="lg"
-                isExternal={link.external}
-                showAnchorIcon={link.external}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noopener noreferrer" : undefined}
+                onPress={() => setIsMenuOpen(false)}
               >
-                {link.title}
+                {t(link.title)}
               </Link>
             </NavbarMenuItem>
+          ))}
+          <NavbarMenuItem>
+            <Link
+              href={contactHref}
+              size="lg"
+              className="font-semibold text-[#7c3aed] dark:text-[#c4a7ff]"
+              onPress={() => setIsMenuOpen(false)}
+            >
+              {t(headerContactLink.title)}
+            </Link>
+          </NavbarMenuItem>
+          {headerResources.map((section) => (
+            <div key={section.title} className="flex flex-col gap-2">
+              <Divider />
+              <p className="text-tiny font-semibold uppercase tracking-wider text-default-500">
+                {t(section.title)}
+              </p>
+              {section.items.map((item) => (
+                <NavbarMenuItem key={item.title}>
+                  <Link
+                    href={localizeHref(resolveResourceHref(item, locale), locale)}
+                    color="foreground"
+                    size="lg"
+                    isExternal={item.external}
+                    showAnchorIcon={item.external}
+                    target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
+                    className="gap-3"
+                  >
+                    <item.icon size={20} color={item.color} />
+                    {t(item.title)}
+                  </Link>
+                </NavbarMenuItem>
+              ))}
+            </div>
           ))}
         </NavbarMenu>
       </Navbar>

@@ -1,59 +1,124 @@
 import { IconType } from "react-icons/lib"
-import { LuAtom, LuCable, LuCombine, LuGalleryHorizontalEnd, LuSignature } from "react-icons/lu"
+import {
+  LuBookOpen,
+  LuCircleHelp,
+  LuHistory,
+  LuImages,
+  LuMessageCircle,
+  LuNewspaper,
+  LuYoutube,
+} from "react-icons/lu"
+
+// BO-1554: menu główne. Dwie pozycje produktowe (kategoria + marka pod spodem),
+// potem zwykłe linki, menu „Zasoby” i przycisk „Kontakt”.
+export const headerProductLinks: ProductLink[] = [
+  // BO-1553: strona „System MES” — link z każdej podstrony
+  { href: "/system-mes", title: "system-mes", sub: "system-mes-sub" },
+  { href: "/omnienergy", title: "energy", sub: "energySub", aria: "energyTitle" },
+]
 
 export const headerNavLinks: NavLink[] = [
   { href: "/", title: "home" },
-  // BO-1553: strona „System MES” w menu — link z każdej podstrony
-  { href: "/system-mes", title: "system-mes" },
-  // { href: "/omnienergy", title: "omniEnergy" },
-  { href: "https://www.youtube.com/@omni-mes", title: "courses", external: true },
   { href: "/implementation", title: "implementation" },
   { href: "/blog", title: "blog" },
-  { href: "/news", title: "news" },
   { href: "/about", title: "about" },
-  { href: "/contact", title: "contact" },
 ]
 
-export const headerNavLinksDropDown: NavLinkDrop[] = [
-  // Oferta wyłączona (2026-05-08) — wpis zachowany do potencjalnego przywrócenia.
-  // {
-  //   href: "/offer",
-  //   title: "offer",
-  //   desc: "offerDesc",
-  //   icon: LuSignature,
-  //   color: "#9455d3",
-  // },
-  // Funkcje (project) wyłączone (2026-05-11) — wpis zachowany do przywrócenia.
-  // { href: "/project", title: "project", desc: "projectDesc", icon: LuAtom, color: "#0070f0" },
-  // { href: '/demo', title: 'demo', desc: 'demoDesc', icon: LuMonitorStop , color: '#c7861f' },
-  // News (Nowości w OmniMES) przeniesione do głównego menu (2026-05-21) — wpis zachowany do przywrócenia.
-  // {
-  //   href: "/news",
-  //   title: "news",
-  //   desc: "NewsDesc",
-  //   icon: LuCombine,
-  //   color: "#18c964",
-  // },
+export const headerContactLink: NavLink = { href: "/contact", title: "contact" }
+
+// Menu „Zasoby” (dawniej „OmniMES ▾” z FAQ i Galerią oraz osobne „Dokumentacja ▾”).
+// Oferta (/offer, wyłączona 2026-05-08), Funkcje (/project, 2026-05-11) i Pulpit demo
+// zostają poza menu.
+export const headerResources: ResourceSection[] = [
   {
-    href: "/faq",
-    hrefByLocale: {
-      en: "https://docs.omnimes.com/s/cb8b19e0-ec6d-4e1a-8690-b0ddd67ad1cd/doc/faq-IFQjCNYt1Q",
-      pl: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/faq-XN4QKuFPZL",
-    },
-    title: "faq",
-    desc: "faqDesc",
-    icon: LuCable,
-    color: "#f31260",
-    external: true,
+    title: "resourcesHelp",
+    items: [
+      {
+        href: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/wstep-XMdRkBsh9c",
+        hrefByLocale: {
+          pl: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/wstep-XMdRkBsh9c",
+          en: "https://docs.omnimes.com/s/cb8b19e0-ec6d-4e1a-8690-b0ddd67ad1cd/doc/introduction-98dAKUj3hP",
+        },
+        title: "documentation",
+        desc: "docsDesc",
+        icon: LuBookOpen,
+        color: "#0070f0",
+        external: true,
+      },
+      {
+        href: "https://cloud.omnimes.com/askme?lang=pl",
+        hrefByLocale: {
+          pl: "https://cloud.omnimes.com/askme?lang=pl",
+          en: "https://cloud.omnimes.com/askme?lang=en",
+        },
+        title: "chatDocs",
+        desc: "chatDocsDesc",
+        icon: LuMessageCircle,
+        color: "#18c964",
+        external: true,
+      },
+      {
+        href: "https://www.youtube.com/@omni-mes",
+        title: "coursesVideo",
+        desc: "coursesDesc",
+        icon: LuYoutube,
+        color: "#f31260",
+        external: true,
+      },
+      {
+        href: "/faq",
+        hrefByLocale: {
+          en: "https://docs.omnimes.com/s/cb8b19e0-ec6d-4e1a-8690-b0ddd67ad1cd/doc/faq-IFQjCNYt1Q",
+          pl: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/faq-XN4QKuFPZL",
+        },
+        title: "faq",
+        desc: "faqShortDesc",
+        icon: LuCircleHelp,
+        color: "#9455d3",
+        external: true,
+      },
+    ],
   },
   {
-    href: "/gallery",
-    title: "gallery",
-    desc: "galleryDesc",
-    icon: LuGalleryHorizontalEnd,
-    color: "#c7861f",
+    title: "resourcesNewsSection",
+    items: [
+      {
+        href: "/news",
+        title: "news",
+        desc: "newsShortDesc",
+        icon: LuNewspaper,
+        color: "#b249f8",
+      },
+      {
+        href: "/changelog",
+        title: "changelog",
+        desc: "changelogDesc",
+        icon: LuHistory,
+        color: "#c7861f",
+      },
+      {
+        href: "/gallery",
+        title: "gallery",
+        desc: "galleryShortDesc",
+        icon: LuImages,
+        color: "#0e9384",
+      },
+    ],
   },
 ]
+
+export const resolveResourceHref = (item: ResourceLink, locale: string) =>
+  item.hrefByLocale?.[locale === "en" ? "en" : "pl"] ?? item.href
+
+type ProductLink = {
+  href: string
+  /** Klucz tłumaczenia: kategoria (duży tekst). */
+  title: string
+  /** Klucz tłumaczenia: marka (mały tekst pod spodem). */
+  sub: string
+  /** Klucz tłumaczenia pełnej nazwy (title/aria-label), gdy inna niż tytuł. */
+  aria?: string
+}
 
 type NavLink = {
   href: string
@@ -61,7 +126,7 @@ type NavLink = {
   external?: boolean
 }
 
-type NavLinkDrop = {
+export type ResourceLink = {
   href: string
   /** When set, overrides `href` based on active locale (used for external locale-specific docs). */
   hrefByLocale?: { en: string; pl: string }
@@ -71,3 +136,5 @@ type NavLinkDrop = {
   color: string
   external?: boolean
 }
+
+type ResourceSection = { title: string; items: ResourceLink[] }

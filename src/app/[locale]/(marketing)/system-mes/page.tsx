@@ -5,14 +5,80 @@ import { ReactNode } from "react"
 import Image from "next/image"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { siteMetadata } from "@/data/siteMetadata"
-import { MesBlock, systemMesContent } from "@/data/systemMes"
+import { MesBlock, MesIcon, systemMesContent } from "@/data/systemMes"
 import { setRequestLocale } from "next-intl/server"
+import { IconType } from "react-icons/lib"
+import {
+  LuBadgeCheck,
+  LuBellRing,
+  LuBlocks,
+  LuBot,
+  LuBuilding2,
+  LuCable,
+  LuCalendarClock,
+  LuClipboardCheck,
+  LuCog,
+  LuCpu,
+  LuDatabase,
+  LuFactory,
+  LuGauge,
+  LuGitBranch,
+  LuLeaf,
+  LuMonitor,
+  LuPackageCheck,
+  LuShieldCheck,
+  LuSparkles,
+  LuTablet,
+  LuTrendingUp,
+  LuWrench,
+  LuZap,
+} from "react-icons/lu"
 
 import { localizeHref } from "@/lib/localizeHref"
 import Link from "@/components/LocaleLink"
 import { genPageMetadata } from "@/app/seo"
 
 const PATH = "/system-mes"
+
+// BO-1554: ikony kart, poziomów ISA-95 i korzyści (nazwy w src/data/systemMes.ts).
+const ICONS: Record<MesIcon, IconType> = {
+  gauge: LuGauge,
+  calendar: LuCalendarClock,
+  tablet: LuTablet,
+  cable: LuCable,
+  wrench: LuWrench,
+  badge: LuBadgeCheck,
+  branch: LuGitBranch,
+  zap: LuZap,
+  sparkles: LuSparkles,
+  blocks: LuBlocks,
+  shield: LuShieldCheck,
+  bot: LuBot,
+  trending: LuTrendingUp,
+  bell: LuBellRing,
+  database: LuDatabase,
+  package: LuPackageCheck,
+  leaf: LuLeaf,
+  clipboard: LuClipboardCheck,
+  building: LuBuilding2,
+  factory: LuFactory,
+  monitor: LuMonitor,
+  cpu: LuCpu,
+  cog: LuCog,
+}
+
+function IconBadge({ icon, size = "md" }: { icon: MesIcon; size?: "md" | "lg" }) {
+  const Icon = ICONS[icon]
+  const box = size === "lg" ? "size-14 rounded-2xl" : "size-12 rounded-xl"
+  return (
+    <span
+      aria-hidden="true"
+      className={`${box} flex shrink-0 items-center justify-center bg-gradient-to-tr from-[#FF1CF7]/15 to-[#b249f8]/20 text-[#7c3aed] ring-1 ring-purple-200 dark:text-[#c4a7ff] dark:ring-purple-800/60`}
+    >
+      <Icon className={size === "lg" ? "size-7" : "size-6"} />
+    </span>
+  )
+}
 
 function content(locale: string) {
   return systemMesContent[locale === "pl" ? "pl" : "en"]
@@ -80,7 +146,10 @@ function Block({ block }: { block: MesBlock }) {
       return (
         <ul className="space-y-3">
           {block.items.map((item) => (
-            <li key={item} className="flex items-start gap-3 text-lg text-gray-700 dark:text-neutral-300">
+            <li
+              key={item}
+              className="flex items-start gap-3 text-lg text-gray-700 dark:text-neutral-300"
+            >
               <Check />
               <span>
                 <RichText text={item} />
@@ -152,8 +221,13 @@ function Block({ block }: { block: MesBlock }) {
           {block.items.map((card) => (
             <div
               key={card.title}
-              className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
+              className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md dark:border-neutral-800 dark:bg-neutral-900"
             >
+              {card.icon && (
+                <div className="mb-4">
+                  <IconBadge icon={card.icon} />
+                </div>
+              )}
               <h3 className="mb-2 text-lg font-semibold text-gray-900 dark:text-neutral-50">
                 {card.title}
               </h3>
@@ -188,6 +262,90 @@ function Block({ block }: { block: MesBlock }) {
             </li>
           ))}
         </ol>
+      )
+    case "isa95":
+      // Piramida ISA-95: poziom 4 (ERP) na górze, najwęższy; MES wyróżniony.
+      return (
+        <figure className="space-y-2">
+          {block.levels.map((lv, i) => {
+            const mes = lv.level === "3"
+            const width = ["md:w-[64%]", "md:w-[73%]", "md:w-[82%]", "md:w-[91%]", "md:w-full"][i]
+            return (
+              <div
+                key={lv.level}
+                className={`mx-auto flex w-full items-center gap-4 rounded-2xl px-5 py-4 ${width} ${
+                  mes
+                    ? "bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] text-white shadow-lg shadow-purple-500/20"
+                    : "border border-gray-200 bg-gray-50 dark:border-neutral-800 dark:bg-neutral-900"
+                }`}
+              >
+                {mes ? (
+                  <span
+                    aria-hidden="true"
+                    className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-white/20"
+                  >
+                    {(() => {
+                      const Icon = ICONS[lv.icon]
+                      return <Icon className="size-6" />
+                    })()}
+                  </span>
+                ) : (
+                  <IconBadge icon={lv.icon} />
+                )}
+                <div className="min-w-0">
+                  <p
+                    className={`text-xs font-semibold uppercase tracking-wider ${
+                      mes ? "text-white/80" : "text-gray-500 dark:text-neutral-400"
+                    }`}
+                  >
+                    ISA-95 · {lv.level}
+                  </p>
+                  <p
+                    className={`text-lg font-bold ${mes ? "text-white" : "text-gray-900 dark:text-neutral-50"}`}
+                  >
+                    {lv.name}
+                  </p>
+                  <p
+                    className={`text-sm md:text-base ${mes ? "text-white/90" : "text-gray-600 dark:text-neutral-400"}`}
+                  >
+                    {lv.body}
+                  </p>
+                </div>
+              </div>
+            )
+          })}
+        </figure>
+      )
+    case "screens":
+      return (
+        <div className="grid gap-6 md:grid-cols-2">
+          {block.items.map((sc) => (
+            <figure
+              key={sc.src}
+              className="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
+            >
+              <a href={sc.src} target="_blank" rel="noopener" className="block overflow-hidden">
+                <div className="flex items-center gap-1.5 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-neutral-800 dark:bg-neutral-800/60">
+                  <span className="size-2.5 rounded-full bg-red-400" />
+                  <span className="size-2.5 rounded-full bg-yellow-400" />
+                  <span className="size-2.5 rounded-full bg-green-400" />
+                </div>
+                <Image
+                  src={sc.src}
+                  alt={sc.alt}
+                  width={1400}
+                  height={875}
+                  sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
+                  className="aspect-[16/10] h-auto w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                />
+              </a>
+              <figcaption className="space-y-1 p-5">
+                <p className="font-semibold text-gray-900 dark:text-neutral-50">{sc.title}</p>
+                <p className="text-sm text-gray-600 dark:text-neutral-400">{sc.caption}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       )
   }
 }
@@ -362,9 +520,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               <h2 className="text-3xl font-bold text-gray-900 md:text-4xl dark:text-neutral-50">
                 {s.title}
               </h2>
-              {s.lead && (
-                <p className="text-xl text-gray-600 dark:text-neutral-400">{s.lead}</p>
-              )}
+              {s.lead && <p className="text-xl text-gray-600 dark:text-neutral-400">{s.lead}</p>}
               {s.blocks.map((b, i) => (
                 <Block key={i} block={b} />
               ))}

@@ -92,7 +92,7 @@ export default function CookieConsent() {
   if (!open) return null
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 mx-auto max-w-3xl rounded-t-2xl bg-white p-4 shadow-lg ring-1 ring-black/10 md:bottom-6 md:rounded-2xl md:p-6">
+    <div className="fixed inset-x-0 bottom-0 z-50 mx-auto max-w-3xl rounded-t-2xl bg-white p-4 shadow-lg ring-1 ring-black/10 md:bottom-6 md:left-6 md:right-auto md:mx-0 md:max-w-md md:rounded-2xl md:p-5">
       <div className="mb-3 text-sm text-gray-700">{t("message")}</div>
 
       {showDetails && (

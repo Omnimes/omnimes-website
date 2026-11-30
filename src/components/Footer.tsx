@@ -18,6 +18,7 @@ export const Footer = () => {
     "faq",
     "offer",
     "system-mes",
+    "omnienergy",
     "privacy-policy",
     "security",
     "tags",

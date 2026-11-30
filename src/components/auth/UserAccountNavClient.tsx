@@ -1,7 +1,6 @@
 "use client"
 
 import Link from "next/link"
-import { Skeleton } from "@nextui-org/react"
 import { User } from "next-auth"
 import { signOut, useSession } from "next-auth/react"
 import { useTranslations } from "next-intl"
@@ -22,34 +21,14 @@ export interface MyUser extends User {
 }
 
 export function UserAccountNavClient() {
-  const { status, data: session } = useSession()
+  const { data: session } = useSession()
   const user: Pick<MyUser, "name" | "image" | "email" | "role"> | undefined = session?.user
   const t = useTranslations("DropdownNav")
 
-  if (status == "loading" && user == undefined) {
-    return <Skeleton className="size-7 rounded" />
-  }
+  // BO-1554: portal partnera (logowanie, rejestracja) nie jest skończony — gość nie widzi
+  // ikony konta. Zalogowany użytkownik (np. admin z /pl/login) widzi swoje menu jak dotąd.
   if (user == undefined) {
-    return (
-      <DropdownMenu>
-        <DropdownMenuTrigger
-          aria-label={t("DropDownTriggerUserUndefined")}
-          aria-labelledby={t("DropDownTriggerUserUndefined")}
-          title={t("DropDownTriggerUserUndefined")}
-          role="button"
-        >
-          <UserAvatar user={{ name: null, image: null }} className="size-7" />
-        </DropdownMenuTrigger>
-        <DropdownMenuContent align="end">
-          <DropdownMenuItem asChild>
-            <Link href="/login">{t("login")}</Link>
-          </DropdownMenuItem>
-          <DropdownMenuItem asChild>
-            <Link href="/register">{t("register")}</Link>
-          </DropdownMenuItem>
-        </DropdownMenuContent>
-      </DropdownMenu>
-    )
+    return null
   }
   return (
     <DropdownMenu>

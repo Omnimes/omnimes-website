@@ -20,6 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description,
     keywords,
     localeShort,
+    // BO-1554: niedokończony portal partnera — poza wynikami Google
+    noindex: true,
   }
   return genPageMetadata(obj)
 }

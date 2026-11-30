@@ -7,9 +7,40 @@ export type MesBlock =
   | { type: "p"; text: string }
   | { type: "list"; items: string[] }
   | { type: "table"; head: string[]; rows: string[][] }
-  | { type: "cards"; items: { title: string; body: string; href?: string; linkLabel?: string }[] }
+  | {
+      type: "cards"
+      items: { title: string; body: string; href?: string; linkLabel?: string; icon?: MesIcon }[]
+    }
+  | { type: "isa95"; levels: { level: string; name: string; body: string; icon: MesIcon }[] }
+  | { type: "screens"; items: { src: string; title: string; caption: string; alt: string }[] }
   | { type: "steps"; items: { title: string; body: string }[] }
   | { type: "callout"; title: string; text: string }
+
+// Nazwy ikon (mapowane na react-icons w page.tsx) — dane zostają zwykłym TS bez JSX.
+export type MesIcon =
+  | "gauge"
+  | "calendar"
+  | "tablet"
+  | "cable"
+  | "wrench"
+  | "badge"
+  | "branch"
+  | "zap"
+  | "sparkles"
+  | "blocks"
+  | "shield"
+  | "bot"
+  | "trending"
+  | "bell"
+  | "database"
+  | "package"
+  | "leaf"
+  | "clipboard"
+  | "building"
+  | "factory"
+  | "monitor"
+  | "cpu"
+  | "cog"
 
 export type MesSection = { id: string; title: string; lead?: string; blocks: MesBlock[] }
 
@@ -90,13 +121,13 @@ const pl: MesContent = {
           text: "Międzynarodowa norma ISA-95 (IEC 62264) dzieli systemy fabryki na poziomy. Poziomy 0–2 to proces, czujniki, sterowniki PLC i systemy SCADA/HMI. Poziom 4 to planowanie biznesowe, czyli ERP. System MES zajmuje poziom 3: zarządzanie operacjami produkcyjnymi. Działa w skali minut, zmian i zleceń – szybciej niż ERP, który planuje w dniach i tygodniach, i mądrzej niż SCADA, która widzi pojedyncze sygnały, ale nie wie, do którego zlecenia należą.",
         },
         {
-          type: "list",
-          items: [
-            "Poziom 4 – ERP: zamówienia, plan produkcji, magazyn, księgowość.",
-            "Poziom 3 – MES: zlecenia na hali, harmonogram, OEE, jakość, genealogia partii, utrzymanie ruchu.",
-            "Poziom 2 – SCADA i HMI: wizualizacja i nadzór nad procesem.",
-            "Poziom 1 – sterowniki PLC, czujniki i liczniki.",
-            "Poziom 0 – maszyny i sam proces produkcyjny.",
+          type: "isa95",
+          levels: [
+            { level: "4", name: "ERP", body: "Zamówienia, plan produkcji, magazyn, księgowość. Skala: dni i tygodnie.", icon: "building" },
+            { level: "3", name: "MES", body: "Zlecenia na hali, harmonogram, OEE, jakość, genealogia partii, utrzymanie ruchu. Skala: minuty, zmiany, zlecenia.", icon: "factory" },
+            { level: "2", name: "SCADA i HMI", body: "Wizualizacja i nadzór nad procesem. Skala: sekundy.", icon: "monitor" },
+            { level: "1", name: "PLC, czujniki, liczniki", body: "Sterowanie maszynami i pomiary. Skala: milisekundy.", icon: "cpu" },
+            { level: "0", name: "Maszyny i proces", body: "Sam proces produkcyjny.", icon: "cog" },
           ],
         },
       ],
@@ -153,51 +184,108 @@ const pl: MesContent = {
           items: [
             {
               title: "Monitoring maszyn i OEE",
+              icon: "gauge",
               body: "Stan każdej maszyny na żywo, przestoje z przyczynami i wskaźnik OEE (dostępność × wydajność × jakość) liczony według ISO 22400. Widzisz także mikroprzestoje, które w ręcznych raportach giną.",
               href: "/blog/efektywne-utrzymanie-ruchu-jak-system-mes-pomaga-w-minimalizacji-mikroprzestojow-w-produkcji",
               linkLabel: "Jak MES ogranicza mikroprzestoje",
             },
             {
               title: "Zlecenia i harmonogram produkcji",
+              icon: "calendar",
               body: "Zlecenia z ERP trafiają do harmonogramu z wykrywaniem kolizji i kontrolą dostępności materiału. Postęp zlecenia jest liczony automatycznie z liczników maszyn.",
             },
             {
               title: "Panel operatora",
+              icon: "tablet",
               body: "Operator na tablecie przy maszynie rozpoczyna i kończy zlecenie, podaje przyczynę postoju, zgłasza awarię ze zdjęciem i potwierdza instrukcje stanowiskowe.",
             },
             {
               title: "Zbieranie danych z maszyn",
+              icon: "cable",
               body: "Dane trafiają do MES automatycznie przez MQTT i Sparkplug B. Starsze maszyny podłączamy przez bramki obsługujące ponad 300 protokołów (m.in. S7, Modbus, OPC UA), bez wymiany sterownika.",
               href: "/blog/jak-skomunikowac-starsze-maszyny-produkcyjne-z-systemem-mes",
               linkLabel: "Jak podłączyć starsze maszyny",
             },
             {
               title: "Utrzymanie ruchu",
+              icon: "wrench",
               body: "Zgłoszenia awarii, przeglądy według kalendarza lub motogodzin, części zamienne z magazynu oraz wskaźniki MTBF i MTTR dla każdej maszyny.",
             },
             {
               title: "Jakość i SPC",
+              icon: "badge",
               body: "Plany kontroli, karty SPC i rejestr braków powiązany ze zleceniem, maszyną i zmianą. Odchylenia widać, zanim powstanie cała partia złych wyrobów.",
               href: "/blog/systemy-mes-z-analityka-danych-w-czasie-rzeczywistym-rewolucja-w-kontroli-jakosci-produkcji",
               linkLabel: "MES w kontroli jakości",
             },
             {
               title: "Identyfikowalność i genealogia partii",
+              icon: "branch",
               body: "Z jakich partii materiału, na której maszynie i przy jakich parametrach powstał wyrób. Wycofanie produktu przećwiczysz przed audytem BRCGS lub IFS.",
               href: "/blog/traceability-w-mes-genealogia-wyrobu-digital-product-passport-5-miesiecy-do-18-lutego-2027",
               linkLabel: "Genealogia wyrobu w MES",
             },
             {
               title: "Energia na sztukę",
+              icon: "zap",
               body: "Moduł OmniEnergy liczy kWh, koszt i CO2 na maszynę, zlecenie i sztukę oraz dostarcza dane do ISO 50001 i raportu ESRS.",
               href: "/omnienergy",
               linkLabel: "Poznaj OmniEnergy",
             },
             {
               title: "Raporty i asystent AI",
+              icon: "sparkles",
               body: "Raporty zmianowe, Pareto strat i pulpity bez arkuszy kalkulacyjnych. O wyniki produkcji zapytasz asystenta AI przez otwarty standard MCP – z uprawnieniami użytkownika.",
               href: "/blog/model-context-protocol-mcp-nowy-standard-integracji-ai-z-systemami-mes",
               linkLabel: "AI i MES: standard MCP",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ekrany-systemu-mes",
+      title: "Jak wygląda system MES? Ekrany OmniMES",
+      lead: "Prawdziwe widoki systemu z instancji demonstracyjnej – tak pracuje kierownik produkcji, utrzymanie ruchu i energetyk.",
+      blocks: [
+        {
+          type: "screens",
+          items: [
+            {
+              src: "/images/system-mes/pl/monitoring.webp",
+              title: "Monitoring maszyn na żywo",
+              caption: "Stan każdej maszyny, ostatnia zmiana stanu i zużycie mediów – także w trybie TV na hali.",
+              alt: "Monitoring maszyn w systemie MES OmniMES: produkcja, postój nieplanowany i awaria na liczniku",
+            },
+            {
+              src: "/images/system-mes/pl/oee.webp",
+              title: "OEE i koszt przestojów",
+              caption: "Dostępność OEE, przestoje i ich koszt w złotych oraz struktura czasu pracy każdej maszyny.",
+              alt: "Panel OEE i kosztu przestojów w systemie MES OmniMES",
+            },
+            {
+              src: "/images/system-mes/pl/hala-3d.webp",
+              title: "Hala 3D – cyfrowy bliźniak",
+              caption: "Model hali ze stanami i OEE maszyn na żywo oraz rekomendacjami zużycia mediów.",
+              alt: "Hala 3D w OmniMES: model zakładu ze stanem maszyn i OEE",
+            },
+            {
+              src: "/images/system-mes/pl/utrzymanie-ruchu.webp",
+              title: "Utrzymanie ruchu: MTBF i MTTR",
+              caption: "Awarie, czas napraw i dostępność dla każdej maszyny, liczone ze zgłoszeń i z telemetrii.",
+              alt: "Wskaźniki MTBF i MTTR w module utrzymania ruchu OmniMES",
+            },
+            {
+              src: "/images/system-mes/pl/jakosc-spc.webp",
+              title: "Jakość i karty SPC",
+              caption: "Karty kontrolne ze wskaźnikami Cp i Cpk oraz naruszeniami reguł Western Electric.",
+              alt: "Karty SPC i wskaźniki zdolności procesu w systemie MES OmniMES",
+            },
+            {
+              src: "/images/system-mes/pl/energia.webp",
+              title: "Energia – OmniEnergy",
+              caption: "Wskaźniki EnPI i trend efektywności energetycznej dla ISO 50001.",
+              alt: "Panel OmniEnergy: trend wskaźnika efektywności energetycznej",
             },
           ],
         },
@@ -208,14 +296,38 @@ const pl: MesContent = {
       title: "Korzyści z wdrożenia systemu MES",
       blocks: [
         {
-          type: "list",
+          type: "cards",
           items: [
-            "Więcej sztuk z tych samych maszyn – widzisz każdy postój i jego przyczynę, więc wiesz, co poprawić najpierw.",
-            "Szybsza reakcja na awarie – alarm o postoju trafia do utrzymania ruchu w ciągu minut, a nie po zakończeniu zmiany.",
-            "Wiarygodne dane zamiast ręcznych raportów – meldunki do ERP wracają same, bez przepisywania.",
-            "Mniej braków – odchylenia jakościowe są widoczne w trakcie zlecenia, a nie przy odbiorze partii.",
-            "Niższy koszt energii – zużycie i koszt energii na sztukę oraz alarm, gdy odbiega od normy.",
-            "Spokojny audyt – pełna genealogia partii i dziennik zdarzeń na potrzeby klientów, norm i przepisów.",
+            {
+              title: "Więcej sztuk z tych samych maszyn",
+              body: "Widzisz każdy postój i jego przyczynę, więc wiesz, co poprawić najpierw.",
+              icon: "trending",
+            },
+            {
+              title: "Szybsza reakcja na awarie",
+              body: "Alarm o postoju trafia do utrzymania ruchu w ciągu minut, a nie po zakończeniu zmiany.",
+              icon: "bell",
+            },
+            {
+              title: "Wiarygodne dane zamiast ręcznych raportów",
+              body: "Meldunki do ERP wracają same, bez przepisywania.",
+              icon: "database",
+            },
+            {
+              title: "Mniej braków",
+              body: "Odchylenia jakościowe są widoczne w trakcie zlecenia, a nie przy odbiorze partii.",
+              icon: "package",
+            },
+            {
+              title: "Niższy koszt energii",
+              body: "Zużycie i koszt energii na sztukę oraz alarm, gdy odbiega od normy.",
+              icon: "leaf",
+            },
+            {
+              title: "Spokojny audyt",
+              body: "Pełna genealogia partii i dziennik zdarzeń na potrzeby klientów, norm i przepisów.",
+              icon: "clipboard",
+            },
           ],
         },
         {
@@ -318,18 +430,21 @@ const pl: MesContent = {
           items: [
             {
               title: "Otwarte standardy",
+              icon: "blocks",
               body: "MQTT z pełnym Sparkplug B, PostgreSQL z TimescaleDB, API z opisem OpenAPI. Twoje dane nie są zamknięte w jednym formacie.",
               href: "/blog/omnimes-i-architektura-mikrouslug-fundament-elastycznego-systemu-klasy-mes",
               linkLabel: "Architektura OmniMES",
             },
             {
               title: "Bezpieczeństwo i zgodność",
+              icon: "shield",
               body: "Uprawnienia sprawdzane przez serwer, niezmienialny dziennik zdarzeń, szyfrowane kopie i proces wydań przygotowany pod Cyber Resilience Act.",
               href: "/security",
               linkLabel: "Bezpieczeństwo OmniMES",
             },
             {
               title: "Asystent AI pod kontrolą",
+              icon: "bot",
               body: "Asystent odpowiada na pytania o produkcję i przygotowuje plany, a zmiany czekają na zatwierdzenie człowieka. Model do wyboru, także lokalny.",
             },
           ],
@@ -465,13 +580,13 @@ const en: MesContent = {
           text: "The international ISA-95 standard (IEC 62264) splits plant systems into levels. Levels 0–2 are the process, sensors, PLCs and SCADA/HMI. Level 4 is business planning – ERP. The MES occupies level 3: manufacturing operations management. It works in minutes, shifts and orders – faster than ERP, which plans in days and weeks, and with more context than SCADA, which sees individual signals but not the order they belong to.",
         },
         {
-          type: "list",
-          items: [
-            "Level 4 – ERP: orders, production plan, inventory, accounting.",
-            "Level 3 – MES: shop-floor orders, scheduling, OEE, quality, batch genealogy, maintenance.",
-            "Level 2 – SCADA and HMI: process visualisation and supervision.",
-            "Level 1 – PLCs, sensors and meters.",
-            "Level 0 – machines and the production process itself.",
+          type: "isa95",
+          levels: [
+            { level: "4", name: "ERP", body: "Orders, production plan, inventory, accounting. Time scale: days and weeks.", icon: "building" },
+            { level: "3", name: "MES", body: "Shop-floor orders, scheduling, OEE, quality, batch genealogy, maintenance. Time scale: minutes, shifts, orders.", icon: "factory" },
+            { level: "2", name: "SCADA and HMI", body: "Process visualisation and supervision. Time scale: seconds.", icon: "monitor" },
+            { level: "1", name: "PLCs, sensors, meters", body: "Machine control and measurement. Time scale: milliseconds.", icon: "cpu" },
+            { level: "0", name: "Machines and process", body: "The production process itself.", icon: "cog" },
           ],
         },
       ],
@@ -528,51 +643,108 @@ const en: MesContent = {
           items: [
             {
               title: "Machine monitoring and OEE",
+              icon: "gauge",
               body: "Live state of every machine, downtime with reasons and OEE (availability × performance × quality) calculated according to ISO 22400 – including the micro-stops that manual reports miss.",
               href: "/blog/effective-maintenance-how-an-mes-system-helps-minimize-micro-downtimes-in-production",
               linkLabel: "How an MES reduces micro-stops",
             },
             {
               title: "Orders and scheduling",
+              icon: "calendar",
               body: "ERP orders go into a schedule with conflict detection and material availability checks. Order progress is counted automatically from machine counters.",
             },
             {
               title: "Operator panel",
+              icon: "tablet",
               body: "On a tablet next to the machine, the operator starts and ends orders, gives the downtime reason, reports a breakdown with a photo and confirms work instructions.",
             },
             {
               title: "Machine data collection",
+              icon: "cable",
               body: "Data flows into the MES automatically over MQTT and Sparkplug B. Older machines connect through gateways that support 300+ protocols (S7, Modbus, OPC UA and more), with no PLC replacement.",
               href: "/blog/how-to-connect-legacy-production-machines-to-an-mes-system",
               linkLabel: "Connecting legacy machines",
             },
             {
               title: "Maintenance",
+              icon: "wrench",
               body: "Breakdown tickets, inspections by calendar or operating hours, spare parts from the warehouse and MTBF and MTTR for every machine.",
             },
             {
               title: "Quality and SPC",
+              icon: "badge",
               body: "Inspection plans, SPC charts and a scrap register linked to the order, machine and shift. Deviations show up before a whole batch goes bad.",
               href: "/blog/mes-systems-with-real-time-data-analytics-a-revolution-in-production-quality-control",
               linkLabel: "MES in quality control",
             },
             {
               title: "Traceability and batch genealogy",
+              icon: "branch",
               body: "Which material batches, which machine and which parameters went into each product. Rehearse a product recall before your BRCGS or IFS audit.",
               href: "/blog/traceability-in-mes-building-product-genealogy-for-the-digital-product-passport-five-months-to-18-february-2027",
               linkLabel: "Product genealogy in MES",
             },
             {
               title: "Energy per unit",
+              icon: "zap",
               body: "The OmniEnergy module calculates kWh, cost and CO2 per machine, order and unit and provides data for ISO 50001 and ESRS reporting.",
               href: "/omnienergy",
               linkLabel: "Discover OmniEnergy",
             },
             {
               title: "Reports and AI assistant",
+              icon: "sparkles",
               body: "Shift reports, loss Pareto and dashboards without spreadsheets. Ask an AI assistant about production results through the open MCP standard – with the user's permissions.",
               href: "/blog/model-context-protocol-mcp-the-new-standard-for-ai-integration-with-mes-systems",
               linkLabel: "AI and MES: the MCP standard",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "mes-screens",
+      title: "What does an MES look like? OmniMES screens",
+      lead: "Real views from the demo instance – this is how production managers, maintenance and energy managers work.",
+      blocks: [
+        {
+          type: "screens",
+          items: [
+            {
+              src: "/images/system-mes/en/monitoring.webp",
+              title: "Live machine monitoring",
+              caption: "The state of every machine, the last state change and media consumption – also in TV mode on the shop floor.",
+              alt: "Machine monitoring in the OmniMES MES: production, unplanned stop and breakdown gauges",
+            },
+            {
+              src: "/images/system-mes/en/oee.webp",
+              title: "OEE and downtime cost",
+              caption: "OEE availability, downtime and its cost, and the time structure of every machine.",
+              alt: "OEE and downtime cost dashboard in the OmniMES MES",
+            },
+            {
+              src: "/images/system-mes/en/hala-3d.webp",
+              title: "3D plant – digital twin",
+              caption: "A model of the plant with live machine states, OEE and media-use recommendations.",
+              alt: "OmniMES 3D plant: factory model with machine states and OEE",
+            },
+            {
+              src: "/images/system-mes/en/utrzymanie-ruchu.webp",
+              title: "Maintenance: MTBF and MTTR",
+              caption: "Breakdowns, repair time and availability for every machine, from tickets and telemetry.",
+              alt: "MTBF and MTTR indicators in the OmniMES maintenance module",
+            },
+            {
+              src: "/images/system-mes/en/jakosc-spc.webp",
+              title: "Quality and SPC charts",
+              caption: "Control charts with Cp and Cpk and Western Electric rule violations.",
+              alt: "SPC control charts and process capability in the OmniMES MES",
+            },
+            {
+              src: "/images/system-mes/en/energia.webp",
+              title: "Energy – OmniEnergy",
+              caption: "EnPI indicators and the energy performance trend for ISO 50001.",
+              alt: "OmniEnergy dashboard: energy performance indicator trend",
             },
           ],
         },
@@ -583,14 +755,38 @@ const en: MesContent = {
       title: "Benefits of implementing an MES",
       blocks: [
         {
-          type: "list",
+          type: "cards",
           items: [
-            "More output from the same machines – you see every stop and its cause, so you know what to fix first.",
-            "Faster response to breakdowns – downtime alerts reach maintenance within minutes, not after the shift.",
-            "Reliable data instead of manual reports – completion reports flow back to ERP automatically.",
-            "Less scrap – quality deviations are visible during the order, not when the batch is inspected.",
-            "Lower energy costs – energy use and cost per unit, with an alert when consumption deviates.",
-            "Stress-free audits – full batch genealogy and an audit log for customers, standards and regulations.",
+            {
+              title: "More output from the same machines",
+              body: "You see every stop and its cause, so you know what to fix first.",
+              icon: "trending",
+            },
+            {
+              title: "Faster response to breakdowns",
+              body: "Downtime alerts reach maintenance within minutes, not after the shift.",
+              icon: "bell",
+            },
+            {
+              title: "Reliable data instead of manual reports",
+              body: "Completion reports flow back to ERP automatically.",
+              icon: "database",
+            },
+            {
+              title: "Less scrap",
+              body: "Quality deviations are visible during the order, not when the batch is inspected.",
+              icon: "package",
+            },
+            {
+              title: "Lower energy costs",
+              body: "Energy use and cost per unit, with an alert when consumption deviates.",
+              icon: "leaf",
+            },
+            {
+              title: "Stress-free audits",
+              body: "Full batch genealogy and an audit log for customers, standards and regulations.",
+              icon: "clipboard",
+            },
           ],
         },
         {
@@ -693,18 +889,21 @@ const en: MesContent = {
           items: [
             {
               title: "Open standards",
+              icon: "blocks",
               body: "MQTT with full Sparkplug B, PostgreSQL with TimescaleDB and an API described in OpenAPI. Your data is not locked into one format.",
               href: "/blog/omnimes-and-microservice-architecture-the-foundation-of-a-flexible-mes-system",
               linkLabel: "OmniMES architecture",
             },
             {
               title: "Security and compliance",
+              icon: "shield",
               body: "Server-side permissions, a tamper-proof audit log, encrypted backups and a release process prepared for the Cyber Resilience Act.",
               href: "/security",
               linkLabel: "OmniMES security",
             },
             {
               title: "AI assistant under control",
+              icon: "bot",
               body: "The assistant answers production questions and prepares plans, while changes wait for human approval. Choose your model, including a local one.",
             },
           ],
