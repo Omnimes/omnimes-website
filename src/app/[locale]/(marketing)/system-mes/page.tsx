@@ -324,7 +324,12 @@ function Block({ block }: { block: MesBlock }) {
               key={sc.src}
               className="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
             >
-              <a href={sc.src} target="_blank" rel="noopener" className="block overflow-hidden">
+              <a
+                href={sc.src}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block overflow-hidden"
+              >
                 <div className="flex items-center gap-1.5 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-neutral-800 dark:bg-neutral-800/60">
                   <span className="size-2.5 rounded-full bg-red-400" />
                   <span className="size-2.5 rounded-full bg-yellow-400" />

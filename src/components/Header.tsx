@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
+import { usePathname } from "next/navigation"
 import {
   headerContactLink,
   headerNavLinks,
@@ -28,7 +29,6 @@ import {
 } from "@nextui-org/react"
 import { SessionProvider } from "next-auth/react"
 import { useLocale, useTranslations } from "next-intl"
-import { usePathname } from "next/navigation"
 import { LuChevronDown } from "react-icons/lu"
 
 import { localizeHref } from "@/lib/localizeHref"
@@ -104,14 +104,14 @@ export default function Header() {
                 >
                   {t(p.title)}
                 </span>
-                <span className="text-tiny font-medium uppercase tracking-wider text-default-500">
+                <span className="text-tiny text-default-500 font-medium uppercase tracking-wider">
                   {t(p.sub)}
                 </span>
               </Link>
             </NavbarItem>
           ))}
 
-          <li aria-hidden="true" className="h-8 w-px bg-default-200" />
+          <li aria-hidden="true" className="bg-default-200 h-8 w-px" />
 
           {headerNavLinks
             .filter((link) => link.href !== "/")
@@ -228,7 +228,7 @@ export default function Header() {
                 onPress={() => setIsMenuOpen(false)}
               >
                 <span className="font-semibold">{t(p.title)}</span>
-                <span className="text-tiny uppercase tracking-wider text-default-500">
+                <span className="text-tiny text-default-500 uppercase tracking-wider">
                   {t(p.sub)}
                 </span>
               </Link>
@@ -260,7 +260,7 @@ export default function Header() {
           {headerResources.map((section) => (
             <div key={section.title} className="flex flex-col gap-2">
               <Divider />
-              <p className="text-tiny font-semibold uppercase tracking-wider text-default-500">
+              <p className="text-tiny text-default-500 font-semibold uppercase tracking-wider">
                 {t(section.title)}
               </p>
               {section.items.map((item) => (

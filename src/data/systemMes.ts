@@ -123,10 +123,30 @@ const pl: MesContent = {
         {
           type: "isa95",
           levels: [
-            { level: "4", name: "ERP", body: "Zamówienia, plan produkcji, magazyn, księgowość. Skala: dni i tygodnie.", icon: "building" },
-            { level: "3", name: "MES", body: "Zlecenia na hali, harmonogram, OEE, jakość, genealogia partii, utrzymanie ruchu. Skala: minuty, zmiany, zlecenia.", icon: "factory" },
-            { level: "2", name: "SCADA i HMI", body: "Wizualizacja i nadzór nad procesem. Skala: sekundy.", icon: "monitor" },
-            { level: "1", name: "PLC, czujniki, liczniki", body: "Sterowanie maszynami i pomiary. Skala: milisekundy.", icon: "cpu" },
+            {
+              level: "4",
+              name: "ERP",
+              body: "Zamówienia, plan produkcji, magazyn, księgowość. Skala: dni i tygodnie.",
+              icon: "building",
+            },
+            {
+              level: "3",
+              name: "MES",
+              body: "Zlecenia na hali, harmonogram, OEE, jakość, genealogia partii, utrzymanie ruchu. Skala: minuty, zmiany, zlecenia.",
+              icon: "factory",
+            },
+            {
+              level: "2",
+              name: "SCADA i HMI",
+              body: "Wizualizacja i nadzór nad procesem. Skala: sekundy.",
+              icon: "monitor",
+            },
+            {
+              level: "1",
+              name: "PLC, czujniki, liczniki",
+              body: "Sterowanie maszynami i pomiary. Skala: milisekundy.",
+              icon: "cpu",
+            },
             { level: "0", name: "Maszyny i proces", body: "Sam proces produkcyjny.", icon: "cog" },
           ],
         },
@@ -254,31 +274,36 @@ const pl: MesContent = {
             {
               src: "/images/system-mes/pl/monitoring.webp",
               title: "Monitoring maszyn na żywo",
-              caption: "Stan każdej maszyny, ostatnia zmiana stanu i zużycie mediów – także w trybie TV na hali.",
+              caption:
+                "Stan każdej maszyny, ostatnia zmiana stanu i zużycie mediów – także w trybie TV na hali.",
               alt: "Monitoring maszyn w systemie MES OmniMES: produkcja, postój nieplanowany i awaria na liczniku",
             },
             {
               src: "/images/system-mes/pl/oee.webp",
               title: "OEE i koszt przestojów",
-              caption: "Dostępność OEE, przestoje i ich koszt w złotych oraz struktura czasu pracy każdej maszyny.",
+              caption:
+                "Dostępność OEE, przestoje i ich koszt w złotych oraz struktura czasu pracy każdej maszyny.",
               alt: "Panel OEE i kosztu przestojów w systemie MES OmniMES",
             },
             {
               src: "/images/system-mes/pl/hala-3d.webp",
               title: "Hala 3D – cyfrowy bliźniak",
-              caption: "Model hali ze stanami i OEE maszyn na żywo oraz rekomendacjami zużycia mediów.",
+              caption:
+                "Model hali ze stanami i OEE maszyn na żywo oraz rekomendacjami zużycia mediów.",
               alt: "Hala 3D w OmniMES: model zakładu ze stanem maszyn i OEE",
             },
             {
               src: "/images/system-mes/pl/utrzymanie-ruchu.webp",
               title: "Utrzymanie ruchu: MTBF i MTTR",
-              caption: "Awarie, czas napraw i dostępność dla każdej maszyny, liczone ze zgłoszeń i z telemetrii.",
+              caption:
+                "Awarie, czas napraw i dostępność dla każdej maszyny, liczone ze zgłoszeń i z telemetrii.",
               alt: "Wskaźniki MTBF i MTTR w module utrzymania ruchu OmniMES",
             },
             {
               src: "/images/system-mes/pl/jakosc-spc.webp",
               title: "Jakość i karty SPC",
-              caption: "Karty kontrolne ze wskaźnikami Cp i Cpk oraz naruszeniami reguł Western Electric.",
+              caption:
+                "Karty kontrolne ze wskaźnikami Cp i Cpk oraz naruszeniami reguł Western Electric.",
               alt: "Karty SPC i wskaźniki zdolności procesu w systemie MES OmniMES",
             },
             {
@@ -582,11 +607,36 @@ const en: MesContent = {
         {
           type: "isa95",
           levels: [
-            { level: "4", name: "ERP", body: "Orders, production plan, inventory, accounting. Time scale: days and weeks.", icon: "building" },
-            { level: "3", name: "MES", body: "Shop-floor orders, scheduling, OEE, quality, batch genealogy, maintenance. Time scale: minutes, shifts, orders.", icon: "factory" },
-            { level: "2", name: "SCADA and HMI", body: "Process visualisation and supervision. Time scale: seconds.", icon: "monitor" },
-            { level: "1", name: "PLCs, sensors, meters", body: "Machine control and measurement. Time scale: milliseconds.", icon: "cpu" },
-            { level: "0", name: "Machines and process", body: "The production process itself.", icon: "cog" },
+            {
+              level: "4",
+              name: "ERP",
+              body: "Orders, production plan, inventory, accounting. Time scale: days and weeks.",
+              icon: "building",
+            },
+            {
+              level: "3",
+              name: "MES",
+              body: "Shop-floor orders, scheduling, OEE, quality, batch genealogy, maintenance. Time scale: minutes, shifts, orders.",
+              icon: "factory",
+            },
+            {
+              level: "2",
+              name: "SCADA and HMI",
+              body: "Process visualisation and supervision. Time scale: seconds.",
+              icon: "monitor",
+            },
+            {
+              level: "1",
+              name: "PLCs, sensors, meters",
+              body: "Machine control and measurement. Time scale: milliseconds.",
+              icon: "cpu",
+            },
+            {
+              level: "0",
+              name: "Machines and process",
+              body: "The production process itself.",
+              icon: "cog",
+            },
           ],
         },
       ],
@@ -713,25 +763,29 @@ const en: MesContent = {
             {
               src: "/images/system-mes/en/monitoring.webp",
               title: "Live machine monitoring",
-              caption: "The state of every machine, the last state change and media consumption – also in TV mode on the shop floor.",
+              caption:
+                "The state of every machine, the last state change and media consumption – also in TV mode on the shop floor.",
               alt: "Machine monitoring in the OmniMES MES: production, unplanned stop and breakdown gauges",
             },
             {
               src: "/images/system-mes/en/oee.webp",
               title: "OEE and downtime cost",
-              caption: "OEE availability, downtime and its cost, and the time structure of every machine.",
+              caption:
+                "OEE availability, downtime and its cost, and the time structure of every machine.",
               alt: "OEE and downtime cost dashboard in the OmniMES MES",
             },
             {
               src: "/images/system-mes/en/hala-3d.webp",
               title: "3D plant – digital twin",
-              caption: "A model of the plant with live machine states, OEE and media-use recommendations.",
+              caption:
+                "A model of the plant with live machine states, OEE and media-use recommendations.",
               alt: "OmniMES 3D plant: factory model with machine states and OEE",
             },
             {
               src: "/images/system-mes/en/utrzymanie-ruchu.webp",
               title: "Maintenance: MTBF and MTTR",
-              caption: "Breakdowns, repair time and availability for every machine, from tickets and telemetry.",
+              caption:
+                "Breakdowns, repair time and availability for every machine, from tickets and telemetry.",
               alt: "MTBF and MTTR indicators in the OmniMES maintenance module",
             },
             {
