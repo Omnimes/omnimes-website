@@ -134,17 +134,9 @@ const pl: MesContent = {
       title: "Co to jest system MES?",
       blocks: [
         {
-          type: "p",
-          text: "MES (Manufacturing Execution System) to klasa oprogramowania przemysłowego, która nadzoruje wykonanie produkcji w czasie rzeczywistym. W polskiej literaturze nazywa się go systemem realizacji produkcji albo systemem wykonawczym produkcji. ERP mówi, co i kiedy wyprodukować, sterowniki PLC poruszają maszynami, a system MES łączy te dwa światy: przekazuje zlecenie na halę, śledzi jego wykonanie sztuka po sztuce i odsyła do ERP informację, co naprawdę powstało, w jakim czasie i jakim kosztem.",
-        },
-        {
-          type: "p",
-          text: "Bez MES dane o produkcji pochodzą zwykle z ręcznie wypełnianych raportów zmianowych i arkuszy kalkulacyjnych. Są spóźnione o dzień, a krótkie postoje i przyczyny strat w ogóle w nich nie występują. System MES czyta sygnały bezpośrednio ze sterowników i liczników, więc kierownik widzi stan każdej maszyny na żywo, a nie po zakończeniu zmiany. Więcej o tym, skąd biorą się błędy w raportach, piszemy w artykule [Dlaczego dane z produkcji nie są wiarygodne](/blog/dlaczego-dane-z-produkcji-nie-sa-wiarygodne-najczestsze-bledy-w-raportowaniu-i-jak-rozwiazuje-je-mes).",
-        },
-        {
           type: "callout",
           title: "Definicja w jednym zdaniu",
-          text: "System MES to oprogramowanie, które zarządza, monitoruje i dokumentuje przebieg produkcji na hali w czasie rzeczywistym – od zlecenia z ERP do meldunku o wykonaniu.",
+          text: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji) to oprogramowanie, które zarządza, monitoruje i dokumentuje przebieg produkcji na hali w czasie rzeczywistym – od zlecenia z ERP do meldunku o wykonaniu.",
         },
       ],
     },
@@ -609,6 +601,10 @@ const pl: MesContent = {
     title: "Przeczytaj więcej o systemach MES",
     items: [
       {
+        label: "Dlaczego dane z produkcji nie są wiarygodne",
+        href: "/blog/dlaczego-dane-z-produkcji-nie-sa-wiarygodne-najczestsze-bledy-w-raportowaniu-i-jak-rozwiazuje-je-mes",
+      },
+      {
         label: "MES w 2025: system MES jako kręgosłup danych produkcyjnych",
         href: "/blog/mes-w-2025-dlaczego-system-mes-to-juz-nie-system-na-hale-tylko-kregoslup-danych-produkcyjnych",
       },
@@ -689,17 +685,9 @@ const en: MesContent = {
       title: "What is an MES system?",
       blocks: [
         {
-          type: "p",
-          text: "MES (Manufacturing Execution System) is a class of industrial software that supervises the execution of production in real time. ERP decides what to make and when, PLCs drive the machines, and the MES connects the two: it dispatches the order to the shop floor, tracks its execution piece by piece and reports back to ERP what was actually produced, how long it took and what it cost.",
-        },
-        {
-          type: "p",
-          text: "Without an MES, production data usually comes from hand-written shift reports and spreadsheets. It arrives a day late, and short stops and loss reasons are missing altogether. An MES reads signals directly from controllers and meters, so the production manager sees the state of every machine live, not at the end of the shift.",
-        },
-        {
           type: "callout",
           title: "One-sentence definition",
-          text: "An MES is software that manages, monitors and documents shop-floor production in real time – from the ERP order to the completion report.",
+          text: "An MES (Manufacturing Execution System) is software that manages, monitors and documents shop-floor production in real time – from the ERP order to the completion report.",
         },
       ],
     },
