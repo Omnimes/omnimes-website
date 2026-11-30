@@ -15,6 +15,26 @@ export type MesBlock =
   | { type: "screens"; items: { src: string; title: string; caption: string; alt: string }[] }
   | { type: "steps"; items: { title: string; body: string }[] }
   | { type: "callout"; title: string; text: string }
+  // 30.11: przycisk kontaktu w środku strony i blok wdrożeń (dowód społeczny).
+  | {
+      type: "cta"
+      title: string
+      text: string
+      primary: { label: string; href: string }
+      secondary?: { label: string; href: string }
+    }
+  | {
+      type: "cases"
+      items: {
+        name: string
+        logo: string
+        tag: string
+        body: string
+        href: string
+        linkLabel: string
+      }[]
+      all: { label: string; href: string }
+    }
 
 // Nazwy ikon (mapowane na react-icons w page.tsx) — dane zostają zwykłym TS bez JSX.
 export type MesIcon =
@@ -58,6 +78,8 @@ export type MesContent = {
     facts: string[]
     imageAlt: string
   }
+  // 30.11: krótki blok problemów zaraz pod nagłówkiem (zamiast długiego wstępu).
+  pains: { title: string; items: string[]; answer: string; more: string; logosLabel: string }
   tocTitle: string
   sections: MesSection[]
   faqTitle: string
@@ -80,7 +102,7 @@ const pl: MesContent = {
     badge: "Przewodnik po systemach MES",
     title: "System MES",
     titleHighlight: "– czym jest system realizacji produkcji i co daje fabryce",
-    lead: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji) to oprogramowanie, które prowadzi i rejestruje produkcję na hali: zbiera dane z maszyn, przekazuje zlecenia na stanowiska, liczy OEE i pokazuje, co hamuje produkcję. Na tej stronie wyjaśniamy, jak działa MES, czym różni się od ERP i SCADA, jak go wdrożyć i ile kosztuje — na przykładzie systemu OmniMES.",
+    lead: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji) to oprogramowanie, które prowadzi i rejestruje produkcję na hali: zbiera dane z maszyn, liczy OEE i pokazuje, co hamuje produkcję.",
     ctaDemo: "Zobacz demo OmniMES",
     ctaContact: "Porozmawiaj o wdrożeniu",
     facts: [
@@ -90,6 +112,20 @@ const pl: MesContent = {
     ],
     imageAlt:
       "Linia produkcyjna w systemie MES OmniMES: stan maszyn, postój, OEE i zużycie energii na sztukę",
+  },
+  pains: {
+    title: "Jeśli kierujesz produkcją, pewnie to znasz",
+    items: [
+      "O wydajności zmiany dowiadujesz się następnego dnia – z raportu w Excelu.",
+      "Krótkie postoje znikają z raportów i nikt nie wie, ile naprawdę kosztują.",
+      "Plan rozjeżdża się z halą, a o spóźnionym zleceniu dowiadujesz się za późno.",
+      "Produkcja, utrzymanie ruchu i controlling mają inne liczby.",
+      "Nie wiesz, ile energii zużywa jedna sztuka wyrobu.",
+    ],
+    answer:
+      "To nie wina ludzi, tylko braku danych z maszyn w czasie rzeczywistym. Właśnie to rozwiązuje system MES.",
+    more: "Zobacz, jak działa system MES",
+    logosLabel: "Wdrożenia i partnerzy",
   },
   tocTitle: "Spis treści",
   sections: [
@@ -314,6 +350,13 @@ const pl: MesContent = {
             },
           ],
         },
+        {
+          type: "cta",
+          title: "Zobacz te ekrany na żywo",
+          text: "Wersja demonstracyjna OmniMES działa na danych przykładowej fabryki. Kliknij maszynę, zlecenie albo wykres OEE i sprawdź, jak wygląda praca z systemem MES.",
+          primary: { label: "Otwórz demo", href: "/demo" },
+          secondary: { label: "Porozmawiaj o wdrożeniu", href: "/contact" },
+        },
       ],
     },
     {
@@ -362,6 +405,43 @@ const pl: MesContent = {
       ],
     },
     {
+      id: "wdrozenia-systemu-mes",
+      title: "Wdrożenia systemu MES OmniMES",
+      lead: "Przykłady zakładów i partnerów, którzy pracują z OmniMES.",
+      blocks: [
+        {
+          type: "cases",
+          items: [
+            {
+              name: "CHP Group",
+              logo: "/images/system-mes/chp-group-logo.png",
+              tag: "Obróbka blach · OmniMES + OmniEnergy",
+              body: "Monitoring trzech wypalarek blach: stan pracy oraz zużycie energii elektrycznej i sprężonego powietrza. Firma zna rzeczywisty koszt cięcia każdą metodą i wycenia usługi na podstawie danych, a nie szacunków.",
+              href: "/implementation/chp-group-monitoring-wypalarek-blach",
+              linkLabel: "Opis wdrożenia",
+            },
+            {
+              name: "Eldrew",
+              logo: "/images/system-mes/eldrew-logo.png",
+              tag: "Opakowania drewniane · OmniMES",
+              body: "OmniMES w wybranych procesach produkcji palet: system zintegrowany z maszynami i dopasowany do specyfiki branży opakowań drewnianych.",
+              href: "/implementation/eldrew-producent-opakowan-drewnianych",
+              linkLabel: "Opis wdrożenia",
+            },
+            {
+              name: "Relpol S.A.",
+              logo: "/images/relpol/relpol-logo.png",
+              tag: "Partner · liczniki energii RMM",
+              body: "Wspólna oferta z producentem przekaźników i liczników energii: sprzęt pomiarowy Relpolu i OmniMES z modułem OmniEnergy. Jeden dostawca sprzętu i oprogramowania, jedno wsparcie techniczne.",
+              href: "/implementation/relpol-partnerstwo-inteligentna-siec-pomiarow-energii",
+              linkLabel: "O partnerstwie",
+            },
+          ],
+          all: { label: "Wszystkie realizacje", href: "/implementation" },
+        },
+      ],
+    },
+    {
       id: "kiedy-potrzebny-mes",
       title: "Kiedy firma potrzebuje systemu MES?",
       blocks: [
@@ -379,6 +459,12 @@ const pl: MesContent = {
             "rośnie koszt energii, a nie wiesz, które maszyny i zlecenia go generują,",
             "przygotowujesz zakład do ISO 50001, NIS2, CRA albo cyfrowego paszportu produktu.",
           ],
+        },
+        {
+          type: "cta",
+          title: "Rozpoznajesz te sytuacje u siebie?",
+          text: "Opowiedz nam o swojej hali. Podpowiemy, od których maszyn zacząć i jak zaplanować pilotaż.",
+          primary: { label: "Umów rozmowę", href: "/contact" },
         },
       ],
     },
@@ -439,6 +525,13 @@ const pl: MesContent = {
         {
           type: "p",
           text: "W modelu chmurowym (SaaS) nie kupujesz serwera ani nie zatrudniasz administratora – OmniMES uruchomisz na platformie w 5–10 minut. Wersja na własnym serwerze (Linux lub Windows) zostawia dane w zakładzie, także bez dostępu do internetu. Porównanie obu modeli znajdziesz w artykule [Chmura czy on-premise](/blog/chmura-czy-on-premise-jak-wybrac-najlepszy-model-wdrozenia-systemu-mes). Wycenę dla Twojego zakładu przygotujemy po krótkiej rozmowie – [napisz do nas](/contact).",
+        },
+        {
+          type: "cta",
+          title: "Ile kosztowałby MES w Twoim zakładzie?",
+          text: "Napisz, ile maszyn chcesz monitorować i z jakimi systemami OmniMES ma się połączyć. Przygotujemy wycenę.",
+          primary: { label: "Poproś o wycenę", href: "/contact" },
+          secondary: { label: "Otwórz demo", href: "/demo" },
         },
       ],
     },
@@ -564,7 +657,7 @@ const en: MesContent = {
     badge: "A practical guide to MES",
     title: "MES system",
     titleHighlight: "– what a manufacturing execution system is and what it does for your plant",
-    lead: "An MES (Manufacturing Execution System) is software that runs and records production on the shop floor: it collects data from machines, dispatches orders to workstations, calculates OEE and shows what slows production down. This page explains how an MES works, how it differs from ERP and SCADA, how to implement it and what it costs – using the OmniMES system as an example.",
+    lead: "An MES (Manufacturing Execution System) is software that runs and records production on the shop floor: it collects data from machines, calculates OEE and shows what slows production down.",
     ctaDemo: "See the OmniMES demo",
     ctaContact: "Talk to us about implementation",
     facts: [
@@ -574,6 +667,20 @@ const en: MesContent = {
     ],
     imageAlt:
       "Production line in the OmniMES MES system: machine states, downtime, OEE and energy per unit",
+  },
+  pains: {
+    title: "If you run production, this will sound familiar",
+    items: [
+      "You learn how the shift performed the next day – from an Excel report.",
+      "Short stops vanish from reports and nobody knows what they really cost.",
+      "The plan drifts away from the shop floor and late orders surface too late.",
+      "Production, maintenance and controlling all have different numbers.",
+      "You do not know how much energy one unit of product uses.",
+    ],
+    answer:
+      "It is not the people – it is the lack of real-time machine data. That is exactly what an MES system fixes.",
+    more: "See how an MES works",
+    logosLabel: "Implementations and partners",
   },
   tocTitle: "Contents",
   sections: [
@@ -802,6 +909,13 @@ const en: MesContent = {
             },
           ],
         },
+        {
+          type: "cta",
+          title: "See these screens live",
+          text: "The OmniMES demo runs on data from a sample factory. Click a machine, an order or an OEE chart and see what working with an MES is like.",
+          primary: { label: "Open the demo", href: "/demo" },
+          secondary: { label: "Talk to us about implementation", href: "/contact" },
+        },
       ],
     },
     {
@@ -850,6 +964,43 @@ const en: MesContent = {
       ],
     },
     {
+      id: "mes-implementations",
+      title: "OmniMES MES implementations",
+      lead: "Plants and partners working with OmniMES.",
+      blocks: [
+        {
+          type: "cases",
+          items: [
+            {
+              name: "CHP Group",
+              logo: "/images/system-mes/chp-group-logo.png",
+              tag: "Sheet metal processing · OmniMES + OmniEnergy",
+              body: "Monitoring of three sheet metal cutting machines: operating status and consumption of electricity and compressed air. The company knows the real cost of each cutting method and prices its services on data, not estimates.",
+              href: "/implementation/chp-group-sheet-metal-cutting-machine-monitoring",
+              linkLabel: "Read the case study",
+            },
+            {
+              name: "Eldrew",
+              logo: "/images/system-mes/eldrew-logo.png",
+              tag: "Wooden packaging · OmniMES",
+              body: "OmniMES in selected pallet production processes: the system is integrated with the machines and tailored to the wooden packaging industry.",
+              href: "/implementation/eldrew-manufacturer-of-wooden-packaging",
+              linkLabel: "Read the case study",
+            },
+            {
+              name: "Relpol S.A.",
+              logo: "/images/relpol/relpol-logo.png",
+              tag: "Partner · RMM energy meters",
+              body: "A joint offering with the maker of relays and energy meters: Relpol metering hardware plus OmniMES with the OmniEnergy module. One vendor for hardware and software, one point of support.",
+              href: "/implementation/relpol-partnership-smart-energy-metering-network",
+              linkLabel: "About the partnership",
+            },
+          ],
+          all: { label: "All implementations", href: "/implementation" },
+        },
+      ],
+    },
+    {
       id: "when-do-you-need-mes",
       title: "When does a company need an MES?",
       blocks: [
@@ -867,6 +1018,12 @@ const en: MesContent = {
             "energy costs are rising and you cannot tell which machines and orders drive them,",
             "you are preparing for ISO 50001, NIS2, the CRA or the Digital Product Passport.",
           ],
+        },
+        {
+          type: "cta",
+          title: "Recognise these situations?",
+          text: "Tell us about your shop floor. We will suggest which machines to start with and how to plan a pilot.",
+          primary: { label: "Book a call", href: "/contact" },
         },
       ],
     },
@@ -927,6 +1084,13 @@ const en: MesContent = {
         {
           type: "p",
           text: "With the cloud (SaaS) model you buy no server and need no administrator – OmniMES starts on our platform in 5–10 minutes. The on-premises version (Linux or Windows) keeps data inside the plant, even without internet access. Compare both in [Cloud or on-premise?](/blog/cloud-or-on-premise-how-to-choose-the-best-mes-deployment-model). For a quote for your plant, [contact us](/contact).",
+        },
+        {
+          type: "cta",
+          title: "What would an MES cost in your plant?",
+          text: "Tell us how many machines you want to monitor and which systems OmniMES should connect to. We will prepare a quote.",
+          primary: { label: "Request a quote", href: "/contact" },
+          secondary: { label: "Open the demo", href: "/demo" },
         },
       ],
     },

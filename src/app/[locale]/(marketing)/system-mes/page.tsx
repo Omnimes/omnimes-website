@@ -316,6 +316,78 @@ function Block({ block }: { block: MesBlock }) {
           })}
         </figure>
       )
+    case "cta":
+      // 30.11: przycisk kontaktu w środku strony.
+      return (
+        <aside className="flex flex-col gap-5 rounded-2xl border border-purple-200 bg-gradient-to-br from-purple-50 via-fuchsia-50 to-blue-50 p-6 md:flex-row md:items-center md:justify-between md:p-8 dark:border-purple-800/60 dark:from-purple-950/40 dark:via-fuchsia-950/20 dark:to-blue-950/40">
+          <div className="space-y-1">
+            <p className="text-xl font-bold text-gray-900 dark:text-neutral-50">{block.title}</p>
+            <p className="text-gray-700 dark:text-neutral-300">{block.text}</p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-3">
+            <Link
+              href={block.primary.href}
+              className="rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-6 py-3 font-semibold text-white shadow-md transition-transform duration-300 hover:scale-105"
+            >
+              {block.primary.label}
+            </Link>
+            {block.secondary && (
+              <Link
+                href={block.secondary.href}
+                className="rounded-full border-2 border-purple-200 bg-white px-6 py-3 font-semibold text-[#7c3aed] hover:border-purple-400 dark:border-purple-800/60 dark:bg-neutral-900 dark:text-[#c4a7ff]"
+              >
+                {block.secondary.label}
+              </Link>
+            )}
+          </div>
+        </aside>
+      )
+    case "cases":
+      // 30.11: wdrożenia i partnerzy (dowód społeczny) z linkami do opisów realizacji.
+      return (
+        <div className="space-y-5">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {block.items.map((c) => (
+              <article
+                key={c.name}
+                className="flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-shadow hover:shadow-md dark:border-neutral-800 dark:bg-neutral-900"
+              >
+                <div className="flex h-32 items-center justify-center bg-white p-6">
+                  <Image
+                    src={c.logo}
+                    alt={c.name}
+                    width={1200}
+                    height={630}
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    className="h-full w-auto object-contain"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col border-t border-gray-200 p-6 dark:border-neutral-800">
+                  <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-[#7c3aed] dark:text-[#c4a7ff]">
+                    {c.tag}
+                  </p>
+                  <h3 className="mb-2 text-lg font-semibold text-gray-900 dark:text-neutral-50">
+                    {c.name}
+                  </h3>
+                  <p className="mb-4 text-gray-600 dark:text-neutral-400">{c.body}</p>
+                  <Link
+                    href={c.href}
+                    className="mt-auto inline-flex items-center gap-1 font-medium text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
+                  >
+                    {c.linkLabel} →
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+          <Link
+            href={block.all.href}
+            className="inline-flex items-center gap-1 font-semibold text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
+          >
+            {block.all.label} →
+          </Link>
+        </div>
+      )
     case "screens":
       return (
         <div className="grid gap-6 md:grid-cols-2">
@@ -359,6 +431,10 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
   const { locale } = await params
   setRequestLocale(locale)
   const c = content(locale)
+  // Sekcja z blokiem wdrożeń — jej logotypy pokazujemy też pod nagłówkiem strony.
+  const cases = c.sections
+    .map((s) => ({ id: s.id, block: s.blocks.find((b) => b.type === "cases") }))
+    .find((x): x is { id: string; block: Extract<MesBlock, { type: "cases" }> } => !!x.block)
 
   const pageUrl = `${siteMetadata.siteUrl}${localizeHref(PATH, locale)}`
   const homeUrl = `${siteMetadata.siteUrl}${localizeHref("/", locale)}`
@@ -485,6 +561,63 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 30.11: problemy na produkcji zaraz pod nagłówkiem + logotypy wdrożeń */}
+      <section className="container mx-auto px-4 pt-4">
+        <div className="grid gap-8 rounded-3xl border border-gray-200 p-6 md:p-10 lg:grid-cols-[1fr_320px] dark:border-neutral-800">
+          <div className="space-y-5">
+            <h2 className="text-2xl font-bold text-gray-900 md:text-3xl dark:text-neutral-50">
+              {c.pains.title}
+            </h2>
+            <ul className="space-y-3">
+              {c.pains.items.map((item) => (
+                <li key={item} className="flex gap-3 text-lg text-gray-700 dark:text-neutral-300">
+                  <span
+                    aria-hidden="true"
+                    className="mt-2.5 size-2 shrink-0 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8]"
+                  />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="text-lg font-semibold text-gray-900 dark:text-neutral-100">
+              {c.pains.answer}
+            </p>
+            <a
+              href={`#${c.sections[0].id}`}
+              className="inline-flex items-center gap-1 font-semibold text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
+            >
+              {c.pains.more} ↓
+            </a>
+          </div>
+          {cases && (
+            <div className="space-y-4 lg:border-l lg:border-gray-200 lg:pl-8 dark:lg:border-neutral-800">
+              <p className="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-neutral-400">
+                {c.pains.logosLabel}
+              </p>
+              <ul className="grid grid-cols-3 gap-3 lg:grid-cols-1">
+                {cases.block.items.map((item) => (
+                  <li key={item.name}>
+                    <a
+                      href={`#${cases.id}`}
+                      className="flex h-16 items-center justify-center rounded-xl border border-gray-200 bg-white p-2 hover:border-[#b249f8] lg:h-20 dark:border-neutral-800"
+                    >
+                      <Image
+                        src={item.logo}
+                        alt={item.name}
+                        width={1200}
+                        height={630}
+                        sizes="160px"
+                        className="h-full w-auto object-contain"
+                      />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
 
