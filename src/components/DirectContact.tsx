@@ -17,9 +17,12 @@ export const DirectContact = () => {
         {/* Avatar */}
         <Avatar
           size="lg"
-          icon={<LuUser className="text-6xl text-white" />}
+          src="/images/zespol/szymon-rewilak.webp"
+          alt="Szymon Rewilak"
+          showFallback
+          fallback={<LuUser className="text-6xl text-white" />}
           classNames={{
-            base: "bg-primary-600 text-white w-32 h-32",
+            base: "bg-primary-600 text-white w-32 h-32 shrink-0",
           }}
         />
 
