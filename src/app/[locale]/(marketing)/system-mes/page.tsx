@@ -1,11 +1,13 @@
 // src/app/[locale]/(marketing)/system-mes/page.tsx
 // BO-1553: strona filarowa „System MES” — /pl/system-mes, /en/mes-system.
 // Server component: cała treść (src/data/systemMes.ts) jest w HTML z serwera.
+// 30.11: układ jak strona OmniEnergy (wyśrodkowane sekcje na przemian z tłem, duże karty,
+// zrzuty z powiększaniem, pasek CTA) w kolorach OmniMES; treść i frazy SEO bez zmian.
 import { ReactNode } from "react"
 import Image from "next/image"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { siteMetadata } from "@/data/siteMetadata"
-import { MesBlock, MesIcon, systemMesContent } from "@/data/systemMes"
+import { MesBlock, MesIcon, MesSection, systemMesContent } from "@/data/systemMes"
 import { setRequestLocale } from "next-intl/server"
 import { IconType } from "react-icons/lib"
 import {
@@ -38,6 +40,8 @@ import { localizeHref } from "@/lib/localizeHref"
 import Link from "@/components/LocaleLink"
 import { genPageMetadata } from "@/app/seo"
 
+import ZoomableImage from "../omnienergy/ZoomableImage"
+
 const PATH = "/system-mes"
 
 // BO-1554: ikony kart, poziomów ISA-95 i korzyści (nazwy w src/data/systemMes.ts).
@@ -67,13 +71,22 @@ const ICONS: Record<MesIcon, IconType> = {
   cog: LuCog,
 }
 
+// Kolory OmniMES (odpowiednik zieleni na stronie OmniEnergy).
+const ACCENT_TEXT = "text-[#7c3aed] dark:text-[#c4a7ff]"
+const BAND =
+  "mx-4 my-8 rounded-3xl bg-gradient-to-br from-purple-50/70 to-fuchsia-50/60 py-20 dark:from-purple-950/30 dark:to-fuchsia-950/20"
+const SOFT_CARD =
+  "rounded-3xl border border-purple-100 bg-gradient-to-br from-purple-50 to-fuchsia-50 dark:border-purple-800/60 dark:from-purple-950/40 dark:to-fuchsia-950/30"
+const WHITE_CARD =
+  "rounded-2xl border border-purple-100 bg-white dark:border-purple-800/50 dark:bg-neutral-900/70"
+
 function IconBadge({ icon, size = "md" }: { icon: MesIcon; size?: "md" | "lg" }) {
   const Icon = ICONS[icon]
-  const box = size === "lg" ? "size-14 rounded-2xl" : "size-12 rounded-xl"
+  const box = size === "lg" ? "size-14 rounded-2xl" : "size-12 rounded-2xl"
   return (
     <span
       aria-hidden="true"
-      className={`${box} flex shrink-0 items-center justify-center bg-gradient-to-tr from-[#FF1CF7]/15 to-[#b249f8]/20 text-[#7c3aed] ring-1 ring-purple-200 dark:text-[#c4a7ff] dark:ring-purple-800/60`}
+      className={`${box} flex shrink-0 items-center justify-center bg-purple-100 text-[#7c3aed] dark:bg-purple-900/60 dark:text-[#c4a7ff]`}
     >
       <Icon className={size === "lg" ? "size-7" : "size-6"} />
     </span>
@@ -82,6 +95,12 @@ function IconBadge({ icon, size = "md" }: { icon: MesIcon; size?: "md" | "lg" })
 
 function content(locale: string) {
   return systemMesContent[locale === "pl" ? "pl" : "en"]
+}
+
+function ui(locale: string) {
+  return locale === "pl"
+    ? { zoom: "Powiększ zrzut ekranu", close: "Zamknij" }
+    : { zoom: "Enlarge screenshot", close: "Close" }
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -120,11 +139,11 @@ function RichText({ text }: { text: string }) {
   return <>{parts}</>
 }
 
-function Check() {
+function CheckIcon({ className = "mt-0.5 size-5" }: { className?: string }) {
   return (
     <svg
       aria-hidden="true"
-      className="mt-1 size-5 shrink-0 text-[#b249f8]"
+      className={`${className} shrink-0 text-[#b249f8]`}
       fill="none"
       viewBox="0 0 24 24"
       stroke="currentColor"
@@ -134,24 +153,56 @@ function Check() {
   )
 }
 
-function Block({ block }: { block: MesBlock }) {
+function Arrow() {
+  return (
+    <svg
+      aria-hidden="true"
+      className="size-5"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth={2}
+        d="M17 8l4 4m0 0l-4 4m4-4H3"
+      />
+    </svg>
+  )
+}
+
+/** Nagłówek sekcji jak na stronie OmniEnergy: wyśrodkowany H2 i szary opis. */
+function SectionHead({ title, description }: { title: string; description?: string }) {
+  return (
+    <div className="mx-auto mb-14 max-w-3xl text-center">
+      <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-4xl dark:text-neutral-50">
+        {title}
+      </h2>
+      {description && (
+        <p className="text-lg text-gray-600 md:text-xl dark:text-neutral-400">
+          <RichText text={description} />
+        </p>
+      )}
+    </div>
+  )
+}
+
+function Block({ block, locale }: { block: MesBlock; locale: string }) {
   switch (block.type) {
     case "p":
       return (
-        <p className="text-lg leading-8 text-gray-700 dark:text-neutral-300">
+        <p className="mx-auto max-w-3xl text-lg leading-8 text-gray-700 dark:text-neutral-300">
           <RichText text={block.text} />
         </p>
       )
     case "list":
       return (
-        <ul className="space-y-3">
+        <ul className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
           {block.items.map((item) => (
-            <li
-              key={item}
-              className="flex items-start gap-3 text-lg text-gray-700 dark:text-neutral-300"
-            >
-              <Check />
-              <span>
+            <li key={item} className={`flex items-start gap-3 p-5 ${WHITE_CARD}`}>
+              <CheckIcon />
+              <span className="text-gray-700 dark:text-neutral-300">
                 <RichText text={item} />
               </span>
             </li>
@@ -160,16 +211,18 @@ function Block({ block }: { block: MesBlock }) {
       )
     case "callout":
       return (
-        <div className="rounded-2xl border-l-4 border-[#b249f8] bg-purple-50 p-6 dark:bg-purple-950/30">
-          <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-[#7c3aed] dark:text-[#c4a7ff]">
+        <div className={`mx-auto max-w-4xl p-8 text-center md:p-12 ${SOFT_CARD}`}>
+          <p className={`mb-4 text-sm font-semibold uppercase tracking-wider ${ACCENT_TEXT}`}>
             {block.title}
           </p>
-          <p className="text-lg font-medium text-gray-900 dark:text-neutral-100">{block.text}</p>
+          <p className="text-xl font-semibold leading-relaxed text-gray-900 md:text-2xl dark:text-neutral-50">
+            {block.text}
+          </p>
         </div>
       )
     case "table":
       return (
-        <div className="overflow-x-auto rounded-2xl border border-gray-200 dark:border-neutral-800">
+        <div className="mx-auto max-w-6xl overflow-x-auto rounded-3xl border border-gray-200 bg-white dark:border-neutral-800 dark:bg-neutral-900/60">
           <table className="w-full min-w-[640px] text-left text-sm md:text-base">
             <thead className="bg-gray-50 dark:bg-neutral-900">
               <tr>
@@ -177,7 +230,7 @@ function Block({ block }: { block: MesBlock }) {
                   <th
                     key={i}
                     scope="col"
-                    className={`px-4 py-3 font-semibold text-gray-900 dark:text-neutral-100 ${
+                    className={`px-5 py-4 font-semibold text-gray-900 dark:text-neutral-100 ${
                       h === "MES" ? "bg-purple-100 dark:bg-purple-950/50" : ""
                     }`}
                   >
@@ -194,14 +247,14 @@ function Block({ block }: { block: MesBlock }) {
                       <th
                         key={i}
                         scope="row"
-                        className="px-4 py-3 font-semibold text-gray-900 dark:text-neutral-100"
+                        className="px-5 py-4 font-semibold text-gray-900 dark:text-neutral-100"
                       >
                         {cell}
                       </th>
                     ) : (
                       <td
                         key={i}
-                        className={`px-4 py-3 text-gray-700 dark:text-neutral-300 ${
+                        className={`px-5 py-4 text-gray-700 dark:text-neutral-300 ${
                           i === 2 ? "bg-purple-50 font-medium dark:bg-purple-950/30" : ""
                         }`}
                       >
@@ -217,48 +270,47 @@ function Block({ block }: { block: MesBlock }) {
       )
     case "cards":
       return (
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {block.items.map((card) => (
-            <div
+            <article
               key={card.title}
-              className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md dark:border-neutral-800 dark:bg-neutral-900"
+              className="flex flex-col rounded-3xl border border-gray-200 bg-white p-7 transition-shadow hover:shadow-xl dark:border-neutral-800 dark:bg-neutral-900/60"
             >
               {card.icon && (
-                <div className="mb-4">
-                  <IconBadge icon={card.icon} />
+                <div className="mb-5">
+                  <IconBadge icon={card.icon} size="lg" />
                 </div>
               )}
-              <h3 className="mb-2 text-lg font-semibold text-gray-900 dark:text-neutral-50">
+              <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">
                 {card.title}
               </h3>
               <p className="mb-4 text-gray-600 dark:text-neutral-400">{card.body}</p>
               {card.href && (
                 <Link
                   href={card.href}
-                  className="mt-auto inline-flex items-center gap-1 font-medium text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
+                  className={`mt-auto inline-flex items-center gap-1 font-semibold hover:underline ${ACCENT_TEXT}`}
                 >
                   {card.linkLabel} →
                 </Link>
               )}
-            </div>
+            </article>
           ))}
         </div>
       )
     case "steps":
       return (
-        <ol className="space-y-4">
+        <ol className="mx-auto grid max-w-6xl gap-5 md:grid-cols-2 lg:grid-cols-3">
           {block.items.map((step, i) => (
-            <li
-              key={step.title}
-              className="flex gap-4 rounded-2xl border border-gray-200 bg-white p-5 dark:border-neutral-800 dark:bg-neutral-900"
-            >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] font-bold text-white">
-                {i + 1}
-              </span>
-              <div>
-                <h3 className="font-semibold text-gray-900 dark:text-neutral-50">{step.title}</h3>
-                <p className="text-gray-600 dark:text-neutral-400">{step.body}</p>
+            <li key={step.title} className={`p-6 ${WHITE_CARD}`}>
+              <div className="mb-3 flex items-center gap-3">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#FF1CF7] to-[#b249f8] font-bold text-white">
+                  {i + 1}
+                </span>
+                <h3 className="text-lg font-bold text-gray-900 dark:text-neutral-100">
+                  {step.title}
+                </h3>
               </div>
+              <p className="text-gray-600 dark:text-neutral-400">{step.body}</p>
             </li>
           ))}
         </ol>
@@ -266,28 +318,26 @@ function Block({ block }: { block: MesBlock }) {
     case "isa95":
       // Piramida ISA-95: poziom 4 (ERP) na górze, najwęższy; MES wyróżniony.
       return (
-        <figure className="space-y-2">
+        <figure className="mx-auto max-w-4xl space-y-3">
           {block.levels.map((lv, i) => {
             const mes = lv.level === "3"
             const width = ["md:w-[64%]", "md:w-[73%]", "md:w-[82%]", "md:w-[91%]", "md:w-full"][i]
+            const Icon = ICONS[lv.icon]
             return (
               <div
                 key={lv.level}
                 className={`mx-auto flex w-full items-center gap-4 rounded-2xl px-5 py-4 ${width} ${
                   mes
                     ? "bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] text-white shadow-lg shadow-purple-500/20"
-                    : "border border-gray-200 bg-gray-50 dark:border-neutral-800 dark:bg-neutral-900"
+                    : WHITE_CARD
                 }`}
               >
                 {mes ? (
                   <span
                     aria-hidden="true"
-                    className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-white/20"
+                    className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-white/20"
                   >
-                    {(() => {
-                      const Icon = ICONS[lv.icon]
-                      return <Icon className="size-6" />
-                    })()}
+                    <Icon className="size-6" />
                   </span>
                 ) : (
                   <IconBadge icon={lv.icon} />
@@ -316,10 +366,48 @@ function Block({ block }: { block: MesBlock }) {
           })}
         </figure>
       )
+    case "screens": {
+      // Jak „Tak wygląda OmniEnergy”: opis i zrzut na przemian, zrzut powiększany kliknięciem.
+      const t = ui(locale)
+      return (
+        <div className="space-y-20">
+          {block.items.map((sc, i) => {
+            const textFirst = i % 2 === 0
+            return (
+              <div key={sc.src} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+                <div className={textFirst ? "order-2 lg:order-1" : "order-2"}>
+                  <div className={`p-8 ${SOFT_CARD}`}>
+                    <h3 className="mb-4 text-2xl font-bold text-gray-900 dark:text-neutral-100">
+                      {sc.title}
+                    </h3>
+                    <p className="text-lg text-gray-600 dark:text-neutral-300">{sc.caption}</p>
+                  </div>
+                </div>
+                <div className={textFirst ? "order-1 lg:order-2" : "order-1"}>
+                  <div className="overflow-hidden rounded-3xl border-4 border-purple-100 shadow-2xl dark:border-purple-800/60">
+                    <ZoomableImage
+                      src={sc.src}
+                      alt={sc.alt}
+                      width={1400}
+                      height={850}
+                      sizes="(min-width: 1024px) 50vw, 100vw"
+                      zoomLabel={t.zoom}
+                      closeLabel={t.close}
+                    />
+                  </div>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      )
+    }
     case "cta":
       // 30.11: przycisk kontaktu w środku strony.
       return (
-        <aside className="flex flex-col gap-5 rounded-2xl border border-purple-200 bg-gradient-to-br from-purple-50 via-fuchsia-50 to-blue-50 p-6 md:flex-row md:items-center md:justify-between md:p-8 dark:border-purple-800/60 dark:from-purple-950/40 dark:via-fuchsia-950/20 dark:to-blue-950/40">
+        <aside
+          className={`mx-auto flex max-w-6xl flex-col gap-5 p-6 md:flex-row md:items-center md:justify-between md:p-8 ${SOFT_CARD}`}
+        >
           <div className="space-y-1">
             <p className="text-xl font-bold text-gray-900 dark:text-neutral-50">{block.title}</p>
             <p className="text-gray-700 dark:text-neutral-300">{block.text}</p>
@@ -327,9 +415,10 @@ function Block({ block }: { block: MesBlock }) {
           <div className="flex shrink-0 flex-wrap gap-3">
             <Link
               href={block.primary.href}
-              className="rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-6 py-3 font-semibold text-white shadow-md transition-transform duration-300 hover:scale-105"
+              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-6 py-3 font-semibold text-white shadow-md transition-transform duration-300 hover:scale-105"
             >
               {block.primary.label}
+              <Arrow />
             </Link>
             {block.secondary && (
               <Link
@@ -345,14 +434,14 @@ function Block({ block }: { block: MesBlock }) {
     case "cases":
       // 30.11: wdrożenia i partnerzy (dowód społeczny) z linkami do opisów realizacji.
       return (
-        <div className="space-y-5">
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="space-y-8">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {block.items.map((c) => (
               <article
                 key={c.name}
-                className="flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-shadow hover:shadow-md dark:border-neutral-800 dark:bg-neutral-900"
+                className="flex flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white transition-shadow hover:shadow-xl dark:border-neutral-800 dark:bg-neutral-900/60"
               >
-                <div className="flex h-32 items-center justify-center bg-white p-6">
+                <div className="flex h-36 items-center justify-center bg-white p-7">
                   <Image
                     src={c.logo}
                     alt={c.name}
@@ -362,17 +451,17 @@ function Block({ block }: { block: MesBlock }) {
                     className="h-full w-auto object-contain"
                   />
                 </div>
-                <div className="flex flex-1 flex-col border-t border-gray-200 p-6 dark:border-neutral-800">
-                  <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-[#7c3aed] dark:text-[#c4a7ff]">
+                <div className="flex flex-1 flex-col border-t border-gray-200 p-7 dark:border-neutral-800">
+                  <p className={`mb-2 font-mono text-xs uppercase tracking-wider ${ACCENT_TEXT}`}>
                     {c.tag}
                   </p>
-                  <h3 className="mb-2 text-lg font-semibold text-gray-900 dark:text-neutral-50">
+                  <h3 className="mb-2 text-xl font-bold text-gray-900 dark:text-neutral-100">
                     {c.name}
                   </h3>
                   <p className="mb-4 text-gray-600 dark:text-neutral-400">{c.body}</p>
                   <Link
                     href={c.href}
-                    className="mt-auto inline-flex items-center gap-1 font-medium text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
+                    className={`mt-auto inline-flex items-center gap-1 font-semibold hover:underline ${ACCENT_TEXT}`}
                   >
                     {c.linkLabel} →
                   </Link>
@@ -380,61 +469,52 @@ function Block({ block }: { block: MesBlock }) {
               </article>
             ))}
           </div>
-          <Link
-            href={block.all.href}
-            className="inline-flex items-center gap-1 font-semibold text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
-          >
-            {block.all.label} →
-          </Link>
-        </div>
-      )
-    case "screens":
-      return (
-        <div className="grid gap-6 md:grid-cols-2">
-          {block.items.map((sc) => (
-            <figure
-              key={sc.src}
-              className="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
+          <p className="text-center">
+            <Link
+              href={block.all.href}
+              className={`font-semibold underline-offset-4 hover:underline ${ACCENT_TEXT}`}
             >
-              <a
-                href={sc.src}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block overflow-hidden"
-              >
-                <div className="flex items-center gap-1.5 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-neutral-800 dark:bg-neutral-800/60">
-                  <span className="size-2.5 rounded-full bg-red-400" />
-                  <span className="size-2.5 rounded-full bg-yellow-400" />
-                  <span className="size-2.5 rounded-full bg-green-400" />
-                </div>
-                <Image
-                  src={sc.src}
-                  alt={sc.alt}
-                  width={1400}
-                  height={875}
-                  sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
-                  className="aspect-[16/10] h-auto w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
-                />
-              </a>
-              <figcaption className="space-y-1 p-5">
-                <p className="font-semibold text-gray-900 dark:text-neutral-50">{sc.title}</p>
-                <p className="text-sm text-gray-600 dark:text-neutral-400">{sc.caption}</p>
-              </figcaption>
-            </figure>
-          ))}
+              {block.all.label} →
+            </Link>
+          </p>
         </div>
       )
   }
+}
+
+/** Sekcja treści: opis pod nagłówkiem = lead albo pierwszy akapit (jak na stronie OmniEnergy). */
+function ContentSection({ s, band, locale }: { s: MesSection; band: boolean; locale: string }) {
+  const [first, ...rest] = s.blocks
+  const leadFromP = !s.lead && first?.type === "p"
+  const description = s.lead ?? (!s.lead && first?.type === "p" ? first.text : undefined)
+  const blocks = leadFromP ? rest : s.blocks
+  return (
+    <section id={s.id} className={`scroll-mt-24 ${band ? BAND : "py-20"}`}>
+      <div className="container mx-auto px-4">
+        <SectionHead title={s.title} description={description} />
+        <div className="space-y-10">
+          {blocks.map((b, i) => (
+            <Block key={i} block={b} locale={locale} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
 }
 
 export default async function SystemMesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   setRequestLocale(locale)
   const c = content(locale)
+  const t = ui(locale)
   // Sekcja z blokiem wdrożeń — jej logotypy pokazujemy też pod nagłówkiem strony.
   const cases = c.sections
     .map((s) => ({ id: s.id, block: s.blocks.find((b) => b.type === "cases") }))
     .find((x): x is { id: string; block: Extract<MesBlock, { type: "cases" }> } => !!x.block)
+  // Zrzut w nagłówku = pierwszy ekran z sekcji „Jak wygląda system MES?”.
+  const heroScreen = c.sections
+    .flatMap((s) => s.blocks)
+    .find((b): b is Extract<MesBlock, { type: "screens" }> => b.type === "screens")?.items[0]
 
   const pageUrl = `${siteMetadata.siteUrl}${localizeHref(PATH, locale)}`
   const homeUrl = `${siteMetadata.siteUrl}${localizeHref("/", locale)}`
@@ -490,241 +570,235 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
-      <nav aria-label="breadcrumb" className="container mx-auto px-4 pt-6 text-sm">
-        <ol className="flex gap-2 text-gray-500 dark:text-neutral-400">
-          <li>
-            <Link href="/" className="hover:underline">
-              {c.breadcrumbHome}
-            </Link>
-          </li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page" className="text-gray-900 dark:text-neutral-100">
-            {c.breadcrumb}
-          </li>
-        </ol>
-      </nav>
-
       {/* Hero */}
-      <section className="relative mx-4 my-6 overflow-hidden rounded-3xl bg-gradient-to-br from-purple-50 via-fuchsia-50 to-blue-50 py-14 md:py-20 dark:from-purple-950/40 dark:via-fuchsia-950/20 dark:to-blue-950/40">
+      <section className="relative mx-4 my-8 overflow-hidden rounded-3xl bg-gradient-to-br from-purple-50 via-fuchsia-50 to-blue-50 py-16 md:py-20 dark:from-purple-950/40 dark:via-fuchsia-950/20 dark:to-blue-950/40">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="min-w-0 space-y-6">
-              <p className="inline-flex items-center gap-2 rounded-full border border-purple-200 bg-white/80 px-4 py-2 text-sm font-medium text-[#7c3aed] dark:border-purple-800/60 dark:bg-neutral-900/60 dark:text-[#c4a7ff]">
-                <span className="size-2 rounded-full bg-[#b249f8]" />
-                {c.hero.badge}
+              <p className="inline-flex items-center gap-2 rounded-full border border-purple-200 bg-white/80 px-4 py-2 dark:border-purple-800/60 dark:bg-neutral-900/60">
+                <span className="size-2 animate-pulse rounded-full bg-[#b249f8] motion-reduce:animate-none" />
+                <span className={`font-medium ${ACCENT_TEXT}`}>{c.hero.badge}</span>
               </p>
-              <h1 className="text-4xl font-bold leading-tight md:text-5xl">
+              <h1 className="text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
                 <span className="text-gray-900 dark:text-neutral-50">{c.hero.title}</span>{" "}
                 <span className="bg-gradient-to-r from-[#FF1CF7] to-[#b249f8] bg-clip-text text-transparent">
                   {c.hero.titleHighlight}
                 </span>
               </h1>
-              <p className="text-lg leading-relaxed text-gray-700 md:text-xl dark:text-neutral-300">
+              <p className="text-lg leading-relaxed text-gray-600 md:text-xl dark:text-neutral-300">
                 {c.hero.lead}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link
                   href="/demo"
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-7 py-3.5 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105"
+                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-8 py-4 font-semibold text-white shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl"
                 >
                   {c.hero.ctaDemo}
+                  <Arrow />
                 </Link>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-purple-200 bg-white px-7 py-3.5 font-semibold text-[#7c3aed] hover:border-purple-400 dark:border-purple-800/60 dark:bg-neutral-900 dark:text-[#c4a7ff]"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-purple-200 bg-white px-8 py-4 font-semibold text-[#7c3aed] transition-colors duration-300 hover:border-purple-400 dark:border-purple-800/60 dark:bg-neutral-900 dark:text-[#c4a7ff]"
                 >
                   {c.hero.ctaContact}
                 </Link>
               </div>
-            </div>
-            <div className="min-w-0 space-y-4">
-              <div className="overflow-hidden rounded-2xl border-4 border-white shadow-2xl dark:border-neutral-800">
-                <Image
-                  src="/images/hero/factory-poster.jpg"
-                  alt={c.hero.imageAlt}
-                  width={1600}
-                  height={900}
-                  sizes="(min-width: 1024px) 50vw, 100vw"
-                  priority
-                  className="h-auto w-full"
-                />
-              </div>
-              <ul className="grid gap-3 sm:grid-cols-3">
+              <ul className="flex flex-wrap gap-x-6 gap-y-3 pt-2">
                 {c.hero.facts.map((f) => (
                   <li
                     key={f}
-                    className="rounded-xl bg-white/80 p-3 text-sm font-medium text-gray-800 shadow-sm dark:bg-neutral-900/70 dark:text-neutral-200"
+                    className="flex items-center gap-2 font-medium text-gray-700 dark:text-neutral-300"
                   >
+                    <span className="flex size-8 items-center justify-center rounded-full bg-purple-100 text-[#7c3aed] dark:bg-purple-900/50 dark:text-[#c4a7ff]">
+                      <CheckIcon className="size-5" />
+                    </span>
                     {f}
                   </li>
                 ))}
               </ul>
+            </div>
+            <div className="min-w-0 space-y-4">
+              <div className="overflow-hidden rounded-2xl border-4 border-white shadow-2xl dark:border-neutral-800">
+                {heroScreen ? (
+                  <ZoomableImage
+                    src={heroScreen.src}
+                    alt={c.hero.imageAlt}
+                    width={1400}
+                    height={800}
+                    sizes="(min-width: 1024px) 50vw, 100vw"
+                    zoomLabel={t.zoom}
+                    closeLabel={t.close}
+                    priority
+                  />
+                ) : (
+                  <Image
+                    src="/images/hero/factory-poster.jpg"
+                    alt={c.hero.imageAlt}
+                    width={1600}
+                    height={900}
+                    sizes="(min-width: 1024px) 50vw, 100vw"
+                    priority
+                    className="h-auto w-full"
+                  />
+                )}
+              </div>
+              <dl className="grid grid-cols-3 gap-3">
+                {c.hero.stats.map((st) => (
+                  <div
+                    key={st.value}
+                    className="rounded-2xl border border-purple-100 bg-white/80 p-4 dark:border-purple-800/60 dark:bg-neutral-900/60"
+                  >
+                    <dt className="text-xs leading-snug text-gray-600 dark:text-neutral-400">
+                      {st.label}
+                    </dt>
+                    <dd className={`mt-1 text-xl font-bold md:text-2xl ${ACCENT_TEXT}`}>
+                      {st.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </div>
         </div>
       </section>
 
       {/* 30.11: problemy na produkcji zaraz pod nagłówkiem + logotypy wdrożeń */}
-      <section className="container mx-auto px-4 pt-4">
-        <div className="grid gap-8 rounded-3xl border border-gray-200 p-6 md:p-10 lg:grid-cols-[1fr_320px] dark:border-neutral-800">
-          <div className="space-y-5">
-            <h2 className="text-2xl font-bold text-gray-900 md:text-3xl dark:text-neutral-50">
-              {c.pains.title}
-            </h2>
-            <ul className="space-y-3">
-              {c.pains.items.map((item) => (
-                <li key={item} className="flex gap-3 text-lg text-gray-700 dark:text-neutral-300">
-                  <span
-                    aria-hidden="true"
-                    className="mt-2.5 size-2 shrink-0 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8]"
-                  />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="text-lg font-semibold text-gray-900 dark:text-neutral-100">
-              {c.pains.answer}
-            </p>
-            <a
-              href={`#${c.sections[0].id}`}
-              className="inline-flex items-center gap-1 font-semibold text-[#7c3aed] hover:underline dark:text-[#c4a7ff]"
-            >
-              {c.pains.more} ↓
-            </a>
-          </div>
-          {cases && (
-            <div className="space-y-4 lg:border-l lg:border-gray-200 lg:pl-8 dark:lg:border-neutral-800">
-              <p className="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-neutral-400">
-                {c.pains.logosLabel}
-              </p>
-              <ul className="grid grid-cols-3 gap-3 lg:grid-cols-1">
-                {cases.block.items.map((item) => (
-                  <li key={item.name}>
-                    <a
-                      href={`#${cases.id}`}
-                      className="flex h-16 items-center justify-center rounded-xl border border-gray-200 bg-white p-2 hover:border-[#b249f8] lg:h-20 dark:border-neutral-800"
-                    >
-                      <Image
-                        src={item.logo}
-                        alt={item.name}
-                        width={1200}
-                        height={630}
-                        sizes="160px"
-                        className="h-full w-auto object-contain"
-                      />
-                    </a>
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1fr_300px]">
+            <div className="space-y-6">
+              <h2 className="text-3xl font-bold text-gray-900 md:text-4xl dark:text-neutral-50">
+                {c.pains.title}
+              </h2>
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {c.pains.items.map((item) => (
+                  <li key={item} className={`flex items-start gap-3 p-4 ${WHITE_CARD}`}>
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 size-2 shrink-0 rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8]"
+                    />
+                    <span className="text-gray-700 dark:text-neutral-300">{item}</span>
                   </li>
                 ))}
               </ul>
+              <p className="text-lg font-semibold text-gray-900 dark:text-neutral-100">
+                {c.pains.answer}
+              </p>
+              <a
+                href={`#${c.sections[0].id}`}
+                className={`inline-flex items-center gap-1 font-semibold hover:underline ${ACCENT_TEXT}`}
+              >
+                {c.pains.more} ↓
+              </a>
             </div>
-          )}
+            {cases && (
+              <div className="space-y-4">
+                <p className="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-neutral-400">
+                  {c.pains.logosLabel}
+                </p>
+                <ul className="grid grid-cols-3 gap-3 lg:grid-cols-1">
+                  {cases.block.items.map((item) => (
+                    <li key={item.name}>
+                      <a
+                        href={`#${cases.id}`}
+                        className="flex h-16 items-center justify-center rounded-2xl border border-gray-200 bg-white p-2 hover:border-[#b249f8] lg:h-20 dark:border-neutral-800"
+                      >
+                        <Image
+                          src={item.logo}
+                          alt={item.name}
+                          width={1200}
+                          height={630}
+                          sizes="160px"
+                          className="h-full w-auto object-contain"
+                        />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
         </div>
       </section>
 
-      <div className="container mx-auto grid grid-cols-1 gap-12 px-4 py-10 lg:grid-cols-[260px_1fr]">
-        {/* Spis treści */}
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <nav
-            aria-label={c.tocTitle}
-            className="rounded-2xl border border-gray-200 p-5 dark:border-neutral-800"
-          >
-            <p className="mb-3 font-semibold text-gray-900 dark:text-neutral-100">{c.tocTitle}</p>
-            <ol className="space-y-2 text-sm">
-              {c.sections.map((s) => (
-                <li key={s.id}>
-                  <a
-                    href={`#${s.id}`}
-                    className="text-gray-600 hover:text-[#7c3aed] dark:text-neutral-400 dark:hover:text-[#c4a7ff]"
+      {c.sections.map((s, i) => (
+        <ContentSection key={s.id} s={s} band={i % 2 === 0} locale={locale} />
+      ))}
+
+      {/* FAQ */}
+      <section id="faq" className={`scroll-mt-24 ${c.sections.length % 2 === 0 ? BAND : "py-20"}`}>
+        <div className="container mx-auto px-4">
+          <SectionHead title={c.faqTitle} />
+          <div className="mx-auto max-w-4xl space-y-4">
+            {c.faq.map(({ q, a }) => (
+              <details key={q} className={`group p-6 ${WHITE_CARD}`}>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-gray-900 dark:text-neutral-100">
+                  <h3 className="inline">{q}</h3>
+                  <span
+                    aria-hidden="true"
+                    className={`text-2xl leading-none transition-transform group-open:rotate-45 ${ACCENT_TEXT}`}
                   >
-                    {s.title}
-                  </a>
-                </li>
-              ))}
-              <li>
-                <a
-                  href="#faq"
-                  className="text-gray-600 hover:text-[#7c3aed] dark:text-neutral-400 dark:hover:text-[#c4a7ff]"
+                    +
+                  </span>
+                </summary>
+                <p className="mt-3 text-gray-700 dark:text-neutral-300">{a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Przeczytaj więcej */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <SectionHead title={c.related.title} />
+          <ul className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {c.related.items.map((r) => (
+              <li key={r.href}>
+                <Link
+                  href={r.href}
+                  className="flex h-full items-center rounded-2xl border border-gray-200 bg-gray-50 p-5 font-semibold text-gray-800 transition-colors hover:border-[#b249f8] hover:text-[#7c3aed] dark:border-neutral-800 dark:bg-neutral-900/60 dark:text-neutral-200 dark:hover:text-[#c4a7ff]"
                 >
-                  {c.faqTitle}
-                </a>
+                  {r.label} →
+                </Link>
               </li>
-            </ol>
-          </nav>
-        </aside>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-        <div className="min-w-0 space-y-16">
-          {c.sections.map((s) => (
-            <section key={s.id} id={s.id} className="scroll-mt-24 space-y-6">
-              <h2 className="text-3xl font-bold text-gray-900 md:text-4xl dark:text-neutral-50">
-                {s.title}
-              </h2>
-              {s.lead && <p className="text-xl text-gray-600 dark:text-neutral-400">{s.lead}</p>}
-              {s.blocks.map((b, i) => (
-                <Block key={i} block={b} />
-              ))}
-            </section>
-          ))}
-
-          <section id="faq" className="scroll-mt-24 space-y-6">
-            <h2 className="text-3xl font-bold text-gray-900 md:text-4xl dark:text-neutral-50">
-              {c.faqTitle}
-            </h2>
-            <div className="divide-y divide-gray-200 rounded-2xl border border-gray-200 dark:divide-neutral-800 dark:border-neutral-800">
-              {c.faq.map(({ q, a }) => (
-                <details key={q} className="group p-5" open={false}>
-                  <summary className="cursor-pointer list-none text-lg font-semibold text-gray-900 dark:text-neutral-100">
-                    <h3 className="inline">{q}</h3>
-                  </summary>
-                  <p className="mt-3 text-gray-700 dark:text-neutral-300">{a}</p>
-                </details>
-              ))}
-            </div>
-          </section>
-
-          <section className="space-y-4">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-neutral-50">
-              {c.related.title}
-            </h2>
-            <ul className="grid gap-3 sm:grid-cols-2">
-              {c.related.items.map((r) => (
-                <li key={r.href}>
-                  <Link
-                    href={r.href}
-                    className="block rounded-xl border border-gray-200 p-4 font-medium text-gray-800 hover:border-[#b249f8] hover:text-[#7c3aed] dark:border-neutral-800 dark:text-neutral-200 dark:hover:text-[#c4a7ff]"
-                  >
-                    {r.label} →
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <section className="rounded-3xl bg-gradient-to-tr from-[#2a0b45] to-[#0b1d4a] p-8 text-white md:p-12">
-            <h2 className="mb-3 text-3xl font-bold">{c.cta.title}</h2>
-            <p className="mb-6 max-w-2xl text-lg text-gray-200">{c.cta.text}</p>
-            <div className="flex flex-wrap gap-4">
+      {/* CTA */}
+      <section className="mx-4 my-8 rounded-3xl bg-gradient-to-br from-[#7c3aed] via-[#b249f8] to-[#FF1CF7] py-20">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-4xl text-center text-white">
+            <h2 className="mb-6 text-3xl font-bold md:text-5xl">{c.cta.title}</h2>
+            <p className="mx-auto mb-10 max-w-2xl text-lg text-purple-50 md:text-xl">
+              {c.cta.text}
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
               <Link
                 href="/demo"
-                className="rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-7 py-3 font-semibold text-white"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-10 py-5 text-lg font-bold text-[#7c3aed] transition-transform duration-300 hover:scale-105 hover:shadow-2xl"
               >
                 {c.cta.demo}
+                <Arrow />
               </Link>
               <a
                 href="https://cloud.omnimes.com"
-                className="rounded-full border-2 border-white/40 px-7 py-3 font-semibold text-white hover:border-white"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 bg-white/10 px-10 py-5 text-lg font-bold text-white transition-transform duration-300 hover:scale-105 hover:border-white hover:bg-white/20"
               >
                 {c.cta.cloud}
               </a>
               <Link
                 href="/contact"
-                className="rounded-full border-2 border-white/40 px-7 py-3 font-semibold text-white hover:border-white"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 bg-white/10 px-10 py-5 text-lg font-bold text-white transition-transform duration-300 hover:scale-105 hover:border-white hover:bg-white/20"
               >
                 {c.cta.contact}
               </Link>
             </div>
-          </section>
+          </div>
         </div>
-      </div>
+      </section>
     </main>
   )
 }

@@ -76,6 +76,8 @@ export type MesContent = {
     ctaDemo: string
     ctaContact: string
     facts: string[]
+    // Kafelki pod zrzutem w nagłówku (układ jak strona OmniEnergy).
+    stats: { value: string; label: string }[]
     imageAlt: string
   }
   // 30.11: krótki blok problemów zaraz pod nagłówkiem (zamiast długiego wstępu).
@@ -106,9 +108,13 @@ const pl: MesContent = {
     ctaDemo: "Zobacz demo OmniMES",
     ctaContact: "Porozmawiaj o wdrożeniu",
     facts: [
-      "MES to poziom 3 modelu ISA-95 – między ERP a sterownikami",
       "Dane z maszyn zbierane automatycznie, bez ręcznych raportów",
       "OEE, przestoje, zlecenia, jakość i energia w jednym systemie",
+    ],
+    stats: [
+      { value: "ISA-95 · 3", label: "MES między ERP a sterownikami PLC" },
+      { value: "OEE", label: "liczone automatycznie z danych maszyn" },
+      { value: "5–10 min", label: "uruchomienie OmniMES w chmurze" },
     ],
     imageAlt:
       "Linia produkcyjna w systemie MES OmniMES: stan maszyn, postój, OEE i zużycie energii na sztukę",
@@ -657,9 +663,13 @@ const en: MesContent = {
     ctaDemo: "See the OmniMES demo",
     ctaContact: "Talk to us about implementation",
     facts: [
-      "MES is level 3 of the ISA-95 model – between ERP and PLCs",
       "Machine data collected automatically, no manual reports",
       "OEE, downtime, orders, quality and energy in one system",
+    ],
+    stats: [
+      { value: "ISA-95 · 3", label: "MES between ERP and PLCs" },
+      { value: "OEE", label: "calculated automatically from machine data" },
+      { value: "5–10 min", label: "to start OmniMES in the cloud" },
     ],
     imageAlt:
       "Production line in the OmniMES MES system: machine states, downtime, OEE and energy per unit",
