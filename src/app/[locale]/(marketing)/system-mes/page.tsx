@@ -388,8 +388,8 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                     <ZoomableImage
                       src={sc.src}
                       alt={sc.alt}
-                      width={1400}
-                      height={850}
+                      width={sc.w}
+                      height={sc.h}
                       sizes="(min-width: 1024px) 50vw, 100vw"
                       zoomLabel={t.zoom}
                       closeLabel={t.close}
@@ -511,10 +511,8 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
   const cases = c.sections
     .map((s) => ({ id: s.id, block: s.blocks.find((b) => b.type === "cases") }))
     .find((x): x is { id: string; block: Extract<MesBlock, { type: "cases" }> } => !!x.block)
-  // Zrzut w nagłówku = pierwszy ekran z sekcji „Jak wygląda system MES?”.
-  const heroScreen = c.sections
-    .flatMap((s) => s.blocks)
-    .find((b): b is Extract<MesBlock, { type: "screens" }> => b.type === "screens")?.items[0]
+  // 30.11: zrzut w nagłówku z danych (Andon hali — najnowszy ekran z widżetami).
+  const heroScreen = c.hero.image
 
   const pageUrl = `${siteMetadata.siteUrl}${localizeHref(PATH, locale)}`
   const homeUrl = `${siteMetadata.siteUrl}${localizeHref("/", locale)}`
@@ -619,28 +617,16 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
             </div>
             <div className="min-w-0 space-y-4">
               <div className="overflow-hidden rounded-2xl border-4 border-white shadow-2xl dark:border-neutral-800">
-                {heroScreen ? (
-                  <ZoomableImage
-                    src={heroScreen.src}
-                    alt={c.hero.imageAlt}
-                    width={1400}
-                    height={800}
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    zoomLabel={t.zoom}
-                    closeLabel={t.close}
-                    priority
-                  />
-                ) : (
-                  <Image
-                    src="/images/hero/factory-poster.jpg"
-                    alt={c.hero.imageAlt}
-                    width={1600}
-                    height={900}
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    priority
-                    className="h-auto w-full"
-                  />
-                )}
+                <ZoomableImage
+                  src={heroScreen.src}
+                  alt={c.hero.imageAlt}
+                  width={heroScreen.w}
+                  height={heroScreen.h}
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  zoomLabel={t.zoom}
+                  closeLabel={t.close}
+                  priority
+                />
               </div>
               <dl className="grid grid-cols-3 gap-3">
                 {c.hero.stats.map((st) => (

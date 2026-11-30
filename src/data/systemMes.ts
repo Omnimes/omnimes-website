@@ -12,7 +12,10 @@ export type MesBlock =
       items: { title: string; body: string; href?: string; linkLabel?: string; icon?: MesIcon }[]
     }
   | { type: "isa95"; levels: { level: string; name: string; body: string; icon: MesIcon }[] }
-  | { type: "screens"; items: { src: string; title: string; caption: string; alt: string }[] }
+  | {
+      type: "screens"
+      items: { src: string; w: number; h: number; title: string; caption: string; alt: string }[]
+    }
   | { type: "steps"; items: { title: string; body: string }[] }
   | { type: "callout"; title: string; text: string }
   // 30.11: przycisk kontaktu w środku strony i blok wdrożeń (dowód społeczny).
@@ -79,6 +82,8 @@ export type MesContent = {
     // Kafelki pod zrzutem w nagłówku (układ jak strona OmniEnergy).
     stats: { value: string; label: string }[]
     imageAlt: string
+    // 30.11: zrzut w nagłówku (najnowszy ekran z widżetami).
+    image: { src: string; w: number; h: number }
   }
   // 30.11: krótki blok problemów zaraz pod nagłówkiem (zamiast długiego wstępu).
   pains: { title: string; items: string[]; answer: string; more: string; logosLabel: string }
@@ -116,8 +121,9 @@ const pl: MesContent = {
       { value: "OEE", label: "liczone automatycznie z danych maszyn" },
       { value: "5–10 min", label: "uruchomienie OmniMES w chmurze" },
     ],
+    image: { src: "/images/system-mes/pl/andon.webp", w: 1552, h: 712 },
     imageAlt:
-      "Linia produkcyjna w systemie MES OmniMES: stan maszyn, postój, OEE i zużycie energii na sztukę",
+      "Andon hali w systemie MES OmniMES: maszyny w pracy, postoje, dostępność dziś i czas w stanie każdej maszyny",
   },
   pains: {
     title: "Jeśli kierujesz produkcją, pewnie to znasz",
@@ -306,45 +312,49 @@ const pl: MesContent = {
           type: "screens",
           items: [
             {
-              src: "/images/system-mes/pl/monitoring.webp",
+              src: "/images/system-mes/pl/monitoring-v2.webp",
+              w: 1552,
+              h: 610,
               title: "Monitoring maszyn na żywo",
               caption:
-                "Stan każdej maszyny, ostatnia zmiana stanu i zużycie mediów – także w trybie TV na hali.",
-              alt: "Monitoring maszyn w systemie MES OmniMES: produkcja, postój nieplanowany i awaria na liczniku",
+                "Kafelek każdej maszyny: stan i czas w stanie, OEE zmiany z dostępnością, wydajnością i jakością, czas cyklu względem normy oraz moc czynna.",
+              alt: "Monitoring maszyn w systemie MES OmniMES: kafelki ze stanem maszyny, OEE zmiany i czasem cyklu",
             },
             {
-              src: "/images/system-mes/pl/oee.webp",
-              title: "OEE i koszt przestojów",
+              src: "/images/system-mes/pl/czas-pracy.webp",
+              w: 1552,
+              h: 660,
+              title: "Czas pracy maszyn",
               caption:
-                "Dostępność OEE, przestoje i ich koszt w złotych oraz struktura czasu pracy każdej maszyny.",
-              alt: "Panel OEE i kosztu przestojów w systemie MES OmniMES",
+                "Struktura doby każdej maszyny: produkcja, postoje planowane i nieplanowane oraz awarie – z tych samych odcinków stanu, z których OEE liczone jest według ISO 22400.",
+              alt: "Czas pracy maszyn w OmniMES: produkcja, postoje i awarie w procentach doby",
             },
             {
-              src: "/images/system-mes/pl/hala-3d.webp",
+              src: "/images/system-mes/pl/hala-3d-v2.webp",
+              w: 1552,
+              h: 765,
               title: "Hala 3D – cyfrowy bliźniak",
               caption:
-                "Model hali ze stanami i OEE maszyn na żywo oraz rekomendacjami zużycia mediów.",
+                "Model hali ze stanem maszyn i OEE na żywo, licznikiem maszyn w pracy i największymi odbiorcami mediów.",
               alt: "Hala 3D w OmniMES: model zakładu ze stanem maszyn i OEE",
             },
             {
-              src: "/images/system-mes/pl/utrzymanie-ruchu.webp",
-              title: "Utrzymanie ruchu: MTBF i MTTR",
+              src: "/images/system-mes/pl/niezawodnosc.webp",
+              w: 1552,
+              h: 712,
+              title: "Niezawodność maszyn: MTBF i MTTR",
               caption:
-                "Awarie, czas napraw i dostępność dla każdej maszyny, liczone ze zgłoszeń i z telemetrii.",
-              alt: "Wskaźniki MTBF i MTTR w module utrzymania ruchu OmniMES",
+                "Aplikacja dla utrzymania ruchu: mapa ryzyka (częste i długie przestoje), Pareto przyczyn przestojów i maszyna, którą trzeba zająć się najpierw.",
+              alt: "Niezawodność maszyn w OmniMES: MTBF, MTTR, mapa ryzyka i Pareto przyczyn przestojów",
             },
             {
-              src: "/images/system-mes/pl/jakosc-spc.webp",
-              title: "Jakość i karty SPC",
+              src: "/images/system-mes/pl/energia-v2.webp",
+              w: 1552,
+              h: 712,
+              title: "Energia i koszt postojów",
               caption:
-                "Karty kontrolne ze wskaźnikami Cp i Cpk oraz naruszeniami reguł Western Electric.",
-              alt: "Karty SPC i wskaźniki zdolności procesu w systemie MES OmniMES",
-            },
-            {
-              src: "/images/system-mes/pl/energia.webp",
-              title: "Energia – OmniEnergy",
-              caption: "Wskaźniki EnPI i trend efektywności energetycznej dla ISO 50001.",
-              alt: "Panel OmniEnergy: trend wskaźnika efektywności energetycznej",
+                "Ile energii maszyny zużywają w pracy, a ile w postoju, koszt energii jałowej, emisja CO₂ i oszczędność z wyłączania maszyn w przestojach.",
+              alt: "Energia i koszt postojów w OmniMES: energia jałowa, koszt i emisja CO2 maszyn",
             },
           ],
         },
@@ -671,8 +681,9 @@ const en: MesContent = {
       { value: "OEE", label: "calculated automatically from machine data" },
       { value: "5–10 min", label: "to start OmniMES in the cloud" },
     ],
+    image: { src: "/images/system-mes/en/andon.webp", w: 1552, h: 712 },
     imageAlt:
-      "Production line in the OmniMES MES system: machine states, downtime, OEE and energy per unit",
+      "Shop floor andon in the OmniMES MES: running machines, stops, availability today and time in state for each machine",
   },
   pains: {
     title: "If you run production, this will sound familiar",
@@ -866,44 +877,49 @@ const en: MesContent = {
           type: "screens",
           items: [
             {
-              src: "/images/system-mes/en/monitoring.webp",
+              src: "/images/system-mes/en/monitoring-v2.webp",
+              w: 1552,
+              h: 610,
               title: "Live machine monitoring",
               caption:
-                "The state of every machine, the last state change and media consumption – also in TV mode on the shop floor.",
-              alt: "Machine monitoring in the OmniMES MES: production, unplanned stop and breakdown gauges",
+                "A tile for every machine: state and time in state, shift OEE with availability, performance and quality, cycle time against the standard and active power.",
+              alt: "Machine monitoring in the OmniMES MES: tiles with machine state, shift OEE and cycle time",
             },
             {
-              src: "/images/system-mes/en/oee.webp",
-              title: "OEE and downtime cost",
+              src: "/images/system-mes/en/czas-pracy.webp",
+              w: 1552,
+              h: 555,
+              title: "Machine work time",
               caption:
-                "OEE availability, downtime and its cost, and the time structure of every machine.",
-              alt: "OEE and downtime cost dashboard in the OmniMES MES",
+                "How each machine spent the day: production, planned and unplanned stops and failures – from the same state episodes that ISO 22400 OEE is calculated from.",
+              alt: "Machine work time in OmniMES: production, stops and failures as a share of the day",
             },
             {
-              src: "/images/system-mes/en/hala-3d.webp",
+              src: "/images/system-mes/en/hala-3d-v2.webp",
+              w: 1552,
+              h: 765,
               title: "3D plant – digital twin",
               caption:
-                "A model of the plant with live machine states, OEE and media-use recommendations.",
+                "A plant model with live machine states and OEE, a count of running machines and the top utility consumers.",
               alt: "OmniMES 3D plant: factory model with machine states and OEE",
             },
             {
-              src: "/images/system-mes/en/utrzymanie-ruchu.webp",
-              title: "Maintenance: MTBF and MTTR",
+              src: "/images/system-mes/en/niezawodnosc.webp",
+              w: 1552,
+              h: 712,
+              title: "Machine reliability: MTBF and MTTR",
               caption:
-                "Breakdowns, repair time and availability for every machine, from tickets and telemetry.",
-              alt: "MTBF and MTTR indicators in the OmniMES maintenance module",
+                "An app for the maintenance team: a risk map (frequent and long stops), a Pareto of downtime causes and the machine to deal with first.",
+              alt: "Machine reliability in OmniMES: MTBF, MTTR, risk map and downtime cause Pareto",
             },
             {
-              src: "/images/system-mes/en/jakosc-spc.webp",
-              title: "Quality and SPC charts",
-              caption: "Control charts with Cp and Cpk and Western Electric rule violations.",
-              alt: "SPC control charts and process capability in the OmniMES MES",
-            },
-            {
-              src: "/images/system-mes/en/energia.webp",
-              title: "Energy – OmniEnergy",
-              caption: "EnPI indicators and the energy performance trend for ISO 50001.",
-              alt: "OmniEnergy dashboard: energy performance indicator trend",
+              src: "/images/system-mes/en/energia-v2.webp",
+              w: 1552,
+              h: 712,
+              title: "Idle energy cost",
+              caption:
+                "How much energy machines use while running and while stopped, the cost of idle energy, CO₂ emissions and the savings from switching machines off during stops.",
+              alt: "Idle energy cost in OmniMES: idle energy, cost and CO2 emissions per machine",
             },
           ],
         },
