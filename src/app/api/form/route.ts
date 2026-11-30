@@ -14,7 +14,8 @@ const SMTP_SECURE = process.env.SMTP_SECURE !== "false" // domyślnie true (port
 
 export async function POST(request: NextRequest) {
   const { name, lastName, company, email, phone, country, message } = await request.json()
-  if (!name || !lastName || !email || !message || !company || !phone || !country) {
+  // BO-1558: obowiązkowe imię, firma, e-mail i wiadomość; nazwisko i telefon opcjonalne
+  if (!name || !email || !message || !company) {
     return NextResponse.json(
       { error: "Wiadomość nie może zostać wysłana z powodu brakujących danych." },
       { status: 400 }
@@ -36,6 +37,7 @@ export async function POST(request: NextRequest) {
   }
 
   const number = () => {
+    if (!phone) return "—"
     if (country == "england") return "+44" + phone
     if (country == "poland") return "+48" + phone
     if (country == "switzerland") return "+41" + phone

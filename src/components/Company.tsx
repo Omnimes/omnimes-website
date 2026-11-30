@@ -1,18 +1,24 @@
 import Image from "next/image"
 import { useTranslations } from "next-intl"
 
-import { DescriptionPrimary } from "./ui/Description"
-import { Heading } from "./ui/Heading"
 
+// BO-1558: strona „O nas” zaczyna się od OmniMES, a nie od nazwy „Multiprojekt”.
 export const Company = () => {
   const t = useTranslations("Team")
+  const a = useTranslations("About")
 
   return (
     <div className="mx-auto max-w-screen-xl items-center gap-16 py-8 lg:grid lg:grid-cols-2 lg:py-16">
       <AbstractBackground />
       <div className="text-left">
-        <Heading text={"Multiprojekt"} colors={true} />
-        <DescriptionPrimary text={t("company")} />
+        <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-[#b249f8]">
+          {a("eyebrow")}
+        </p>
+        <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+          {a("title")}
+        </h1>
+        <p className="mt-6 text-lg leading-8 text-gray-800 dark:text-gray-200">{a("lead")}</p>
+        <p className="mt-4 text-base leading-7 text-gray-700 dark:text-gray-300">{a("company")}</p>
       </div>
       <div className="mt-8 grid grid-cols-2 gap-4">
         <Image

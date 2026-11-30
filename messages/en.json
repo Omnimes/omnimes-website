@@ -745,7 +745,11 @@
     "shareMessage": "Did you like this article? Share it!",
     "shareOnTwitter": "Twitter",
     "shareOnLinkedIn": "LinkedIn",
-    "backToBlog": "Back to blog"
+    "backToBlog": "Back to blog",
+    "ctaTitle": "Let's talk about your shop floor",
+    "ctaText": "In a 30-minute presentation we will show how OmniMES collects data from machines and energy meters and what it will show in your plant.",
+    "ctaButton": "Book a presentation",
+    "ctaPhone": "or call"
   },
   "HeroSection": {
     "SubTitle3": "See how Omnicloud works",
@@ -1110,7 +1114,7 @@
     "ctaContact": "Book a call"
   },
   "ContactHeading": {
-    "title": "Order OmniMES today and reach a higher level",
+    "title": "Let's talk about your production",
     "message1": "Efficiency",
     "message2": "Innovation",
     "message3": "Control",
@@ -1121,17 +1125,18 @@
       "title": "🎉 Special Promotion!",
       "description": "Fill out the form by November 7th and enter WIW2025 in the message field to receive a 15% promotional code for the first 3 months of system use! The code is valid until the end of 2025.",
       "deadline": "Offer valid until November 7, 2024"
-    }
+    },
+    "subtitle": "Book a 30-minute OmniMES presentation or ask about implementation. Call, write or fill in the form below."
   },
   "Contact": {
     "title": "Contact sales",
-    "description": "Contact us, and we will open the doors to new possibilities for your company. Don't wait - seize the opportunity to optimize your production processes!"
+    "description": "Tell us what you need. We will get back to you with an answer or a proposed presentation date."
   },
   "Form": {
     "FirstNameLabel": "First Name",
     "FirstNamePlaceholder": "John",
     "FirstNameMessage": "Minimum 3 characters required",
-    "LastNameLabel": "Last Name",
+    "LastNameLabel": "Last name (optional)",
     "LastNamePlaceholder": "Doe",
     "LastNameMessage": "Minimum 3 characters required",
     "CompanyLabel": "Company",
@@ -1140,7 +1145,7 @@
     "EmailLabel": "Email",
     "EmailPlaceholder": "John.Doe@gmail.com",
     "EmailMessage": "Please provide a valid email address",
-    "PhoneLabel": "Phone Number",
+    "PhoneLabel": "Phone (optional)",
     "PhonePlaceholder": "8884561721",
     "PhoneMessage": "Please provide a valid phone number",
     "SelectLabel": "Select Country",
@@ -1166,7 +1171,10 @@
     "Button": "Let's talk",
     "AriaButton": "Submit contact form",
     "OrContactDirectly": "Contact directly",
-    "showPhone": "Show number"
+    "showPhone": "Show number",
+    "role": "Project Manager – Industry 4.0 specialist",
+    "phoneLabel": "Phone",
+    "emailLabel": "E-mail"
   },
   "Widget": {
     "title": "Unleash the potential with OmniMES! Get a quote now and optimize your production today.",
@@ -1212,8 +1220,13 @@
     "buttonAria": "Go to the contact form page"
   },
   "Footer": {
-    "title": "Innovative production execution system - Your eye on the production process",
-    "rights": "All Rights Reserved."
+    "title": "MES and energy management system: machines, downtime, OEE and energy cost in one place.",
+    "rights": "All Rights Reserved.",
+    "product": "Product",
+    "company": "Company",
+    "contact": "Contact",
+    "nip": "Tax ID (NIP)",
+    "legal": "Legal"
   },
   "Cooperation": {
     "subtitle": "Cooperation",
@@ -2392,5 +2405,26 @@
     "heading": "Trusted by",
     "aria": "Logos of companies using OmniMES",
     "cta": "See our deployments"
+  },
+  "About": {
+    "eyebrow": "About us",
+    "title": "OmniMES – a Polish MES and energy management system",
+    "lead": "OmniMES collects data straight from machines and energy meters and shows it in one system: machine states, downtime, OEE, orders, maintenance and energy cost per unit.",
+    "company": "The system is built and implemented by Multiprojekt Automatyka from Kraków – a company that has supplied manufacturing plants with automation components and machine parts for over 20 years. That is why OmniMES was designed from the shop floor up: we connect PLCs and meters, configure the system together with the plant team and support it after go-live.",
+    "casesTitle": "Where OmniMES runs",
+    "casesIntro": "Examples from production and energy metering.",
+    "casesCta": "See the case study",
+    "casesAll": "All case studies",
+    "caseChp": "3 cutting machines · electricity and compressed air",
+    "caseRelpol": "Relpol RMM meters · ISO 50001",
+    "caseEldrew": "Pallet production · since 2023",
+    "dataTitle": "Company details",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "E-mail",
+    "mapTitle": "Map: Multiprojekt Automatyka office in Kraków",
+    "mapShow": "Show map",
+    "mapOpen": "Open in Google Maps",
+    "mapNote": "Google Maps loads only after you click."
   }
 }

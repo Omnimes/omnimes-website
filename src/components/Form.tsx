@@ -163,7 +163,9 @@ export const Form = () => {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="mx-auto mt-16 max-w-3xl sm:mt-20">
+    <form onSubmit={handleSubmit} className="mx-auto mt-16 max-w-3xl px-4 sm:mt-20 sm:px-0">
+      {/* BO-1558: obowiązkowe tylko imię, firma, e-mail i wiadomość; px-4 — bez poziomego
+          przewijania na telefonie (przełącznik zgody wychodził 2 px poza ekran) */}
       <div className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
         <Input
           type="text"
@@ -183,7 +185,6 @@ export const Form = () => {
           label={t("LastNameLabel")}
           placeholder={t("LastNamePlaceholder")}
           labelPlacement="outside"
-          isRequired
           isClearable
           startContent={<LuUsers />}
           value={formValues.lastName}
@@ -228,7 +229,6 @@ export const Form = () => {
               label={t("PhoneLabel")}
               placeholder={t("PhonePlaceholder")}
               labelPlacement="outside"
-              isRequired
               isClearable
               value={formValues.phone}
               isInvalid={isInvalidNumber}
@@ -249,7 +249,6 @@ export const Form = () => {
                       base: "w-[90px] sm:w-[200px] shadow-none",
                       trigger: "shadow-none",
                     }}
-                    isRequired
                     onChange={(evt) => onChange("country", evt.target.value)}
                   >
                     <SelectItem

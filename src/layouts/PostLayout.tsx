@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import { COMPANY } from "@/data/company"
 import { tagLabel } from "@/data/tagLabels"
 import { slug } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
@@ -137,6 +138,39 @@ export default function PostLayout({
               <span className="mt-1 block text-lg font-semibold">{t("mesGuideTitle")} →</span>
               <span className="mt-1 block text-sm opacity-80">{t("mesGuideDesc")}</span>
             </CustomLink>
+          )}
+          {/* BO-1558: rozmowa na końcu każdego wpisu na blogu */}
+          {backPath === "/blog" && (
+            <div
+              className="not-prose mt-10 rounded-2xl bg-gradient-to-br from-[#1a1028] to-[#2a1240] p-6 sm:p-8"
+              // style inline: reguły .oe-article-body nadpisują kolory i krój klas Tailwinda
+              style={{ color: "#fff", fontFamily: "var(--font-space-grotesk), sans-serif" }}
+            >
+              <p style={{ color: "#fff", fontSize: "1.5rem", fontWeight: 700, margin: 0 }}>
+                {t("ctaTitle")}
+              </p>
+              <p style={{ color: "rgba(255,255,255,.85)", marginTop: 8, lineHeight: 1.6 }}>
+                {t("ctaText")}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-4">
+                <CustomLink
+                  href="/contact"
+                  className="rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-6 py-3 font-semibold shadow-md hover:opacity-90"
+                  style={{ color: "#fff", textDecoration: "none" }}
+                >
+                  {t("ctaButton")}
+                </CustomLink>
+                <span style={{ color: "rgba(255,255,255,.85)" }}>
+                  {t("ctaPhone")}{" "}
+                  <a
+                    href={COMPANY.phoneHref}
+                    style={{ color: "#fff", fontWeight: 600, textDecoration: "underline" }}
+                  >
+                    {COMPANY.phone}
+                  </a>
+                </span>
+              </div>
+            </div>
           )}
         </article>
 

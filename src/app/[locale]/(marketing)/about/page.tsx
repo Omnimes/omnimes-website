@@ -25,11 +25,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   setRequestLocale(locale)
-  const t = await getTranslations({ locale, namespace: "AboutMeta" })
   return (
     <main>
-      {/* BO-1426: page <h1> (Team starts with an <h2>) */}
-      <h1 className="sr-only">{t("title")}</h1>
+      {/* BO-1558: widoczny <h1> jest w <Company /> */}
       <Team />
     </main>
   )

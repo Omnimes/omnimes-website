@@ -1,8 +1,11 @@
-import { useTranslations } from "next-intl"
+import Image from "next/image"
+import { useLocale, useTranslations } from "next-intl"
 
+import { COMPANY } from "@/data/company"
 import Link from "@/components/LocaleLink"
 
 import { Company } from "./Company"
+import { CompanyMap } from "./CompanyMap"
 import { Heading } from "./ui/Heading"
 
 const Stats = () => {
@@ -36,6 +39,126 @@ const Stats = () => {
   )
 }
 
+// BO-1558: trzy realizacje z logami klientów
+const CASES = [
+  {
+    key: "caseChp",
+    name: "CHP Group",
+    logo: "/images/clients/chp-group.webp",
+    slug: {
+      pl: "chp-group-monitoring-wypalarek-blach",
+      en: "chp-group-sheet-metal-cutting-machine-monitoring",
+    },
+  },
+  {
+    key: "caseRelpol",
+    name: "Relpol",
+    logo: "/images/clients/relpol.webp",
+    slug: {
+      pl: "relpol-partnerstwo-inteligentna-siec-pomiarow-energii",
+      en: "relpol-partnership-smart-energy-metering-network",
+    },
+  },
+  {
+    key: "caseEldrew",
+    name: "Eldrew",
+    logo: "/images/clients/eldrew.webp",
+    slug: {
+      pl: "eldrew-producent-opakowan-drewnianych",
+      en: "eldrew-manufacturer-of-wooden-packaging",
+    },
+  },
+] as const
+
+const Cases = () => {
+  const a = useTranslations("About")
+  const locale = useLocale() === "en" ? "en" : "pl"
+  return (
+    <div className="mx-auto max-w-screen-lg pt-16 text-left">
+      <h2 className="text-center text-2xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white">
+        {a("casesTitle")}
+      </h2>
+      <p className="mt-3 text-center text-gray-700 dark:text-gray-300">{a("casesIntro")}</p>
+      <div className="mt-10 grid gap-6 sm:grid-cols-3">
+        {CASES.map((c) => (
+          <Link
+            key={c.key}
+            href={`/implementation/${c.slug[locale]}`}
+            className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-colors hover:border-[#b249f8] dark:border-gray-700 dark:bg-gray-900/40"
+          >
+            <div className="flex h-20 items-center justify-center rounded-xl bg-neutral-900 px-6">
+              <Image
+                src={c.logo}
+                alt={c.name}
+                width={200}
+                height={80}
+                className="max-h-12 w-auto object-contain"
+              />
+            </div>
+            <p className="mt-4 text-lg font-semibold text-gray-900 dark:text-white">{c.name}</p>
+            <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">{a(c.key)}</p>
+            <span className="mt-4 text-sm font-semibold text-[#b249f8]">{a("casesCta")} →</span>
+          </Link>
+        ))}
+      </div>
+      <div className="mt-6 text-center">
+        <Link href="/implementation" className="font-semibold text-[#b249f8] hover:underline">
+          {a("casesAll")} →
+        </Link>
+      </div>
+    </div>
+  )
+}
+
+const CompanyData = () => {
+  const a = useTranslations("About")
+  const f = useTranslations("Footer")
+  return (
+    <div className="mx-auto grid max-w-screen-lg gap-8 pt-16 text-left md:grid-cols-2">
+      <div>
+        <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl dark:text-white">
+          {a("dataTitle")}
+        </h2>
+        <dl className="mt-6 space-y-4 text-gray-800 dark:text-gray-200">
+          <div>
+            <dt className="text-sm text-gray-600 dark:text-gray-400">{COMPANY.name}</dt>
+            <dd>
+              {COMPANY.street}, {COMPANY.city}
+            </dd>
+          </div>
+          <div className="flex gap-8">
+            <div>
+              <dt className="text-sm text-gray-600 dark:text-gray-400">{f("nip")}</dt>
+              <dd>{COMPANY.nip}</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-gray-600 dark:text-gray-400">REGON</dt>
+              <dd>{COMPANY.regon}</dd>
+            </div>
+          </div>
+          <div>
+            <dt className="text-sm text-gray-600 dark:text-gray-400">{a("phone")}</dt>
+            <dd>
+              <a href={COMPANY.phoneHref} className="font-semibold hover:underline">
+                {COMPANY.phone}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt className="text-sm text-gray-600 dark:text-gray-400">{a("email")}</dt>
+            <dd>
+              <a href={`mailto:${COMPANY.email}`} className="font-semibold hover:underline">
+                {COMPANY.email}
+              </a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <CompanyMap />
+    </div>
+  )
+}
+
 const CtaBlock = () => {
   const t = useTranslations("Team")
   return (
@@ -59,14 +182,13 @@ const CtaBlock = () => {
 }
 
 export const Team = () => {
-  const t = useTranslations("Team")
   return (
     <div className="mx-auto max-w-screen-xl py-8 text-center lg:py-16">
       <Company />
-      <h6 className="inline-flex bg-gradient-to-r  from-gray-500 via-gray-700 to-gray-500 bg-clip-text pb-4 pt-16 text-xl text-transparent  md:text-2xl dark:from-slate-200/60 dark:via-slate-200 dark:to-slate-200/60">
-        {t("descriptionCompany")}
-      </h6>
+      {/* BO-1558: szary akapit „descriptionCompany” zastąpiony wstępem w <Company /> */}
       <Stats />
+      <Cases />
+      <CompanyData />
       <CtaBlock />
       {/* Sekcja zespołu wyłączona (2026-05-11) — bez imion i twarzy. Treść zachowana w i18n (descriptionTeam, tilte) i w TeamsData. */}
       {/* <div className="mx-auto mb-8 max-w-screen-lg pt-16 lg:mb-16">

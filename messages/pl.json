@@ -746,7 +746,11 @@
     "shareMessage": "Podobał Ci się ten artykuł? Podziel się nim!",
     "shareOnTwitter": "Twitter",
     "shareOnLinkedIn": "LinkedIn",
-    "backToBlog": "Powrót"
+    "backToBlog": "Powrót",
+    "ctaTitle": "Porozmawiajmy o Twojej hali",
+    "ctaText": "Na 30-minutowej prezentacji pokażemy, jak OmniMES zbiera dane z maszyn i liczników energii i co z nich zobaczysz w swoim zakładzie.",
+    "ctaButton": "Umów prezentację",
+    "ctaPhone": "albo zadzwoń"
   },
   "HeroSection": {
     "SubTitle3": "Zobacz jak działa Omnicloud",
@@ -1090,7 +1094,7 @@
     "how3": "Alarm o postoju trafia do utrzymania ruchu mailem, w Teams albo Slacku — z eskalacją, gdy nikt nie zareaguje."
   },
   "Team": {
-    "company": "Automatyzacja przedsiębiorstwa to proces skomplikowany, wymagający fachowej wiedzy i rzetelnych dostawców. Dlatego firma MultiProjekt postawiła sobie za cel wspieranie polskich firm w automatyzacji przemysłu na każdym jego etapie. MultiProjekt jest sprawdzonym dostawcą komponentów automatyki i części do maszyn z 20-letnim doświadczeniem. Jednak to, co charakteryzuje Nas najbardziej, to fachowe doradztwo i indywidualne podejście do klienta.",
+    "company": "Automatyzacja przedsiębiorstwa to proces skomplikowany, wymagający fachowej wiedzy i rzetelnych dostawców. Dlatego firma MultiProjekt postawiła sobie za cel wspieranie polskich firm w automatyzacji przemysłu na każdym jego etapie. MultiProjekt jest sprawdzonym dostawcą komponentów automatyki i części do maszyn z 20-letnim doświadczeniem. Jednak to, co charakteryzuje nas najbardziej, to fachowe doradztwo i indywidualne podejście do klienta.",
     "descriptionCompany": "Dzięki wieloletniemu doświadczeniu w automatyzacji firma MultiProjekt stworzyła autorski program OmniMES. To oprogramowanie, które nie tylko reaguje, ale również przewiduje zmiany w przemyśle. To obietnica lepszej efektywności, wyższej jakości oraz przewidywalności procesów produkcyjnych.",
     "descriptionTeam": "Jesteśmy zgranym zespołem, który łączy swoje umiejętności i entuzjazm, aby dostarczać najwyższej jakości oprogramowanie naszym klientom. Każdy członek naszego zespołu to ekspert w swojej dziedzinie, posiadający bogate doświadczenie i nieustannie rozwijający się w swoim fachu.",
     "tilte": "Nasz zespół",
@@ -1111,7 +1115,7 @@
     "ctaContact": "Umów rozmowę"
   },
   "ContactHeading": {
-    "title": "Zamów OmniMES już dziś i osiągnij wyższy poziom",
+    "title": "Porozmawiajmy o Twojej produkcji",
     "message1": "Efektywności",
     "message2": "Innowacyjności",
     "message3": "Kontroli",
@@ -1122,17 +1126,18 @@
       "title": "🎉 Specjalna Promocja!",
       "description": "Wypełnij formularz do 7 listopada i w polu wiadomość wpisz WIW2025, aby uzyskać kod promocyjny 15% na pierwsze 3 miesiące użytkowania systemu! Kod ważny do końca 2025 roku.",
       "deadline": "Oferta ważna do 7 listopada 2024"
-    }
+    },
+    "subtitle": "Umów 30-minutową prezentację OmniMES albo zadaj pytanie o wdrożenie. Zadzwoń, napisz albo wypełnij formularz poniżej."
   },
   "Contact": {
     "title": "Skontaktuj się ze sprzedażą",
-    "description": "Skontaktuj się z nami, a otworzymy drzwi do nowych możliwości dla Twojej firmy. Nie czekaj - skorzystaj z szansy na zoptymalizowanie procesów produkcyjnych!"
+    "description": "Napisz, czego potrzebujesz. Odezwiemy się z odpowiedzią albo propozycją terminu prezentacji."
   },
   "Form": {
     "FirstNameLabel": "Imię",
     "FirstNamePlaceholder": "Jan",
     "FirstNameMessage": "Wymagane minimum 3 znaki",
-    "LastNameLabel": "Nazwisko",
+    "LastNameLabel": "Nazwisko (opcjonalnie)",
     "LastNamePlaceholder": "Kowalski",
     "LastNameMessage": "Wymagane minimum 3 znaki",
     "CompanyLabel": "Firma",
@@ -1141,7 +1146,7 @@
     "EmailLabel": "Email",
     "EmailPlaceholder": "Jan.Kowalski@gmail.com",
     "EmailMessage": "Proszę podać poprawny adres e-mail",
-    "PhoneLabel": "Numer telefonu",
+    "PhoneLabel": "Telefon (opcjonalnie)",
     "PhonePlaceholder": "888456172",
     "PhoneMessage": "Proszę podać poprawny numer telefonu",
     "SelectLabel": "Wybierz państwo",
@@ -1167,7 +1172,10 @@
     "Button": "Porozmawiajmy",
     "AriaButton": "Prześlij formularz kontaktowy",
     "OrContactDirectly": "Skontaktuj się bezpośrednio",
-    "showPhone": "Pokaż numer"
+    "showPhone": "Pokaż numer",
+    "role": "Project Manager – specjalista ds. Przemysłu 4.0",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-mail"
   },
   "Widget": {
     "title": "Odkryj potencjał z OmniMES! Zdobądź wycenę już teraz i optymalizuj produkcję już dziś.",
@@ -1213,8 +1221,13 @@
     "buttonAria": "Przejdź do strony z formularzem kontaktowym"
   },
   "Footer": {
-    "title": "Innowacyjny system realizacji produkcji - Twoje oko w procesie produkcji",
-    "rights": "Wszelkie prawa zastrzeżone."
+    "title": "System MES i zarządzania energią: maszyny, przestoje, OEE i koszt energii w jednym miejscu.",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "product": "Produkt",
+    "company": "Firma",
+    "contact": "Kontakt",
+    "nip": "NIP",
+    "legal": "Informacje prawne"
   },
   "Cooperation": {
     "subtitle": "Współprace",
@@ -2393,5 +2406,26 @@
     "heading": "Zaufali nam",
     "aria": "Loga firm korzystających z OmniMES",
     "cta": "Zobacz nasze wdrożenia"
+  },
+  "About": {
+    "eyebrow": "O nas",
+    "title": "OmniMES – polski system MES i zarządzania energią",
+    "lead": "OmniMES zbiera dane prosto z maszyn i liczników energii i pokazuje je w jednym systemie: stany maszyn, przestoje, OEE, zlecenia, utrzymanie ruchu i koszt energii na sztukę.",
+    "company": "System tworzy i wdraża Multiprojekt Automatyka z Krakowa – firma, która od ponad 20 lat dostarcza zakładom produkcyjnym komponenty automatyki i części do maszyn. Dlatego OmniMES powstał od strony hali: podłączamy sterowniki PLC i liczniki, konfigurujemy system razem z zespołem zakładu i wspieramy go po uruchomieniu.",
+    "casesTitle": "Gdzie działa OmniMES",
+    "casesIntro": "Przykłady z produkcji i pomiarów energii.",
+    "casesCta": "Zobacz realizację",
+    "casesAll": "Wszystkie realizacje",
+    "caseChp": "3 wypalarki blach · prąd i sprężone powietrze",
+    "caseRelpol": "Liczniki Relpol RMM · ISO 50001",
+    "caseEldrew": "Produkcja palet · od 2023",
+    "dataTitle": "Dane firmy",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "mapTitle": "Mapa: siedziba Multiprojekt Automatyka w Krakowie",
+    "mapShow": "Pokaż mapę",
+    "mapOpen": "Otwórz w Mapach Google",
+    "mapNote": "Mapa Google załaduje się dopiero po kliknięciu."
   }
 }
