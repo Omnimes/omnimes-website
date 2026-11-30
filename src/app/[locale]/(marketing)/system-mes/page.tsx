@@ -438,7 +438,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
     case "cases":
       // 30.11: wdrożenia z linkami do opisów — przesuwany pasek jak „Zaufali nam” na stronie
       // głównej (klasy trusted-* w tailwind.css: pętla CSS, stoi po najechaniu i przy
-      // prefers-reduced-motion), karty ciemne z logami na ciemnym tle, z opisem wdrożenia.
+      // prefers-reduced-motion), karty w odcieniu fioletu sekcji (nie czarne), z opisem wdrożenia.
       return (
         <div className="space-y-8">
           <div className="trusted-mask relative overflow-hidden">
@@ -451,8 +451,8 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                     aria-hidden={copy ? true : undefined}
                     className="trusted-slot flex shrink-0 px-3"
                   >
-                    <article className="flex w-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-neutral-900">
-                      <div className="flex h-28 items-center justify-center border-b border-white/10 px-8">
+                    <article className="flex w-full flex-col overflow-hidden rounded-3xl border border-purple-400/25 bg-[#2a1446]">
+                      <div className="flex h-28 items-center justify-center border-b border-purple-400/20 px-8">
                         <Image
                           src={c.logo}
                           alt={copy ? "" : c.name}
@@ -467,7 +467,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                           {c.tag}
                         </p>
                         <h3 className="mb-2 text-xl font-bold text-neutral-100">{c.name}</h3>
-                        <p className="mb-4 text-neutral-400">{c.body}</p>
+                        <p className="mb-4 text-purple-100/75">{c.body}</p>
                         <Link
                           href={c.href}
                           tabIndex={copy ? -1 : undefined}
