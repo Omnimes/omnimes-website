@@ -53,6 +53,11 @@ export const pathnames = {
   "/courses": "/courses",
   "/demo": "/demo",
   "/omnienergy": "/omnienergy",
+  // BO-1553: strona filarowa pod frazy „system MES” / „MES system”
+  "/system-mes": {
+    en: "/mes-system",
+    pl: "/system-mes",
+  },
   "/implementation": "/implementation",
   "/login": "/login",
   "/register": {

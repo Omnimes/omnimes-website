@@ -3,6 +3,8 @@ import { LuAtom, LuCable, LuCombine, LuGalleryHorizontalEnd, LuSignature } from 
 
 export const headerNavLinks: NavLink[] = [
   { href: "/", title: "home" },
+  // BO-1553: strona „System MES” w menu — link z każdej podstrony
+  { href: "/system-mes", title: "system-mes" },
   // { href: "/omnienergy", title: "omniEnergy" },
   { href: "https://www.youtube.com/@omni-mes", title: "courses", external: true },
   { href: "/implementation", title: "implementation" },

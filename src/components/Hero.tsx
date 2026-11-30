@@ -55,6 +55,10 @@ export const Hero = () => {
         {/* PRAWA STRONA – TEKST */}
         <div className="text-left">
           <h1 className="text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl">
+            {/* BO-1553: fraza „system MES” w nagłówku H1 strony głównej */}
+            <span className="mb-3 block text-sm font-semibold uppercase tracking-widest text-[#c4a7ff] md:text-base">
+              {t("heroKicker")}
+            </span>{" "}
             {t("heroTitle")}&nbsp;
             <span className="inline bg-gradient-to-b from-[#FF1CF7] to-[#b249f8] bg-clip-text text-transparent">
               {t("heroTitleHighlight")}

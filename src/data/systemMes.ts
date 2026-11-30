@@ -1,0 +1,788 @@
+// BO-1553: treść strony filarowej „System MES” (/pl/system-mes, /en/mes-system).
+// Strona odpowiada na frazy: „system MES”, „MES system”, „MES”, „system realizacji produkcji”
+// („co to jest system MES”, „wdrożenie systemu MES”, „ile kosztuje system MES”).
+// Linki w tekście: [tekst](/sciezka) — ścieżki wewnętrzne bez języka (localizeHref dokłada /pl, /en).
+
+export type MesBlock =
+  | { type: "p"; text: string }
+  | { type: "list"; items: string[] }
+  | { type: "table"; head: string[]; rows: string[][] }
+  | { type: "cards"; items: { title: string; body: string; href?: string; linkLabel?: string }[] }
+  | { type: "steps"; items: { title: string; body: string }[] }
+  | { type: "callout"; title: string; text: string }
+
+export type MesSection = { id: string; title: string; lead?: string; blocks: MesBlock[] }
+
+export type MesContent = {
+  meta: { title: string; description: string; keywords: string }
+  breadcrumbHome: string
+  breadcrumb: string
+  hero: {
+    badge: string
+    title: string
+    titleHighlight: string
+    lead: string
+    ctaDemo: string
+    ctaContact: string
+    facts: string[]
+    imageAlt: string
+  }
+  tocTitle: string
+  sections: MesSection[]
+  faqTitle: string
+  faq: { q: string; a: string }[]
+  related: { title: string; items: { label: string; href: string }[] }
+  cta: { title: string; text: string; demo: string; contact: string; cloud: string }
+}
+
+const pl: MesContent = {
+  meta: {
+    title: "System MES – system realizacji produkcji | OmniMES",
+    description:
+      "System MES (Manufacturing Execution System) – co to jest, jakie ma funkcje, czym różni się od ERP i SCADA, jak przebiega wdrożenie i ile kosztuje. Zobacz OmniMES.",
+    keywords:
+      "system MES, MES, MES system, systemy MES, system realizacji produkcji, Manufacturing Execution System, system klasy MES, co to jest system MES, wdrożenie systemu MES, oprogramowanie MES, MES a ERP, OEE, ISA-95, monitoring produkcji, OmniMES",
+  },
+  breadcrumbHome: "Strona główna",
+  breadcrumb: "System MES",
+  hero: {
+    badge: "Przewodnik po systemach MES",
+    title: "System MES",
+    titleHighlight: "– czym jest system realizacji produkcji i co daje fabryce",
+    lead: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji) to oprogramowanie, które prowadzi i rejestruje produkcję na hali: zbiera dane z maszyn, przekazuje zlecenia na stanowiska, liczy OEE i pokazuje, co hamuje produkcję. Na tej stronie wyjaśniamy, jak działa MES, czym różni się od ERP i SCADA, jak go wdrożyć i ile kosztuje — na przykładzie systemu OmniMES.",
+    ctaDemo: "Zobacz demo OmniMES",
+    ctaContact: "Porozmawiaj o wdrożeniu",
+    facts: [
+      "MES to poziom 3 modelu ISA-95 – między ERP a sterownikami",
+      "Dane z maszyn zbierane automatycznie, bez ręcznych raportów",
+      "OEE, przestoje, zlecenia, jakość i energia w jednym systemie",
+    ],
+    imageAlt:
+      "Linia produkcyjna w systemie MES OmniMES: stan maszyn, postój, OEE i zużycie energii na sztukę",
+  },
+  tocTitle: "Spis treści",
+  sections: [
+    {
+      id: "co-to-jest-system-mes",
+      title: "Co to jest system MES?",
+      blocks: [
+        {
+          type: "p",
+          text: "MES (Manufacturing Execution System) to klasa oprogramowania przemysłowego, która nadzoruje wykonanie produkcji w czasie rzeczywistym. W polskiej literaturze nazywa się go systemem realizacji produkcji albo systemem wykonawczym produkcji. ERP mówi, co i kiedy wyprodukować, sterowniki PLC poruszają maszynami, a system MES łączy te dwa światy: przekazuje zlecenie na halę, śledzi jego wykonanie sztuka po sztuce i odsyła do ERP informację, co naprawdę powstało, w jakim czasie i jakim kosztem.",
+        },
+        {
+          type: "p",
+          text: "Bez MES dane o produkcji pochodzą zwykle z ręcznie wypełnianych raportów zmianowych i arkuszy kalkulacyjnych. Są spóźnione o dzień, a krótkie postoje i przyczyny strat w ogóle w nich nie występują. System MES czyta sygnały bezpośrednio ze sterowników i liczników, więc kierownik widzi stan każdej maszyny na żywo, a nie po zakończeniu zmiany. Więcej o tym, skąd biorą się błędy w raportach, piszemy w artykule [Dlaczego dane z produkcji nie są wiarygodne](/blog/dlaczego-dane-z-produkcji-nie-sa-wiarygodne-najczestsze-bledy-w-raportowaniu-i-jak-rozwiazuje-je-mes).",
+        },
+        {
+          type: "callout",
+          title: "Definicja w jednym zdaniu",
+          text: "System MES to oprogramowanie, które zarządza, monitoruje i dokumentuje przebieg produkcji na hali w czasie rzeczywistym – od zlecenia z ERP do meldunku o wykonaniu.",
+        },
+      ],
+    },
+    {
+      id: "isa-95",
+      title: "Miejsce systemu MES w zakładzie: model ISA-95",
+      blocks: [
+        {
+          type: "p",
+          text: "Międzynarodowa norma ISA-95 (IEC 62264) dzieli systemy fabryki na poziomy. Poziomy 0–2 to proces, czujniki, sterowniki PLC i systemy SCADA/HMI. Poziom 4 to planowanie biznesowe, czyli ERP. System MES zajmuje poziom 3: zarządzanie operacjami produkcyjnymi. Działa w skali minut, zmian i zleceń – szybciej niż ERP, który planuje w dniach i tygodniach, i mądrzej niż SCADA, która widzi pojedyncze sygnały, ale nie wie, do którego zlecenia należą.",
+        },
+        {
+          type: "list",
+          items: [
+            "Poziom 4 – ERP: zamówienia, plan produkcji, magazyn, księgowość.",
+            "Poziom 3 – MES: zlecenia na hali, harmonogram, OEE, jakość, genealogia partii, utrzymanie ruchu.",
+            "Poziom 2 – SCADA i HMI: wizualizacja i nadzór nad procesem.",
+            "Poziom 1 – sterowniki PLC, czujniki i liczniki.",
+            "Poziom 0 – maszyny i sam proces produkcyjny.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "mes-erp-scada",
+      title: "MES, ERP i SCADA – czym się różnią?",
+      lead: "To najczęstsze pytanie przy wyborze systemu. Te systemy się uzupełniają, a nie zastępują.",
+      blocks: [
+        {
+          type: "table",
+          head: ["", "ERP", "MES", "SCADA"],
+          rows: [
+            [
+              "Główne pytanie",
+              "Co i kiedy wyprodukować?",
+              "Jak przebiega produkcja i dlaczego?",
+              "Co dzieje się z maszyną teraz?",
+            ],
+            ["Skala czasu", "dni, tygodnie", "minuty, zmiany, zlecenia", "milisekundy, sekundy"],
+            [
+              "Dane",
+              "zamówienia, stany magazynowe, koszty",
+              "zlecenia, przestoje, OEE, braki, partie, energia na sztukę",
+              "sygnały procesowe, alarmy",
+            ],
+            [
+              "Użytkownicy",
+              "zarząd, planowanie, finanse",
+              "kierownik produkcji, operator, utrzymanie ruchu, jakość",
+              "automatyk, operator procesu",
+            ],
+            [
+              "Przykład",
+              "zamówienie na 5000 sztuk",
+              "zlecenie 60% wykonane, linia 2 stoi 12 min z braku materiału",
+              "temperatura pieca 182°C",
+            ],
+          ],
+        },
+        {
+          type: "p",
+          text: "W praktyce MES pobiera zlecenia z ERP, a po ich wykonaniu odsyła meldunki, przyjęcia wyrobu i zużycia materiału. OmniMES ma gotowe ustawienia dla SAP Business One, enova365, Comarch Optima i XL, Symfonii i Subiekta oraz bezpośrednie połączenia z Business Central, SAP S/4HANA i Odoo.",
+        },
+      ],
+    },
+    {
+      id: "funkcje-systemu-mes",
+      title: "Funkcje systemu MES",
+      lead: "Organizacja MESA International opisała 11 podstawowych funkcji MES. Poniżej najważniejsze z nich – i jak działają w OmniMES.",
+      blocks: [
+        {
+          type: "cards",
+          items: [
+            {
+              title: "Monitoring maszyn i OEE",
+              body: "Stan każdej maszyny na żywo, przestoje z przyczynami i wskaźnik OEE (dostępność × wydajność × jakość) liczony według ISO 22400. Widzisz także mikroprzestoje, które w ręcznych raportach giną.",
+              href: "/blog/efektywne-utrzymanie-ruchu-jak-system-mes-pomaga-w-minimalizacji-mikroprzestojow-w-produkcji",
+              linkLabel: "Jak MES ogranicza mikroprzestoje",
+            },
+            {
+              title: "Zlecenia i harmonogram produkcji",
+              body: "Zlecenia z ERP trafiają do harmonogramu z wykrywaniem kolizji i kontrolą dostępności materiału. Postęp zlecenia jest liczony automatycznie z liczników maszyn.",
+            },
+            {
+              title: "Panel operatora",
+              body: "Operator na tablecie przy maszynie rozpoczyna i kończy zlecenie, podaje przyczynę postoju, zgłasza awarię ze zdjęciem i potwierdza instrukcje stanowiskowe.",
+            },
+            {
+              title: "Zbieranie danych z maszyn",
+              body: "Dane trafiają do MES automatycznie przez MQTT i Sparkplug B. Starsze maszyny podłączamy przez bramki obsługujące ponad 300 protokołów (m.in. S7, Modbus, OPC UA), bez wymiany sterownika.",
+              href: "/blog/jak-skomunikowac-starsze-maszyny-produkcyjne-z-systemem-mes",
+              linkLabel: "Jak podłączyć starsze maszyny",
+            },
+            {
+              title: "Utrzymanie ruchu",
+              body: "Zgłoszenia awarii, przeglądy według kalendarza lub motogodzin, części zamienne z magazynu oraz wskaźniki MTBF i MTTR dla każdej maszyny.",
+            },
+            {
+              title: "Jakość i SPC",
+              body: "Plany kontroli, karty SPC i rejestr braków powiązany ze zleceniem, maszyną i zmianą. Odchylenia widać, zanim powstanie cała partia złych wyrobów.",
+              href: "/blog/systemy-mes-z-analityka-danych-w-czasie-rzeczywistym-rewolucja-w-kontroli-jakosci-produkcji",
+              linkLabel: "MES w kontroli jakości",
+            },
+            {
+              title: "Identyfikowalność i genealogia partii",
+              body: "Z jakich partii materiału, na której maszynie i przy jakich parametrach powstał wyrób. Wycofanie produktu przećwiczysz przed audytem BRCGS lub IFS.",
+              href: "/blog/traceability-w-mes-genealogia-wyrobu-digital-product-passport-5-miesiecy-do-18-lutego-2027",
+              linkLabel: "Genealogia wyrobu w MES",
+            },
+            {
+              title: "Energia na sztukę",
+              body: "Moduł OmniEnergy liczy kWh, koszt i CO2 na maszynę, zlecenie i sztukę oraz dostarcza dane do ISO 50001 i raportu ESRS.",
+              href: "/omnienergy",
+              linkLabel: "Poznaj OmniEnergy",
+            },
+            {
+              title: "Raporty i asystent AI",
+              body: "Raporty zmianowe, Pareto strat i pulpity bez arkuszy kalkulacyjnych. O wyniki produkcji zapytasz asystenta AI przez otwarty standard MCP – z uprawnieniami użytkownika.",
+              href: "/blog/model-context-protocol-mcp-nowy-standard-integracji-ai-z-systemami-mes",
+              linkLabel: "AI i MES: standard MCP",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "korzysci",
+      title: "Korzyści z wdrożenia systemu MES",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "Więcej sztuk z tych samych maszyn – widzisz każdy postój i jego przyczynę, więc wiesz, co poprawić najpierw.",
+            "Szybsza reakcja na awarie – alarm o postoju trafia do utrzymania ruchu w ciągu minut, a nie po zakończeniu zmiany.",
+            "Wiarygodne dane zamiast ręcznych raportów – meldunki do ERP wracają same, bez przepisywania.",
+            "Mniej braków – odchylenia jakościowe są widoczne w trakcie zlecenia, a nie przy odbiorze partii.",
+            "Niższy koszt energii – zużycie i koszt energii na sztukę oraz alarm, gdy odbiega od normy.",
+            "Spokojny audyt – pełna genealogia partii i dziennik zdarzeń na potrzeby klientów, norm i przepisów.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Ile to daje w liczbach? Zakłady, które zaczynają mierzyć OEE automatycznie, zwykle odkrywają, że rzeczywista efektywność jest wyraźnie niższa niż w raportach. Sam pomiar i praca nad największymi stratami potrafi podnieść efektywność produkcji nawet o 30%. Przykład wyliczenia zwrotu z inwestycji pokazujemy na [stronie głównej](/), a o łączeniu OEE z zarządzaniem energią piszemy w artykule [o ROI z OEE i energii](/blog/jak-systemy-mes-pomagaja-poprawiac-efektywnosc-energetyczna-przedsiebiorstw).",
+        },
+      ],
+    },
+    {
+      id: "kiedy-potrzebny-mes",
+      title: "Kiedy firma potrzebuje systemu MES?",
+      blocks: [
+        {
+          type: "p",
+          text: "MES najszybciej zwraca się w produkcji powtarzalnej, seryjnej i wielkoseryjnej, ale także mniejsze zakłady z kilkunastoma maszynami korzystają z niego, jeśli startują od wersji w chmurze i od monitoringu najważniejszych maszyn. Sygnały, że to dobry moment:",
+        },
+        {
+          type: "list",
+          items: [
+            "raporty zmianowe są wypełniane ręcznie, a dane z nich nie zgadzają się z ERP,",
+            "nie wiesz, ile naprawdę trwają przestoje i co je powoduje,",
+            "plan produkcji regularnie się rozjeżdża, a o opóźnieniach dowiadujesz się za późno,",
+            "klient lub audytor wymaga identyfikowalności partii,",
+            "rośnie koszt energii, a nie wiesz, które maszyny i zlecenia go generują,",
+            "przygotowujesz zakład do ISO 50001, NIS2, CRA albo cyfrowego paszportu produktu.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "wdrozenie-systemu-mes",
+      title: "Jak przebiega wdrożenie systemu MES?",
+      lead: "Najlepiej działa wdrożenie etapami: najpierw pilotaż na kilku maszynach, potem kolejne linie i moduły.",
+      blocks: [
+        {
+          type: "steps",
+          items: [
+            {
+              title: "Rozmowa i analiza produkcji",
+              body: "Poznajemy park maszynowy, procesy i cele – co ma się poprawić i jak to zmierzymy.",
+            },
+            {
+              title: "Pilotaż na kilku maszynach",
+              body: "Podłączamy wybrane maszyny przez sterowniki lub bramki. Po kilku dniach widać pierwsze stany, przestoje i OEE.",
+            },
+            {
+              title: "Konfiguracja i integracja z ERP",
+              body: "Ustawiamy przyczyny postojów, zmiany, zlecenia, jakość i meldunki zwrotne do ERP.",
+            },
+            {
+              title: "Szkolenie zespołu",
+              body: "Operatorzy, utrzymanie ruchu i kierownicy uczą się pracy na swoich panelach.",
+            },
+            {
+              title: "Rozbudowa i rozwój",
+              body: "Kolejne linie, moduł energii, utrzymanie ruchu i asystent AI. Aktualizacje trwają zwykle 1–3 minuty i w razie problemu same wracają do poprzedniej wersji.",
+            },
+          ],
+        },
+        {
+          type: "p",
+          text: "Szczegóły opisujemy w przewodnikach: [Od czego zacząć wdrożenie systemu MES](/blog/od-czego-zaczac-wdrozenie-systemu-mes-praktyczny-przewodnik-krok-po-kroku) oraz [Pilotażowe wdrożenie systemu MES](/blog/pilotazowe-wdrozenie-systemu-mes-jak-zaczac-i-dlaczego-warto-zrobic-to-etapami). Nasze realizacje znajdziesz na stronie [wdrożeń](/implementation).",
+        },
+      ],
+    },
+    {
+      id: "koszt-systemu-mes",
+      title: "Ile kosztuje system MES?",
+      blocks: [
+        {
+          type: "p",
+          text: "Koszt systemu MES zależy od liczby maszyn, zakresu modułów, sposobu uruchomienia i tego, ile maszyn trzeba doposażyć w bramki komunikacyjne. Na całkowity koszt składają się:",
+        },
+        {
+          type: "list",
+          items: [
+            "abonament w chmurze albo licencje na własny serwer,",
+            "bramki komunikacyjne, panele HMI lub sterowniki tam, gdzie ich brakuje,",
+            "konfiguracja systemu i podłączenie maszyn,",
+            "integracja z ERP i szkolenie zespołu,",
+            "utrzymanie i aktualizacje w kolejnych latach.",
+          ],
+        },
+        {
+          type: "p",
+          text: "W modelu chmurowym (SaaS) nie kupujesz serwera ani nie zatrudniasz administratora – OmniMES uruchomisz na platformie w 5–10 minut. Wersja na własnym serwerze (Linux lub Windows) zostawia dane w zakładzie, także bez dostępu do internetu. Porównanie obu modeli znajdziesz w artykule [Chmura czy on-premise](/blog/chmura-czy-on-premise-jak-wybrac-najlepszy-model-wdrozenia-systemu-mes). Wycenę dla Twojego zakładu przygotujemy po krótkiej rozmowie – [napisz do nas](/contact).",
+        },
+      ],
+    },
+    {
+      id: "omnimes",
+      title: "OmniMES – polski system MES z modułem energii",
+      blocks: [
+        {
+          type: "p",
+          text: "OmniMES to system realizacji produkcji rozwijany w Polsce przez firmę Multiprojekt. Zbiera dane bezpośrednio z maszyn i liczników energii, prowadzi zlecenia od ERP do meldunku, a stany maszyn, przestoje, OEE, jakość i koszt energii na sztukę pokazuje na żywo. Działa w chmurze albo na Twoim serwerze.",
+        },
+        {
+          type: "cards",
+          items: [
+            {
+              title: "Otwarte standardy",
+              body: "MQTT z pełnym Sparkplug B, PostgreSQL z TimescaleDB, API z opisem OpenAPI. Twoje dane nie są zamknięte w jednym formacie.",
+              href: "/blog/omnimes-i-architektura-mikrouslug-fundament-elastycznego-systemu-klasy-mes",
+              linkLabel: "Architektura OmniMES",
+            },
+            {
+              title: "Bezpieczeństwo i zgodność",
+              body: "Uprawnienia sprawdzane przez serwer, niezmienialny dziennik zdarzeń, szyfrowane kopie i proces wydań przygotowany pod Cyber Resilience Act.",
+              href: "/security",
+              linkLabel: "Bezpieczeństwo OmniMES",
+            },
+            {
+              title: "Asystent AI pod kontrolą",
+              body: "Asystent odpowiada na pytania o produkcję i przygotowuje plany, a zmiany czekają na zatwierdzenie człowieka. Model do wyboru, także lokalny.",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  faqTitle: "Najczęstsze pytania o system MES",
+  faq: [
+    {
+      q: "Co to jest system MES?",
+      a: "System MES (Manufacturing Execution System, system realizacji produkcji) to oprogramowanie, które w czasie rzeczywistym zarządza, monitoruje i dokumentuje produkcję na hali: przekazuje zlecenia na stanowiska, zbiera dane z maszyn, liczy OEE, rejestruje przestoje, jakość i genealogię partii oraz odsyła wyniki do ERP.",
+    },
+    {
+      q: "Jak rozwinąć skrót MES?",
+      a: "MES to skrót od angielskiego Manufacturing Execution System. Po polsku mówi się system realizacji produkcji, system wykonawczy produkcji albo system klasy MES.",
+    },
+    {
+      q: "Czym różni się MES od ERP?",
+      a: "ERP planuje: przyjmuje zamówienia, liczy materiały i koszty w skali dni i tygodni. MES realizuje: prowadzi zlecenia na hali w skali minut i zmian, zbiera dane z maszyn i pokazuje, co faktycznie powstało, w jakim czasie i z jakimi stratami. Oba systemy wymieniają się danymi.",
+    },
+    {
+      q: "Czym różni się MES od SCADA?",
+      a: "SCADA nadzoruje proces technologiczny i pokazuje sygnały z maszyn w czasie rzeczywistym. MES nadaje tym sygnałom kontekst biznesowy: przypisuje je do zleceń, zmian, operatorów i partii, liczy OEE i koszty oraz prowadzi przepływ pracy na hali.",
+    },
+    {
+      q: "Ile trwa wdrożenie systemu MES?",
+      a: "Pilotaż na kilku maszynach zwykle trwa kilka tygodni, a pierwsze dane o stanach maszyn widać po kilku dniach od podłączenia. Pełne wdrożenie na cały zakład, z integracją z ERP, jakością i utrzymaniem ruchu, prowadzi się etapami przez kilka miesięcy.",
+    },
+    {
+      q: "Czy system MES opłaca się w małej firmie?",
+      a: "Tak, jeśli zaczyna się od zakresu, który szybko się zwraca: automatycznego monitoringu najważniejszych maszyn i OEE w modelu chmurowym. Nie trzeba wtedy kupować serwera ani zatrudniać administratora, a kolejne moduły dodaje się, gdy pierwsze przynoszą wynik.",
+    },
+    {
+      q: "Czy do MES podłączę stare maszyny?",
+      a: "Tak. Sterownika nie trzeba wymieniać ani przeprogramowywać. Starsze maszyny podłącza się przez bramki komunikacyjne, które obsługują ponad 300 protokołów (m.in. S7, Modbus, OPC UA) i wysyłają dane do systemu MES przez MQTT.",
+    },
+    {
+      q: "MES w chmurze czy na własnym serwerze?",
+      a: "Oba modele są dobre. Chmura daje najszybszy start i brak kosztów infrastruktury. Własny serwer zostawia dane w zakładzie i działa także bez internetu. OmniMES jest dostępny w obu wersjach z tymi samymi funkcjami.",
+    },
+  ],
+  related: {
+    title: "Przeczytaj więcej o systemach MES",
+    items: [
+      {
+        label: "MES w 2025: system MES jako kręgosłup danych produkcyjnych",
+        href: "/blog/mes-w-2025-dlaczego-system-mes-to-juz-nie-system-na-hale-tylko-kregoslup-danych-produkcyjnych",
+      },
+      {
+        label: "Od czego zacząć wdrożenie systemu MES?",
+        href: "/blog/od-czego-zaczac-wdrozenie-systemu-mes-praktyczny-przewodnik-krok-po-kroku",
+      },
+      {
+        label: "Jak integracja MES z IoT zmienia produkcję",
+        href: "/blog/jak-integracja-systemow-mes-z-iot-transformuje-wspolczesna-produkcje-i-zapewnia-roi-powyzej-25",
+      },
+      {
+        label: "Efektywne utrzymanie ruchu z systemem MES",
+        href: "/blog/efektywne-utrzymanie-ruchu-jak-system-mes-pomaga-w-minimalizacji-mikroprzestojow-w-produkcji",
+      },
+      {
+        label: "NIS2 i KSC2: MES w zgodności cyberbezpieczeństwa",
+        href: "/blog/nis2-i-ksc2-w-2026-jak-mes-staje-sie-elementem-cyber-compliance-polskiej-fabryki",
+      },
+      {
+        label: "Jak systemy MES poprawiają efektywność energetyczną",
+        href: "/blog/jak-systemy-mes-pomagaja-poprawiac-efektywnosc-energetyczna-przedsiebiorstw",
+      },
+    ],
+  },
+  cta: {
+    title: "Zobacz system MES w działaniu",
+    text: "Otwórz wersję demonstracyjną OmniMES z danymi przykładowej fabryki albo porozmawiaj z nami o wdrożeniu w Twoim zakładzie.",
+    demo: "Otwórz demo",
+    contact: "Kontakt",
+    cloud: "Uruchom w chmurze",
+  },
+}
+
+const en: MesContent = {
+  meta: {
+    title: "MES System – Manufacturing Execution System | OmniMES",
+    description:
+      "What is an MES (Manufacturing Execution System)? Functions, MES vs ERP vs SCADA, implementation steps, costs and ROI – and how the OmniMES system works.",
+    keywords:
+      "MES system, MES, manufacturing execution system, MES software, what is MES, MES vs ERP, MES implementation, OEE, ISA-95, production monitoring, shop floor system, OmniMES",
+  },
+  breadcrumbHome: "Home",
+  breadcrumb: "MES system",
+  hero: {
+    badge: "A practical guide to MES",
+    title: "MES system",
+    titleHighlight: "– what a manufacturing execution system is and what it does for your plant",
+    lead: "An MES (Manufacturing Execution System) is software that runs and records production on the shop floor: it collects data from machines, dispatches orders to workstations, calculates OEE and shows what slows production down. This page explains how an MES works, how it differs from ERP and SCADA, how to implement it and what it costs – using the OmniMES system as an example.",
+    ctaDemo: "See the OmniMES demo",
+    ctaContact: "Talk to us about implementation",
+    facts: [
+      "MES is level 3 of the ISA-95 model – between ERP and PLCs",
+      "Machine data collected automatically, no manual reports",
+      "OEE, downtime, orders, quality and energy in one system",
+    ],
+    imageAlt:
+      "Production line in the OmniMES MES system: machine states, downtime, OEE and energy per unit",
+  },
+  tocTitle: "Contents",
+  sections: [
+    {
+      id: "what-is-an-mes-system",
+      title: "What is an MES system?",
+      blocks: [
+        {
+          type: "p",
+          text: "MES (Manufacturing Execution System) is a class of industrial software that supervises the execution of production in real time. ERP decides what to make and when, PLCs drive the machines, and the MES connects the two: it dispatches the order to the shop floor, tracks its execution piece by piece and reports back to ERP what was actually produced, how long it took and what it cost.",
+        },
+        {
+          type: "p",
+          text: "Without an MES, production data usually comes from hand-written shift reports and spreadsheets. It arrives a day late, and short stops and loss reasons are missing altogether. An MES reads signals directly from controllers and meters, so the production manager sees the state of every machine live, not at the end of the shift.",
+        },
+        {
+          type: "callout",
+          title: "One-sentence definition",
+          text: "An MES is software that manages, monitors and documents shop-floor production in real time – from the ERP order to the completion report.",
+        },
+      ],
+    },
+    {
+      id: "isa-95",
+      title: "Where the MES sits in the plant: the ISA-95 model",
+      blocks: [
+        {
+          type: "p",
+          text: "The international ISA-95 standard (IEC 62264) splits plant systems into levels. Levels 0–2 are the process, sensors, PLCs and SCADA/HMI. Level 4 is business planning – ERP. The MES occupies level 3: manufacturing operations management. It works in minutes, shifts and orders – faster than ERP, which plans in days and weeks, and with more context than SCADA, which sees individual signals but not the order they belong to.",
+        },
+        {
+          type: "list",
+          items: [
+            "Level 4 – ERP: orders, production plan, inventory, accounting.",
+            "Level 3 – MES: shop-floor orders, scheduling, OEE, quality, batch genealogy, maintenance.",
+            "Level 2 – SCADA and HMI: process visualisation and supervision.",
+            "Level 1 – PLCs, sensors and meters.",
+            "Level 0 – machines and the production process itself.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "mes-erp-scada",
+      title: "MES vs ERP vs SCADA – what is the difference?",
+      lead: "This is the most common question when choosing a system. They complement each other rather than compete.",
+      blocks: [
+        {
+          type: "table",
+          head: ["", "ERP", "MES", "SCADA"],
+          rows: [
+            [
+              "Key question",
+              "What to make and when?",
+              "How is production running, and why?",
+              "What is the machine doing now?",
+            ],
+            ["Time scale", "days, weeks", "minutes, shifts, orders", "milliseconds, seconds"],
+            [
+              "Data",
+              "orders, inventory, costs",
+              "orders, downtime, OEE, scrap, batches, energy per unit",
+              "process signals, alarms",
+            ],
+            [
+              "Users",
+              "management, planning, finance",
+              "production manager, operator, maintenance, quality",
+              "automation engineer, process operator",
+            ],
+            [
+              "Example",
+              "order for 5,000 parts",
+              "order 60% done, line 2 stopped for 12 min – no material",
+              "furnace temperature 182°C",
+            ],
+          ],
+        },
+        {
+          type: "p",
+          text: "In practice the MES pulls orders from ERP and, once they are done, sends back completion reports, goods receipts and material consumption. OmniMES has ready-made settings for SAP Business One and popular Polish ERPs, and direct connections to Business Central, SAP S/4HANA and Odoo.",
+        },
+      ],
+    },
+    {
+      id: "mes-functions",
+      title: "MES system functions",
+      lead: "MESA International described 11 core MES functions. Here are the most important ones – and how they work in OmniMES.",
+      blocks: [
+        {
+          type: "cards",
+          items: [
+            {
+              title: "Machine monitoring and OEE",
+              body: "Live state of every machine, downtime with reasons and OEE (availability × performance × quality) calculated according to ISO 22400 – including the micro-stops that manual reports miss.",
+              href: "/blog/effective-maintenance-how-an-mes-system-helps-minimize-micro-downtimes-in-production",
+              linkLabel: "How an MES reduces micro-stops",
+            },
+            {
+              title: "Orders and scheduling",
+              body: "ERP orders go into a schedule with conflict detection and material availability checks. Order progress is counted automatically from machine counters.",
+            },
+            {
+              title: "Operator panel",
+              body: "On a tablet next to the machine, the operator starts and ends orders, gives the downtime reason, reports a breakdown with a photo and confirms work instructions.",
+            },
+            {
+              title: "Machine data collection",
+              body: "Data flows into the MES automatically over MQTT and Sparkplug B. Older machines connect through gateways that support 300+ protocols (S7, Modbus, OPC UA and more), with no PLC replacement.",
+              href: "/blog/how-to-connect-legacy-production-machines-to-an-mes-system",
+              linkLabel: "Connecting legacy machines",
+            },
+            {
+              title: "Maintenance",
+              body: "Breakdown tickets, inspections by calendar or operating hours, spare parts from the warehouse and MTBF and MTTR for every machine.",
+            },
+            {
+              title: "Quality and SPC",
+              body: "Inspection plans, SPC charts and a scrap register linked to the order, machine and shift. Deviations show up before a whole batch goes bad.",
+              href: "/blog/mes-systems-with-real-time-data-analytics-a-revolution-in-production-quality-control",
+              linkLabel: "MES in quality control",
+            },
+            {
+              title: "Traceability and batch genealogy",
+              body: "Which material batches, which machine and which parameters went into each product. Rehearse a product recall before your BRCGS or IFS audit.",
+              href: "/blog/traceability-in-mes-building-product-genealogy-for-the-digital-product-passport-five-months-to-18-february-2027",
+              linkLabel: "Product genealogy in MES",
+            },
+            {
+              title: "Energy per unit",
+              body: "The OmniEnergy module calculates kWh, cost and CO2 per machine, order and unit and provides data for ISO 50001 and ESRS reporting.",
+              href: "/omnienergy",
+              linkLabel: "Discover OmniEnergy",
+            },
+            {
+              title: "Reports and AI assistant",
+              body: "Shift reports, loss Pareto and dashboards without spreadsheets. Ask an AI assistant about production results through the open MCP standard – with the user's permissions.",
+              href: "/blog/model-context-protocol-mcp-the-new-standard-for-ai-integration-with-mes-systems",
+              linkLabel: "AI and MES: the MCP standard",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "benefits",
+      title: "Benefits of implementing an MES",
+      blocks: [
+        {
+          type: "list",
+          items: [
+            "More output from the same machines – you see every stop and its cause, so you know what to fix first.",
+            "Faster response to breakdowns – downtime alerts reach maintenance within minutes, not after the shift.",
+            "Reliable data instead of manual reports – completion reports flow back to ERP automatically.",
+            "Less scrap – quality deviations are visible during the order, not when the batch is inspected.",
+            "Lower energy costs – energy use and cost per unit, with an alert when consumption deviates.",
+            "Stress-free audits – full batch genealogy and an audit log for customers, standards and regulations.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Plants that start measuring OEE automatically usually discover that real efficiency is clearly lower than their reports suggested. Measuring and working on the biggest losses can raise production efficiency by up to 30%. See how to calculate MES return on investment on our [home page](/).",
+        },
+      ],
+    },
+    {
+      id: "when-do-you-need-mes",
+      title: "When does a company need an MES?",
+      blocks: [
+        {
+          type: "p",
+          text: "An MES pays back fastest in repetitive, batch and high-volume production, but smaller plants with a dozen machines benefit too if they start with a cloud version and monitoring of their key machines. Signs that the time is right:",
+        },
+        {
+          type: "list",
+          items: [
+            "shift reports are filled in by hand and do not match ERP,",
+            "you do not know how long downtime really lasts or what causes it,",
+            "the production plan keeps slipping and you learn about delays too late,",
+            "a customer or auditor requires batch traceability,",
+            "energy costs are rising and you cannot tell which machines and orders drive them,",
+            "you are preparing for ISO 50001, NIS2, the CRA or the Digital Product Passport.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "mes-implementation",
+      title: "How does an MES implementation work?",
+      lead: "A phased approach works best: start with a pilot on a few machines, then add lines and modules.",
+      blocks: [
+        {
+          type: "steps",
+          items: [
+            {
+              title: "Conversation and production analysis",
+              body: "We learn about your machines, processes and goals – what should improve and how we will measure it.",
+            },
+            {
+              title: "Pilot on a few machines",
+              body: "We connect selected machines through PLCs or gateways. Within days you see the first machine states, downtime and OEE.",
+            },
+            {
+              title: "Configuration and ERP integration",
+              body: "We set up downtime reasons, shifts, orders, quality and completion reports back to ERP.",
+            },
+            {
+              title: "Team training",
+              body: "Operators, maintenance and managers learn to work with their own panels.",
+            },
+            {
+              title: "Roll-out and growth",
+              body: "More lines, the energy module, maintenance and the AI assistant. Updates usually take 1–3 minutes and roll back automatically if something goes wrong.",
+            },
+          ],
+        },
+        {
+          type: "p",
+          text: "Read more in [Pilot MES implementation – how to start](/blog/pilot-mes-implementation-how-to-start-and-why-a-phased-approach-works-best) and see our [implementations](/implementation).",
+        },
+      ],
+    },
+    {
+      id: "mes-cost",
+      title: "How much does an MES system cost?",
+      blocks: [
+        {
+          type: "p",
+          text: "The cost of an MES depends on the number of machines, the modules you need, the deployment model and how many machines need communication gateways. The total cost of ownership includes:",
+        },
+        {
+          type: "list",
+          items: [
+            "a cloud subscription or licences for your own server,",
+            "communication gateways, HMI panels or PLCs where missing,",
+            "system configuration and machine connection,",
+            "ERP integration and team training,",
+            "maintenance and updates in the following years.",
+          ],
+        },
+        {
+          type: "p",
+          text: "With the cloud (SaaS) model you buy no server and need no administrator – OmniMES starts on our platform in 5–10 minutes. The on-premises version (Linux or Windows) keeps data inside the plant, even without internet access. Compare both in [Cloud or on-premise?](/blog/cloud-or-on-premise-how-to-choose-the-best-mes-deployment-model). For a quote for your plant, [contact us](/contact).",
+        },
+      ],
+    },
+    {
+      id: "omnimes",
+      title: "OmniMES – an MES system with an energy module",
+      blocks: [
+        {
+          type: "p",
+          text: "OmniMES is a manufacturing execution system developed in Poland by Multiprojekt. It collects data directly from machines and energy meters, runs orders from ERP to completion report and shows machine states, downtime, OEE, quality and energy cost per unit live. It runs in the cloud or on your own server.",
+        },
+        {
+          type: "cards",
+          items: [
+            {
+              title: "Open standards",
+              body: "MQTT with full Sparkplug B, PostgreSQL with TimescaleDB and an API described in OpenAPI. Your data is not locked into one format.",
+              href: "/blog/omnimes-and-microservice-architecture-the-foundation-of-a-flexible-mes-system",
+              linkLabel: "OmniMES architecture",
+            },
+            {
+              title: "Security and compliance",
+              body: "Server-side permissions, a tamper-proof audit log, encrypted backups and a release process prepared for the Cyber Resilience Act.",
+              href: "/security",
+              linkLabel: "OmniMES security",
+            },
+            {
+              title: "AI assistant under control",
+              body: "The assistant answers production questions and prepares plans, while changes wait for human approval. Choose your model, including a local one.",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  faqTitle: "Frequently asked questions about MES",
+  faq: [
+    {
+      q: "What is an MES system?",
+      a: "An MES (Manufacturing Execution System) is software that manages, monitors and documents shop-floor production in real time: it dispatches orders to workstations, collects machine data, calculates OEE, records downtime, quality and batch genealogy and reports results back to ERP.",
+    },
+    {
+      q: "What does MES stand for?",
+      a: "MES stands for Manufacturing Execution System – software for executing and tracking production on the shop floor.",
+    },
+    {
+      q: "What is the difference between MES and ERP?",
+      a: "ERP plans: it takes orders and calculates materials and costs over days and weeks. MES executes: it runs orders on the shop floor in minutes and shifts, collects machine data and shows what was actually produced, how long it took and what was lost. The two systems exchange data.",
+    },
+    {
+      q: "What is the difference between MES and SCADA?",
+      a: "SCADA supervises the technical process and displays machine signals in real time. MES adds business context to those signals: it links them to orders, shifts, operators and batches, calculates OEE and costs and runs the shop-floor workflow.",
+    },
+    {
+      q: "How long does an MES implementation take?",
+      a: "A pilot on a few machines usually takes a few weeks, and the first machine-state data appears within days of connection. A full plant roll-out with ERP integration, quality and maintenance is done in phases over several months.",
+    },
+    {
+      q: "Is an MES worth it for a small manufacturer?",
+      a: "Yes, if you start with the scope that pays back fastest: automatic monitoring of key machines and OEE in the cloud. You need no server or administrator, and you add modules once the first ones deliver results.",
+    },
+    {
+      q: "Can I connect old machines to an MES?",
+      a: "Yes. The PLC does not need to be replaced or reprogrammed. Older machines connect through communication gateways that support 300+ protocols (S7, Modbus, OPC UA and more) and send data to the MES over MQTT.",
+    },
+    {
+      q: "Cloud MES or on-premises MES?",
+      a: "Both work well. The cloud gives the fastest start and no infrastructure costs. Your own server keeps data in the plant and works without internet access. OmniMES is available in both versions with the same features.",
+    },
+  ],
+  related: {
+    title: "Read more about MES systems",
+    items: [
+      {
+        label: "MES in 2025: the backbone of production data",
+        href: "/blog/mes-in-2025-why-mes-systems-are-no-longer-just-shop-floor-systems-but-the-backbone-of-production-data",
+      },
+      {
+        label: "Pilot MES implementation – how to start",
+        href: "/blog/pilot-mes-implementation-how-to-start-and-why-a-phased-approach-works-best",
+      },
+      {
+        label: "How MES–IoT integration transforms manufacturing",
+        href: "/blog/how-the-integration-of-mes-with-iot-transforms-modern-manufacturing-and-delivers-roi-above-25",
+      },
+      {
+        label: "Maximize ROI through OEE and energy management in MES/EMS",
+        href: "/blog/maximize-roi-through-oee-optimization-and-energy-management-in-mes-ems-systems",
+      },
+      {
+        label: "NIS2 in 2026: MES as cyber-compliance evidence",
+        href: "/blog/nis2-and-the-polish-ksc2-act-in-2026-how-mes-becomes-cyber-compliance-evidence-for-an-eu-factory",
+      },
+      {
+        label: "Cloud or on-premise MES?",
+        href: "/blog/cloud-or-on-premise-how-to-choose-the-best-mes-deployment-model",
+      },
+    ],
+  },
+  cta: {
+    title: "See an MES system in action",
+    text: "Open the OmniMES demo with data from a sample factory, or talk to us about an implementation in your plant.",
+    demo: "Open the demo",
+    contact: "Contact",
+    cloud: "Start in the cloud",
+  },
+}
+
+export const systemMesContent: Record<"pl" | "en", MesContent> = { pl, en }

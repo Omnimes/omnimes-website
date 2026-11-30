@@ -44,6 +44,15 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // BO-1553: GSC zgłaszał /index.html jako błąd 5xx
+      { source: "/index.html", destination: "/", permanent: true },
+      // BO-1553: dawne strony funkcji (/project/*, wyłączone 2026-05) dają 404 —
+      // przenosimy ich wartość na stronę „System MES”. Przy przywróceniu funkcji usuń te wpisy.
+      { source: "/pl/projekt", destination: "/pl/system-mes", permanent: true },
+      { source: "/pl/project/:path*", destination: "/pl/system-mes", permanent: true },
+      { source: "/en/project", destination: "/en/mes-system", permanent: true },
+      { source: "/en/project/:path*", destination: "/en/mes-system", permanent: true },
+      { source: "/project/:path*", destination: "/pl/system-mes", permanent: true },
       {
         // stary, źle zindeksowany adres
         source: "/en/blog/mqtt-vs-sparkplug-b-porownanie-protokolow-komunikacyjnych-cz-i",

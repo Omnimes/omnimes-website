@@ -600,6 +600,7 @@
   },
   "HeaderLinks": {
     "home": "Home",
+    "system-mes": "MES system",
     "blog": "Blog",
     "about": "About",
     "project": "function",
@@ -686,6 +687,9 @@
     "of": "of"
   },
   "PostLayout": {
+    "mesGuideLabel": "Guide",
+    "mesGuideTitle": "MES system – what a manufacturing execution system is",
+    "mesGuideDesc": "Functions, MES vs ERP vs SCADA, implementation and costs in one place.",
     "allimplementation": "All implementations",
     "implementationNotFound": "Implementation not found",
     "implementationNotFoundDesc": "This implementation does not exist or has been moved.",
@@ -714,6 +718,7 @@
   "HeroSection": {
     "SubTitle3": "See how Omnicloud works",
     "playAria": "Play Omnicloud platform presentation video",
+    "heroKicker": "OmniMES – MES system",
     "heroTitle": "See what stops your production",
     "heroTitleHighlight": "and how much energy each unit uses",
     "heroSubtitle": "OmniMES is a manufacturing execution system (MES) that collects data directly from machines and energy meters, and your AI assistant can answer questions about the results.",

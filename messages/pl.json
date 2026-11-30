@@ -600,6 +600,7 @@
   },
   "HeaderLinks": {
     "home": "Strona Główna",
+    "system-mes": "System MES",
     "blog": "Blog",
     "about": "O nas",
     "project": "Funkcje",
@@ -687,6 +688,9 @@
     "of": "z"
   },
   "PostLayout": {
+    "mesGuideLabel": "Przewodnik",
+    "mesGuideTitle": "System MES – czym jest system realizacji produkcji",
+    "mesGuideDesc": "Funkcje, różnice MES, ERP i SCADA, wdrożenie i koszty w jednym miejscu.",
     "allimplementation": "Wszystkie realizacje",
     "implementationNotFound": "Nie znaleziono realizacji",
     "implementationNotFoundDesc": "Ta realizacja nie istnieje albo została przeniesiona.",
@@ -715,6 +719,7 @@
   "HeroSection": {
     "SubTitle3": "Zobacz jak działa Omnicloud",
     "playAria": "Odtwórz wideo prezentacyjne platformy Omnicloud",
+    "heroKicker": "OmniMES – system MES",
     "heroTitle": "Zobacz, co zatrzymuje produkcję",
     "heroTitleHighlight": "i ile energii zużywa każda sztuka",
     "heroSubtitle": "OmniMES to system realizacji produkcji (MES), który zbiera dane bezpośrednio z maszyn i liczników energii, a o wyniki zapytasz swojego asystenta AI.",

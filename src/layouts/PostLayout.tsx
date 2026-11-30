@@ -124,6 +124,19 @@ export default function PostLayout({
       <div className="oe-article-wrap">
         <article className="oe-article-body">
           <MDXComponent content={content} imageAlt={title} />
+          {/* BO-1553: wpisy o MES linkują do strony filarowej „System MES” */}
+          {backPath === "/blog" && /\bMES\b/.test(`${title} ${description ?? ""}`) && (
+            <CustomLink
+              href="/system-mes"
+              className="not-prose mt-10 block rounded-2xl border border-[#b249f8]/40 bg-[#b249f8]/5 p-5 no-underline hover:border-[#b249f8]"
+            >
+              <span className="block text-xs font-semibold uppercase tracking-widest text-[#b249f8]">
+                {t("mesGuideLabel")}
+              </span>
+              <span className="mt-1 block text-lg font-semibold">{t("mesGuideTitle")} →</span>
+              <span className="mt-1 block text-sm opacity-80">{t("mesGuideDesc")}</span>
+            </CustomLink>
+          )}
         </article>
 
         <aside className="oe-sidebar">
