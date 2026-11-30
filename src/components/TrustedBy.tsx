@@ -7,9 +7,9 @@ import Link from "@/components/LocaleLink"
 // BO-1439: „Zaufali nam” zamiast „Nie wiesz od czego zacząć?”. Loga przesuwają się w pętli
 // (CSS, bez JS); przy najechaniu pętla staje, przy prefers-reduced-motion loga stoją.
 const LOGOS = [
-  { src: "/images/clients/chp-group.webp", alt: "CHP Group", w: 302, h: 120 },
-  { src: "/images/clients/relpol.webp", alt: "Relpol", w: 280, h: 120 },
-  { src: "/images/clients/eldrew.webp", alt: "Eldrew", w: 161, h: 160 },
+  { src: "/images/clients/jasne/chp-group.webp", alt: "CHP Group", w: 302, h: 120 },
+  { src: "/images/clients/jasne/relpol.webp", alt: "Relpol", w: 280, h: 120 },
+  { src: "/images/clients/jasne/eldrew.webp", alt: "Eldrew", w: 161, h: 160 },
 ]
 
 // BO-1444: każde logo raz na „taśmę”, a miejsce na logo (.trusted-slot) jest tak szerokie, że
@@ -36,7 +36,7 @@ export const TrustedBy = () => {
               aria-hidden={i >= LOGOS.length ? true : undefined}
               className="trusted-slot flex shrink-0 justify-center"
             >
-              <div className="flex h-28 w-72 items-center justify-center rounded-2xl border border-white/10 bg-neutral-900 px-8">
+              <div className="flex h-28 w-72 items-center justify-center rounded-2xl border border-gray-200 bg-white px-8 shadow-sm dark:border-white/10">
                 <Image
                   src={l.src}
                   alt={i < LOGOS.length ? l.alt : ""}

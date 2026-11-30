@@ -13,8 +13,20 @@ import {
 // potem zwykłe linki, menu „Zasoby” i przycisk „Kontakt”.
 export const headerProductLinks: ProductLink[] = [
   // BO-1553: strona „System MES” — link z każdej podstrony
-  { href: "/system-mes", title: "system-mes", sub: "system-mes-sub" },
-  { href: "/omnienergy", title: "energy", sub: "energySub", aria: "energyTitle" },
+  {
+    href: "/system-mes",
+    title: "system-mes",
+    sub: "system-mes-sub",
+    // BO-1566: marka w kolorze produktu (OmniMES niebieski, OmniEnergy zielony)
+    tone: "text-[#1f6feb] dark:text-[#6ea8ff]",
+  },
+  {
+    href: "/omnienergy",
+    title: "energy",
+    sub: "energySub",
+    aria: "energyTitle",
+    tone: "text-emerald-600 dark:text-emerald-400",
+  },
 ]
 
 export const headerNavLinks: NavLink[] = [
@@ -118,6 +130,8 @@ type ProductLink = {
   sub: string
   /** Klucz tłumaczenia pełnej nazwy (title/aria-label), gdy inna niż tytuł. */
   aria?: string
+  /** Klasy koloru marki (podpis produktu i aktywna pozycja). */
+  tone: string
 }
 
 type NavLink = {

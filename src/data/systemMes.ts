@@ -121,7 +121,7 @@ const pl: MesContent = {
     stats: [
       { value: "ISA-95 · 3", label: "MES między ERP a sterownikami PLC" },
       { value: "OEE", label: "liczone automatycznie z danych maszyn" },
-      { value: "5–10 min", label: "uruchomienie OmniMES w chmurze" },
+      { value: "11", label: "funkcji systemu MES według modelu MESA" },
     ],
     image: { src: "/images/system-mes/pl/andon-v3.webp", w: 1800, h: 1113 },
     imageAlt:
@@ -323,13 +323,13 @@ const pl: MesContent = {
               alt: "Monitoring maszyn w systemie MES OmniMES: kafelki ze stanem maszyny, OEE zmiany i pomiarami na żywo",
             },
             {
-              src: "/images/system-mes/pl/czas-pracy-v3.webp",
+              src: "/images/system-mes/pl/oee-v4.webp",
               w: 1800,
-              h: 1069,
-              title: "Czas pracy maszyn",
+              h: 1367,
+              title: "OEE maszyny i jego przebieg",
               caption:
-                "Struktura doby każdej maszyny: produkcja, postoje planowane i nieplanowane oraz awarie – z tych samych odcinków stanu, z których OEE liczone jest według ISO 22400.",
-              alt: "Czas pracy maszyn w OmniMES: produkcja, postoje i awarie w procentach doby",
+                "OEE każdej zmiany rozbite na dostępność, wydajność i jakość, a pod spodem wykres OEE co 30 minut z celem 85% – widać, o której godzinie maszyna zwolniła i ile to kosztowało.",
+              alt: "OEE maszyny w systemie MES OmniMES: OEE zmian z dostępnością, wydajnością i jakością oraz wykres przebiegu OEE",
             },
             {
               src: "/images/system-mes/pl/hala-3d-v3.webp",
@@ -383,7 +383,7 @@ const pl: MesContent = {
             },
             {
               title: "Szybsza reakcja na awarie",
-              body: "Alarm o postoju trafia do utrzymania ruchu w ciągu minut, a nie po zakończeniu zmiany.",
+              body: "Utrzymanie ruchu dowiaduje się o awarii w trakcie zmiany, a nie z raportu następnego dnia.",
               icon: "bell",
             },
             {
@@ -424,7 +424,7 @@ const pl: MesContent = {
           items: [
             {
               name: "CHP Group",
-              logo: "/images/clients/chp-group.webp",
+              logo: "/images/clients/jasne/chp-group.webp",
               logoW: 302,
               logoH: 120,
               tag: "Obróbka blach · OmniMES + OmniEnergy",
@@ -434,7 +434,7 @@ const pl: MesContent = {
             },
             {
               name: "Eldrew",
-              logo: "/images/clients/eldrew.webp",
+              logo: "/images/clients/jasne/eldrew.webp",
               logoW: 161,
               logoH: 160,
               tag: "Opakowania drewniane · OmniMES",
@@ -444,7 +444,7 @@ const pl: MesContent = {
             },
             {
               name: "Relpol S.A.",
-              logo: "/images/clients/relpol.webp",
+              logo: "/images/clients/jasne/relpol.webp",
               logoW: 280,
               logoH: 120,
               tag: "Liczniki energii RMM · OmniEnergy",
@@ -687,7 +687,7 @@ const en: MesContent = {
     stats: [
       { value: "ISA-95 · 3", label: "MES between ERP and PLCs" },
       { value: "OEE", label: "calculated automatically from machine data" },
-      { value: "5–10 min", label: "to start OmniMES in the cloud" },
+      { value: "11", label: "MES functions defined by MESA" },
     ],
     image: { src: "/images/system-mes/en/andon-v3.webp", w: 1800, h: 968 },
     imageAlt:
@@ -954,7 +954,7 @@ const en: MesContent = {
             },
             {
               title: "Faster response to breakdowns",
-              body: "Downtime alerts reach maintenance within minutes, not after the shift.",
+              body: "Maintenance learns about a breakdown during the shift, not from the next-day report.",
               icon: "bell",
             },
             {
@@ -995,7 +995,7 @@ const en: MesContent = {
           items: [
             {
               name: "CHP Group",
-              logo: "/images/clients/chp-group.webp",
+              logo: "/images/clients/jasne/chp-group.webp",
               logoW: 302,
               logoH: 120,
               tag: "Sheet metal processing · OmniMES + OmniEnergy",
@@ -1005,7 +1005,7 @@ const en: MesContent = {
             },
             {
               name: "Eldrew",
-              logo: "/images/clients/eldrew.webp",
+              logo: "/images/clients/jasne/eldrew.webp",
               logoW: 161,
               logoH: 160,
               tag: "Wooden packaging · OmniMES",
@@ -1015,7 +1015,7 @@ const en: MesContent = {
             },
             {
               name: "Relpol S.A.",
-              logo: "/images/clients/relpol.webp",
+              logo: "/images/clients/jasne/relpol.webp",
               logoW: 280,
               logoH: 120,
               tag: "RMM energy meters · OmniEnergy",

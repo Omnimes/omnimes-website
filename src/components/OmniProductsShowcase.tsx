@@ -27,7 +27,7 @@ export const OmniProductsShowcase = () => {
 
   // Konfiguracja linków - łatwe do edycji
   const productLinks = {
-    omnimes: "https://www.omnimes.com/#whatIsOmnimes",
+    omnimes: "/system-mes", // BO-1566: OmniMES prowadzi do strony System MES
     omnienergy: "/omnienergy",
     omnicloud: "https://www.cloud.omnimes.com",
     onpremise: {

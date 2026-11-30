@@ -101,15 +101,11 @@ export default function Header() {
                 className="flex flex-col items-start leading-tight"
               >
                 <span
-                  className={`whitespace-nowrap font-semibold ${
-                    isActive(p.href) ? "text-[#7c3aed] dark:text-[#c4a7ff]" : ""
-                  }`}
+                  className={`whitespace-nowrap font-semibold ${isActive(p.href) ? p.tone : ""}`}
                 >
                   {t(p.title)}
                 </span>
-                <span className="text-tiny text-default-500 font-medium uppercase tracking-wider">
-                  {t(p.sub)}
-                </span>
+                <span className={`text-tiny font-bold tracking-wide ${p.tone}`}>{t(p.sub)}</span>
               </Link>
             </NavbarItem>
           ))}
@@ -231,9 +227,7 @@ export default function Header() {
                 onPress={() => setIsMenuOpen(false)}
               >
                 <span className="font-semibold">{t(p.title)}</span>
-                <span className="text-tiny text-default-500 uppercase tracking-wider">
-                  {t(p.sub)}
-                </span>
+                <span className={`text-tiny font-bold tracking-wide ${p.tone}`}>{t(p.sub)}</span>
               </Link>
             </NavbarMenuItem>
           ))}

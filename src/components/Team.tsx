@@ -44,7 +44,7 @@ const CASES = [
   {
     key: "caseChp",
     name: "CHP Group",
-    logo: "/images/clients/chp-group.webp",
+    logo: "/images/clients/jasne/chp-group.webp",
     slug: {
       pl: "chp-group-monitoring-wypalarek-blach",
       en: "chp-group-sheet-metal-cutting-machine-monitoring",
@@ -53,7 +53,7 @@ const CASES = [
   {
     key: "caseRelpol",
     name: "Relpol",
-    logo: "/images/clients/relpol.webp",
+    logo: "/images/clients/jasne/relpol.webp",
     slug: {
       pl: "relpol-partnerstwo-inteligentna-siec-pomiarow-energii",
       en: "relpol-partnership-smart-energy-metering-network",
@@ -62,7 +62,7 @@ const CASES = [
   {
     key: "caseEldrew",
     name: "Eldrew",
-    logo: "/images/clients/eldrew.webp",
+    logo: "/images/clients/jasne/eldrew.webp",
     slug: {
       pl: "eldrew-producent-opakowan-drewnianych",
       en: "eldrew-manufacturer-of-wooden-packaging",
@@ -86,7 +86,7 @@ const Cases = () => {
             href={`/implementation/${c.slug[locale]}`}
             className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-colors hover:border-[#b249f8] dark:border-gray-700 dark:bg-gray-900/40"
           >
-            <div className="flex h-20 items-center justify-center rounded-xl bg-neutral-900 px-6">
+            <div className="flex h-20 items-center justify-center rounded-xl border border-gray-200 bg-white px-6 dark:border-white/10">
               <Image
                 src={c.logo}
                 alt={c.name}
