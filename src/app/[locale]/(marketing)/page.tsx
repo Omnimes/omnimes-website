@@ -13,8 +13,8 @@ import { PromoVideo } from "@/components/PromoVideo"
 import { Roi } from "@/components/Roi"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { Timeline } from "@/components/Timeline"
-import { WhatsNew } from "@/components/WhatsNew"
 import { WhatIsOmnimes } from "@/components/WhatIsOmnimes"
+import { WhatsNew } from "@/components/WhatsNew"
 import { genPageMetadata } from "@/app/seo"
 
 async function getData(locale: string) {
