@@ -27,7 +27,7 @@ type Content = {
 
 const MANUFACTURER = [
   "Multiprojekt Automatyka Sp. z o.o.",
-  "ul. Pilotów 2E, 31-462 Kraków, Polska",
+  "ul. Siwka 11, 31-588 Kraków, Polska",
   "NIP: 675-144-15-70, REGON: 121401320",
 ]
 
