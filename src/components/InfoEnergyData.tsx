@@ -59,7 +59,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 1 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 {/* Ikona oszczędności */}
                 <svg
                   aria-hidden="true"
@@ -87,7 +87,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 2 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 {/* Ikona strat */}
                 <svg
                   aria-hidden="true"
@@ -116,7 +116,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 3 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 {/* Ikona procesu */}
                 <svg
                   aria-hidden="true"

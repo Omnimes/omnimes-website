@@ -1,6 +1,6 @@
+import Image from "next/image"
 import { COMPANY } from "@/data/company"
 import { useTranslations } from "next-intl"
-import Image from "next/image"
 import { LuMail, LuPhone } from "react-icons/lu"
 
 // BO-1558: telefon i e-mail widoczne od razu (wcześniej przycisk „Pokaż numer”).

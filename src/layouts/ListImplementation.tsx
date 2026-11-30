@@ -189,7 +189,7 @@ export default function ListLayout({
                         {facts.split(" · ").map((f) => (
                           <li
                             key={f}
-                            className="rounded-full border border-primary-200 bg-primary-50 px-3 py-1 text-sm font-semibold text-primary-700 dark:border-primary-800/60 dark:bg-primary-950/40 dark:text-primary-300"
+                            className="border-primary-200 bg-primary-50 text-primary-700 dark:border-primary-800/60 dark:bg-primary-950/40 dark:text-primary-300 rounded-full border px-3 py-1 text-sm font-semibold"
                           >
                             {f}
                           </li>

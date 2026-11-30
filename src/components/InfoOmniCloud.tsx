@@ -67,7 +67,7 @@ export const InfoOmniCloud = () => {
             tabIndex={-1}
           >
             <div className="z-10 flex w-full items-center gap-2 p-3 pb-0 subpixel-antialiased">
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 {/* Ikona chmury/serwera */}
                 <svg
                   aria-hidden="true"

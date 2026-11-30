@@ -19,7 +19,7 @@ export const Hero = () => {
       <div className={`mt-8 flex gap-3 ${dir}`}>
         <Link
           href="/contact"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg shadow-primary-600/30 transition duration-300 hover:shadow-xl hover:shadow-primary-600/40 hover:brightness-110 sm:w-auto"
+          className="shadow-primary-600/30 hover:shadow-primary-600/40 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg transition duration-300 hover:shadow-xl hover:brightness-110 sm:w-auto"
           aria-label={t("bookDemoAria")}
         >
           {t("bookDemo")}

@@ -58,7 +58,7 @@ export const WhatIsOmnimes = () => {
           {/* Card 1 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 <svg
                   aria-hidden="true"
                   fill="none"
@@ -86,7 +86,7 @@ export const WhatIsOmnimes = () => {
           {/* Card 2 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 <svg
                   aria-hidden="true"
                   fill="none"
@@ -117,7 +117,7 @@ export const WhatIsOmnimes = () => {
           {/* Card 3 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 <svg
                   aria-hidden="true"
                   fill="none"
@@ -151,7 +151,7 @@ export const WhatIsOmnimes = () => {
           {/* Card 4 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex items-center justify-center rounded-full p-2">
                 <svg
                   aria-hidden="true"
                   fill="none"

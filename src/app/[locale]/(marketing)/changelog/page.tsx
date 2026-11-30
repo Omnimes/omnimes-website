@@ -120,7 +120,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
   return (
     <main className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
       <header className="mb-14">
-        <p className="mb-4 font-mono text-xs uppercase tracking-[0.18em] text-primary-600 dark:text-primary-400">
+        <p className="text-primary-600 dark:text-primary-400 mb-4 font-mono text-xs uppercase tracking-[0.18em]">
           {t("eyebrow")}
         </p>
         <h1 className="text-4xl font-bold leading-tight tracking-tight text-neutral-900 sm:text-5xl dark:text-neutral-50">
@@ -156,7 +156,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
                 <a
                   key={m}
                   href={`#${anchor(head.version)}`}
-                  className="flex flex-col rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors hover:border-primary-300 dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-primary-700"
+                  className="hover:border-primary-300 dark:hover:border-primary-700 flex flex-col rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors dark:border-neutral-800 dark:bg-neutral-900/40"
                 >
                   <span className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
                     {head.name ?? `OmniMES ${m}`}
@@ -199,7 +199,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
               >
                 <span
                   aria-hidden
-                  className="absolute left-0 top-2 -ml-8 flex size-3.5 -translate-x-1/2 rounded-full border-2 border-white bg-primary-500 sm:-ml-12 dark:border-neutral-950"
+                  className="bg-primary-500 absolute left-0 top-2 -ml-8 flex size-3.5 -translate-x-1/2 rounded-full border-2 border-white sm:-ml-12 dark:border-neutral-950"
                 />
                 <div className="mb-5 flex flex-wrap items-baseline gap-3">
                   <h3 className="text-2xl font-semibold text-neutral-900 dark:text-neutral-50">
@@ -242,7 +242,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
                         v{release.version}
                       </span>
                       {release.name && (
-                        <span className="text-sm font-medium text-primary-600 dark:text-primary-400">
+                        <span className="text-primary-600 dark:text-primary-400 text-sm font-medium">
                           {release.name}
                         </span>
                       )}
@@ -331,7 +331,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
             href={docsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-medium text-primary-600 underline decoration-primary-300/60 underline-offset-4 transition-colors hover:text-primary-500 hover:decoration-primary-500 dark:text-primary-400 dark:decoration-primary-400/40 dark:hover:decoration-primary-300"
+            className="text-primary-600 decoration-primary-300/60 hover:text-primary-500 hover:decoration-primary-500 dark:text-primary-400 dark:decoration-primary-400/40 dark:hover:decoration-primary-300 font-medium underline underline-offset-4 transition-colors"
           >
             {t("footerDocsLabel")}
           </a>

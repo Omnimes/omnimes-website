@@ -33,7 +33,7 @@ export const McpSpotlight = () => {
       <div className="md:text-center">
         {/* BO-1444: plakietka z wersją i podtytuł w jednej linii */}
         <div className="flex flex-wrap items-center gap-3 md:justify-center">
-          <span className="inline-block rounded-full bg-primary-100 px-3 py-1 text-sm font-semibold text-primary-700 dark:bg-primary-950/60 dark:text-primary-300">
+          <span className="bg-primary-100 text-primary-700 dark:bg-primary-950/60 dark:text-primary-300 inline-block rounded-full px-3 py-1 text-sm font-semibold">
             {t("badge")}
           </span>
           <SubtitleNormal text={t("smallSubtitle")} />
@@ -46,7 +46,7 @@ export const McpSpotlight = () => {
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-1">
           {points.map(({ key, icon }) => (
             <div key={key} className="flex items-start gap-4">
-              <div className="bg-secondary-100/80 flex shrink-0 items-center justify-center rounded-full p-3 text-lg text-primary-500">
+              <div className="bg-secondary-100/80 text-primary-500 flex shrink-0 items-center justify-center rounded-full p-3 text-lg">
                 {icon}
               </div>
               <div>

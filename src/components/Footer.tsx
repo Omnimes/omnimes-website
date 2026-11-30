@@ -66,7 +66,9 @@ export const Footer = () => {
                   <a
                     href={
                       // BO-1566: FAQ prowadzi do dokumentacji (ta sama strona co w menu „Zasoby”)
-                      link === "faq" ? FAQ_DOCS[locale === "en" ? "en" : "pl"] : localizeHref(`/${link}`, locale)
+                      link === "faq"
+                        ? FAQ_DOCS[locale === "en" ? "en" : "pl"]
+                        : localizeHref(`/${link}`, locale)
                     }
                     className={linkClass}
                   >
