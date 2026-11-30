@@ -54,7 +54,7 @@ export const PromoVideo = () => {
             title={t("play")}
           >
             {/* Przycisk nisko na plakacie (85% wysokości), żeby nie zasłaniał tytułu „OmniMES 5.0” ani zrzutu */}
-            <span className="absolute left-1/2 top-[85%] flex size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] pl-0.5 text-[10px] shadow-lg shadow-fuchsia-600/30 transition duration-300 group-hover:scale-105 group-hover:shadow-xl group-hover:shadow-fuchsia-600/40 group-hover:brightness-110 sm:size-16 sm:text-xs lg:size-20 lg:pl-1 lg:text-base">
+            <span className="absolute left-1/2 top-[85%] flex size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] pl-0.5 text-[10px] shadow-lg shadow-primary-600/30 transition duration-300 group-hover:scale-105 group-hover:shadow-xl group-hover:shadow-primary-600/40 group-hover:brightness-110 sm:size-16 sm:text-xs lg:size-20 lg:pl-1 lg:text-base">
               <VideoPlayIcon />
             </span>
           </button>

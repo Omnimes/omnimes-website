@@ -1,7 +1,7 @@
 import { COMPANY } from "@/data/company"
-import { Avatar } from "@nextui-org/react"
 import { useTranslations } from "next-intl"
-import { LuMail, LuPhone, LuUser } from "react-icons/lu"
+import Image from "next/image"
+import { LuMail, LuPhone } from "react-icons/lu"
 
 // BO-1558: telefon i e-mail widoczne od razu (wcześniej przycisk „Pokaż numer”).
 export const DirectContact = () => {
@@ -11,16 +11,20 @@ export const DirectContact = () => {
     <div className="mx-auto mb-10 mt-2 max-w-4xl px-6 text-center">
       <p className="text-default-500 my-6 text-xl font-medium">{t("OrContactDirectly")}</p>
       <div className="flex flex-col items-center justify-center gap-8 sm:flex-row sm:items-center sm:justify-center">
-        <Avatar
-          size="lg"
-          src="/images/zespol/szymon-rewilak.webp"
-          alt="Szymon Rewilak"
-          showFallback
-          fallback={<LuUser className="text-6xl text-white" />}
-          classNames={{
-            base: "bg-primary-600 text-white w-32 h-32 shrink-0",
-          }}
-        />
+        {/* Zdjęcie od razu przy pierwszym renderze: next/image z priority (preload),
+            zamiast Avatara NextUI, który pokazywał ikonę do czasu hydratacji i wczytania
+            obrazka, a potem wprowadzał zdjęcie animacją przezroczystości. */}
+        <div className="bg-primary-600 relative size-32 shrink-0 overflow-hidden rounded-full">
+          <Image
+            src="/images/zespol/szymon-rewilak.webp"
+            alt="Szymon Rewilak"
+            width={128}
+            height={128}
+            sizes="128px"
+            priority
+            className="size-full object-cover"
+          />
+        </div>
         <div className="text-left">
           <p className="text-primary-600 dark:text-primary-400 text-2xl font-bold">
             Szymon Rewilak

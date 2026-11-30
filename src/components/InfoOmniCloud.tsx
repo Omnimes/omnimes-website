@@ -49,7 +49,7 @@ export const InfoOmniCloud = () => {
               href="https://cloud.omnimes.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 px-6 py-3 text-lg font-semibold text-white shadow-lg transition hover:scale-105 hover:shadow-xl"
+              className="inline-block rounded-xl bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] px-6 py-3 text-lg font-semibold text-white shadow-lg transition hover:scale-105 hover:shadow-xl"
             >
               {t("cta")}
             </a>
@@ -67,7 +67,7 @@ export const InfoOmniCloud = () => {
             tabIndex={-1}
           >
             <div className="z-10 flex w-full items-center gap-2 p-3 pb-0 subpixel-antialiased">
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 {/* Ikona chmury/serwera */}
                 <svg
                   aria-hidden="true"
@@ -75,7 +75,7 @@ export const InfoOmniCloud = () => {
                   width="24"
                   height="24"
                   fill="none"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M7 7a5 5 0 1 1 9.58 2H17a4 4 0 1 1 0 8H8a5 5 0 1 1-1-10h0Z"

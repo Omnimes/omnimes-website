@@ -318,9 +318,9 @@ video {
 
 .btn-conteiner {
   display: flex;
-  --color-text: #db2777;
+  --color-text: #e10ad8;
   --color-background: #353535;
-  --color-outline: #db2777;
+  --color-outline: #e10ad8;
   --color-shadow: #00000080;
 }
 
@@ -423,7 +423,7 @@ img[data-testid="grid-gallery-item_thumbnail"] {
   @apply cursor-default !important
 }
 .ReactGridGallery_tile-bottom-bar div span {
-  color:#db2777 !important;
+  color:#e10ad8 !important;
   font-weight: 900 !important;
 }
 

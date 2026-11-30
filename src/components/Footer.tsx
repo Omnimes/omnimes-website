@@ -7,6 +7,11 @@ import { localizeHref } from "@/lib/localizeHref"
 
 import SectionContainer from "./SectionContainer"
 
+const FAQ_DOCS = {
+  pl: "https://docs.omnimes.com/s/1c357062-fcc1-4fbe-a88e-09285cda6e02/doc/faq-XN4QKuFPZL",
+  en: "https://docs.omnimes.com/s/cb8b19e0-ec6d-4e1a-8690-b0ddd67ad1cd/doc/faq-IFQjCNYt1Q",
+}
+
 export const Footer = () => {
   const t = useTranslations("Footer")
   const locale = useLocale()
@@ -58,7 +63,13 @@ export const Footer = () => {
             <ul className="space-y-2">
               {company.map((link) => (
                 <li key={link}>
-                  <a href={localizeHref(`/${link}`, locale)} className={linkClass}>
+                  <a
+                    href={
+                      // BO-1566: FAQ prowadzi do dokumentacji (ta sama strona co w menu „Zasoby”)
+                      link === "faq" ? FAQ_DOCS[locale === "en" ? "en" : "pl"] : localizeHref(`/${link}`, locale)
+                    }
+                    className={linkClass}
+                  >
                     {tl(link)}
                   </a>
                 </li>

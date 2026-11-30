@@ -12,7 +12,7 @@ export const FeatureCard = ({
   return (
     <article className="flex flex-col py-6 md:flex-row">
       <header className="mb-4 mr-4 flex flex-row items-start">
-        <div className="bg-secondary-100/80 mr-3 flex items-center justify-center rounded-full p-2 text-pink-500 md:mr-0">
+        <div className="bg-secondary-100/80 mr-3 flex items-center justify-center rounded-full p-2 text-primary-500 md:mr-0">
           {icon}
         </div>
         <h3 className="text-md font-bold leading-5 md:hidden">{title}</h3>

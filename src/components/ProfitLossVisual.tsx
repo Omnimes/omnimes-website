@@ -62,7 +62,7 @@ export const ProfitLossVisual = () => {
               className={`rounded-full px-3 py-1 font-medium transition ${
                 phase === p
                   ? p === "after"
-                    ? "bg-gradient-to-r from-pink-500 to-purple-600 text-white shadow"
+                    ? "bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] text-white shadow"
                     : "bg-white text-gray-900 shadow dark:bg-neutral-700 dark:text-white"
                   : "text-gray-600 dark:text-gray-300"
               }`}

@@ -427,7 +427,7 @@ export const Form = () => {
           radius="md"
           fullWidth={true}
           variant="shadow"
-          className=" bg-primary-600 hover:bg-primary-500 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+          className=" bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] hover:opacity-90 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
           isLoading={isPending}
           spinner={<Spinner size="sm" />}
           spinnerPlacement={"end"}

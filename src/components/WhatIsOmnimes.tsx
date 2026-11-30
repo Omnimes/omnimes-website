@@ -46,7 +46,7 @@ export const WhatIsOmnimes = () => {
             {/* BO-1557: zamiast „Poznaj nasze bramki komunikacyjne” (sklep Multiprojekt) — strona System MES */}
             <Link
               href="/system-mes"
-              className="inline-block rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 px-6 py-3 text-lg font-semibold text-white shadow-lg transition hover:scale-105 hover:shadow-xl"
+              className="inline-block rounded-xl bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] px-6 py-3 text-lg font-semibold text-white shadow-lg transition hover:scale-105 hover:shadow-xl"
             >
               {t("systemMesLink")}
             </Link>
@@ -58,14 +58,14 @@ export const WhatIsOmnimes = () => {
           {/* Card 1 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 <svg
                   aria-hidden="true"
                   fill="none"
                   height="24"
                   width="24"
                   viewBox="0 0 24 24"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M6.09 13.28h3.09v7.2c0 1.68.91 2.02 2.02.76l7.57-8.6c.93-1.05.54-1.92-.87-1.92h-3.09v-7.2c0-1.68-.91-2.02-2.02-.76l-7.57 8.6c-.92 1.06-.53 1.92.87 1.92Z"
@@ -86,14 +86,14 @@ export const WhatIsOmnimes = () => {
           {/* Card 2 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 <svg
                   aria-hidden="true"
                   fill="none"
                   height="24"
                   width="24"
                   viewBox="0 0 24 24"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <g
                     fill="none"
@@ -117,14 +117,14 @@ export const WhatIsOmnimes = () => {
           {/* Card 3 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 <svg
                   aria-hidden="true"
                   fill="none"
                   height="24"
                   width="24"
                   viewBox="0 0 24 24"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M3.5 20.5c.83.83 2.17.83 3 0l13-13c.83-.83.83-2.17 0-3-.83-.83-2.17-.83-3 0l-13 13c-.83.83-.83 2.17 0 3ZM18.01 8.99l-3-3"
@@ -151,14 +151,14 @@ export const WhatIsOmnimes = () => {
           {/* Card 4 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 <svg
                   aria-hidden="true"
                   fill="none"
                   height="24"
                   width="24"
                   viewBox="0 0 24 24"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M10 16.95H6.21c-3.37 0-4.21-.84-4.21-4.21v-6c0-3.37.84-4.21 4.21-4.21h10.53c3.37 0 4.21.84 4.21 4.21M10 21.47v-4.52M2 12.95h8M6.74 21.47H10"

@@ -595,7 +595,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
               </p>
               <h1 className="text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
                 <span className="text-gray-900 dark:text-neutral-50">{c.hero.title}</span>{" "}
-                <span className="bg-gradient-to-r from-[#1a8cff] via-[#4a6bff] to-[#8b3dff] bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] bg-clip-text text-transparent">
                   {c.hero.titleHighlight}
                 </span>
               </h1>
@@ -770,7 +770,7 @@ export default async function SystemMesPage({ params }: { params: Promise<{ loca
       </section>
 
       {/* CTA */}
-      <section className="mx-4 my-8 rounded-3xl bg-gradient-to-br from-[#1a8cff] via-[#4466ff] to-[#7b3fff] py-20">
+      <section className="mx-4 my-8 rounded-3xl bg-gradient-to-br from-[#1a8cff] via-[#7b3fff] to-[#b249f8] py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center text-white">
             <h2 className="mb-6 text-3xl font-bold md:text-5xl">{c.cta.title}</h2>

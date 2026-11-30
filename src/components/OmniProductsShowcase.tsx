@@ -109,7 +109,7 @@ export const OmniProductsShowcase = () => {
       id: "cloud",
       title: "OmniCloud",
       icon: <FaCloud className="text-3xl text-white" />,
-      gradient: "from-purple-500 to-pink-400",
+      gradient: "from-[#7b3fff] to-[#ff1cf7]",
       link: productLinks.omnicloud,
       features: [
         t("deployment.cloud.management"),
@@ -261,7 +261,7 @@ export const OmniProductsShowcase = () => {
                     key={featureIndex}
                     className="flex items-start space-x-3 text-gray-700 dark:text-gray-200"
                   >
-                    <div className="mt-2 size-2 shrink-0 rounded-full bg-gradient-to-r from-blue-500 to-purple-500"></div>
+                    <div className="mt-2 size-2 shrink-0 rounded-full bg-gradient-to-r from-[#1a8cff] to-[#7b3fff]"></div>
                     <span className="text-sm leading-relaxed">{feature}</span>
                   </li>
                 ))}
@@ -282,7 +282,7 @@ export const OmniProductsShowcase = () => {
             </div>
 
             {/* Hover Effect */}
-            <div className="absolute inset-x-0 bottom-0 h-1 scale-x-0 bg-gradient-to-r from-blue-500 to-purple-500 transition-transform duration-300 group-hover:scale-x-100"></div>
+            <div className="absolute inset-x-0 bottom-0 h-1 scale-x-0 bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] transition-transform duration-300 group-hover:scale-x-100"></div>
           </div>
         ))}
       </div>

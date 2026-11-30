@@ -98,7 +98,7 @@ function Slider({
         step={step}
         value={value}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="h-2 w-full cursor-pointer appearance-none rounded-full bg-gray-200 accent-pink-500 dark:bg-gray-700"
+        className="h-2 w-full cursor-pointer appearance-none rounded-full bg-gray-200 accent-primary-500 dark:bg-gray-700"
       />
     </div>
   )
@@ -239,7 +239,7 @@ export const DowntimeCost = () => {
           <p className="text-xs text-gray-500 dark:text-gray-400">{t("assumptions")}</p>
         </div>
 
-        <div className="flex flex-col justify-between gap-4 rounded-2xl bg-gradient-to-br from-pink-600 to-purple-700 p-6 text-white shadow-xl lg:col-span-2">
+        <div className="flex flex-col justify-between gap-4 rounded-2xl bg-gradient-to-br from-[#1a8cff] to-[#7b3fff] p-6 text-white shadow-xl lg:col-span-2">
           <div>
             <p className="text-sm uppercase tracking-wide text-white/80">{t("lossLabel")}</p>
             <p className="mt-1 font-mono text-4xl font-bold tabular-nums" aria-live="polite">
@@ -257,7 +257,7 @@ export const DowntimeCost = () => {
           </div>
           <Link
             href="/demo"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 font-semibold text-purple-700 transition hover:bg-pink-50"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 font-semibold text-purple-700 transition hover:bg-primary-50"
           >
             {t("cta")}
             <FaArrowRight className="text-sm" />
@@ -268,7 +268,7 @@ export const DowntimeCost = () => {
       <div className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
         {how.map((h) => (
           <div key={h.title} className="flex gap-4">
-            <div className="bg-secondary-100/80 flex size-10 shrink-0 items-center justify-center rounded-full text-pink-500">
+            <div className="bg-secondary-100/80 flex size-10 shrink-0 items-center justify-center rounded-full text-primary-500">
               {h.icon}
             </div>
             <div>

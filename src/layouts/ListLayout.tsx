@@ -211,8 +211,8 @@ export default function ListLayout({
           --paper2: #fafafa;
           --paper3: #f2f2f2;
           --steel:  #1c3a5c;
-          --copper: #db2777;
-          --copper2:#ec4899;
+          --copper: #e10ad8;
+          --copper2:#ff1cf7;
           --teal:   #0e6b5e;
           --rule:   #e5e5e5;
           --serif:  'Playfair Display', 'Georgia', serif;
@@ -238,7 +238,7 @@ export default function ListLayout({
           --paper3: #242120;
           --steel:  #8fb3dc;
           --copper: #f472b6;
-          --copper2:#ec4899;
+          --copper2:#ff1cf7;
           --teal:   #5eead4;
           --rule:   #2e2a27;
         }

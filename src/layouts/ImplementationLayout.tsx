@@ -120,7 +120,7 @@ export default function PostLayout({
               className="xs:space-x-2 xs:rounded-xl xs:px-6 xs:py-3 
                         xs:text-sm inline-flex items-center 
                         space-x-1.5 rounded-lg bg-gradient-to-r 
-                        from-blue-500 to-purple-600
+                        from-[#1a8cff] to-[#7b3fff]
                         px-4 py-2.5 text-xs 
                         font-medium text-white shadow-lg
                         transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-purple-700 

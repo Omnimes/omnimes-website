@@ -120,7 +120,7 @@ export default function Header() {
                   href={localizeHref(link.href, locale)}
                   color="foreground"
                   className={`whitespace-nowrap ${
-                    isActive(link.href) ? "font-semibold text-[#7c3aed] dark:text-[#c4a7ff]" : ""
+                    isActive(link.href) ? "font-semibold text-[#7b3fff] dark:text-[#c4a7ff]" : ""
                   }`}
                 >
                   {t(link.title)}
@@ -248,7 +248,7 @@ export default function Header() {
             <Link
               href={contactHref}
               size="lg"
-              className="font-semibold text-[#7c3aed] dark:text-[#c4a7ff]"
+              className="font-semibold text-[#7b3fff] dark:text-[#c4a7ff]"
               onPress={() => setIsMenuOpen(false)}
             >
               {t(headerContactLink.title)}

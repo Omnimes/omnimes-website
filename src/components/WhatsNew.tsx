@@ -89,7 +89,7 @@ export const WhatsNew = () => {
               />
             </NextLink>
             <div className="flex grow flex-col p-6">
-              <span className="w-fit rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-700 dark:bg-pink-950/60 dark:text-pink-300">
+              <span className="w-fit rounded-full bg-primary-100 px-3 py-1 text-xs font-semibold text-primary-700 dark:bg-primary-950/60 dark:text-primary-300">
                 {t(`featured.${key}.tag`)}
               </span>
               <h3 className="mt-3 text-xl font-semibold text-gray-900 dark:text-white">
@@ -120,7 +120,7 @@ export const WhatsNew = () => {
             className="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg dark:border-gray-700 dark:bg-gray-800"
           >
             <div className="mb-4 flex items-center justify-between gap-3">
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-3 text-lg text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-3 text-lg text-primary-500">
                 {icon}
               </div>
               <span className="text-xs font-semibold text-gray-500 dark:text-gray-400">

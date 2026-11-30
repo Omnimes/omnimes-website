@@ -142,7 +142,7 @@ export default function PostLayout({
           {/* BO-1558: rozmowa na końcu każdego wpisu na blogu */}
           {backPath === "/blog" && (
             <div
-              className="not-prose mt-10 rounded-2xl bg-gradient-to-br from-[#1a1028] to-[#2a1240] p-6 sm:p-8"
+              className="not-prose mt-10 rounded-2xl bg-gradient-to-br from-[#0b1730] to-[#1c1442] p-6 sm:p-8"
               // style inline: reguły .oe-article-body nadpisują kolory i krój klas Tailwinda
               style={{ color: "#fff", fontFamily: "var(--font-space-grotesk), sans-serif" }}
             >
@@ -277,8 +277,8 @@ export default function PostLayout({
           --paper2: #fafafa;
           --paper3: #f2f2f2;
           --steel:  #1c3a5c;
-          --copper: #db2777;
-          --copper2:#ec4899;
+          --copper: #e10ad8;
+          --copper2:#ff1cf7;
           --teal:   #0e6b5e;
           --rule:   #e5e5e5;
           --serif:  'Playfair Display', 'Georgia', serif;
@@ -304,7 +304,7 @@ export default function PostLayout({
           --paper3: #242120;
           --steel:  #8fb3dc;
           --copper: #f472b6;
-          --copper2:#ec4899;
+          --copper2:#ff1cf7;
           --teal:   #5eead4;
           --rule:   #2e2a27;
         }

@@ -135,6 +135,10 @@ const LoginAndRegisterMiddleware = withAuth(
 const LEGACY_NEWS_DETAIL = /^\/(pl|en|de)\/(?:aktualności|aktualnosci)\/([^/]+)\/?$/i
 // BO-1560: lista aktualności ma adres bez polskiego znaku (/pl/aktualnosci).
 const LEGACY_NEWS_LIST = /^\/pl\/aktualności\/?$/i
+// BO-1559: lista realizacji ma polski adres (/pl/realizacje), ale wpisy i strony
+// listy zostają pod /<locale>/implementation/... (statyczne parametry, dynamicParams = false).
+// Adres zgadnięty od listy, np. /pl/realizacje/<slug>, dawał 404 — przekieruj go.
+const IMPLEMENTATION_DETAIL = /^\/(pl|en)\/realizacje\/(.+?)\/?$/i
 
 export default function middleware(req: NextRequest) {
   let decodedPath = req.nextUrl.pathname
@@ -153,6 +157,12 @@ export default function middleware(req: NextRequest) {
     const target = req.nextUrl.clone()
     const locale = legacyNews[1].toLowerCase() === "en" ? "en" : "pl"
     target.pathname = `/${locale}/news/${legacyNews[2]}`
+    return NextResponse.redirect(target, 308)
+  }
+  const implementationDetail = req.nextUrl.pathname.match(IMPLEMENTATION_DETAIL)
+  if (implementationDetail) {
+    const target = req.nextUrl.clone()
+    target.pathname = `/${implementationDetail[1].toLowerCase()}/implementation/${implementationDetail[2]}`
     return NextResponse.redirect(target, 308)
   }
 

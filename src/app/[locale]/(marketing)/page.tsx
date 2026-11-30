@@ -7,7 +7,6 @@ import { DowntimeCost } from "@/components/DowntimeCost"
 import { EcosystemFlow } from "@/components/EcosystemFlow"
 import { Hero } from "@/components/Hero"
 import HomeBelowFold from "@/components/HomeBelowFold"
-import { HomeFaq } from "@/components/HomeFaq"
 import { McpSpotlight } from "@/components/McpSpotlight"
 import { OmniProductsShowcase } from "@/components/OmniProductsShowcase"
 import { PromoVideo } from "@/components/PromoVideo"
@@ -104,9 +103,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </div>
       <div className="home-section">
         <Timeline />
-      </div>
-      <div className="home-section">
-        <HomeFaq />
       </div>
       <ScrollTopAndComment />
       <HomeBelowFold allNews={allNews} allPosts={allPosts} locale={locale} />

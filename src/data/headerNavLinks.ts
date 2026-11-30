@@ -86,7 +86,7 @@ export const headerResources: ResourceSection[] = [
         title: "faq",
         desc: "faqShortDesc",
         icon: LuCircleHelp,
-        color: "#9455d3",
+        color: "#b249f8",
         external: true,
       },
     ],

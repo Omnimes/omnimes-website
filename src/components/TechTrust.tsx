@@ -53,7 +53,7 @@ export const TechTrust = () => {
             className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg dark:border-white/10 dark:bg-white/5"
           >
             <div className="mb-3 flex items-center gap-3">
-              <div className="bg-secondary-100/80 flex size-10 items-center justify-center rounded-full text-lg text-pink-500">
+              <div className="bg-secondary-100/80 flex size-10 items-center justify-center rounded-full text-lg text-primary-500">
                 {icon}
               </div>
               <h3 className="text-lg font-semibold leading-snug text-gray-900 dark:text-white">
@@ -86,7 +86,7 @@ export const TechTrust = () => {
           {STANDARDS.map((s) => (
             <li
               key={s}
-              className="rounded-full border border-pink-300/60 px-3 py-1 text-sm font-semibold text-pink-600 dark:border-pink-500/40 dark:text-pink-300"
+              className="rounded-full border border-primary-300/60 px-3 py-1 text-sm font-semibold text-primary-600 dark:border-primary-500/40 dark:text-primary-300"
             >
               {s}
             </li>

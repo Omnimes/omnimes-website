@@ -47,8 +47,8 @@ const AbstractBackgroundSecond = () => {
       aria-hidden="true"
       className="absolute inset-0 z-[-1] grid grid-cols-2 -space-x-52 opacity-40 dark:opacity-20"
     >
-      <div className="from-primary h-56 bg-gradient-to-br to-purple-400 blur-[106px] dark:from-fuchsia-700"></div>
-      <div className="h-32 bg-gradient-to-r from-fuchsia-700 to-pink-200 blur-[106px] dark:from-red-300 dark:to-purple-400 "></div>
+      <div className="from-primary h-56 bg-gradient-to-br to-purple-400 blur-[106px] dark:from-primary-700"></div>
+      <div className="h-32 bg-gradient-to-r from-primary-700 to-primary-200 blur-[106px] dark:from-red-300 dark:to-purple-400 "></div>
     </div>
   )
 }

@@ -45,7 +45,7 @@ function Pagination({ totalPages, currentPage }: PaginationProps) {
           </div>
         )}
 
-        <div className="flex items-center space-x-1 rounded-lg bg-gradient-to-r from-blue-500 to-purple-600 px-2 py-1 text-xs font-medium text-white sm:space-x-2 sm:px-4 sm:py-2 sm:text-sm">
+        <div className="flex items-center space-x-1 rounded-lg bg-gradient-to-r from-[#1a8cff] to-[#7b3fff] px-2 py-1 text-xs font-medium text-white sm:space-x-2 sm:px-4 sm:py-2 sm:text-sm">
           <span>{currentPage}</span>
           <span className="text-blue-100">{t("of")}</span>
           <span>{totalPages}</span>
@@ -189,7 +189,7 @@ export default function ListLayout({
                         {facts.split(" · ").map((f) => (
                           <li
                             key={f}
-                            className="rounded-full border border-pink-200 bg-pink-50 px-3 py-1 text-sm font-semibold text-pink-700 dark:border-pink-800/60 dark:bg-pink-950/40 dark:text-pink-300"
+                            className="rounded-full border border-primary-200 bg-primary-50 px-3 py-1 text-sm font-semibold text-primary-700 dark:border-primary-800/60 dark:bg-primary-950/40 dark:text-primary-300"
                           >
                             {f}
                           </li>

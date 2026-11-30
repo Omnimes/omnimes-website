@@ -13,7 +13,7 @@ module.exports = {
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/layouts/**/*.{js,ts,tsx}",
     "./src/contexts/**/*.{js,ts,tsx}",
-    "./src/data/**/*.mdx",
+    "./src/data/**/*.{mdx,ts,tsx}",
     "./node_modules/@nextui-org/theme/dist/**/*.{js,ts,jsx,tsx}",
   ],
   darkMode: "class",
@@ -228,7 +228,29 @@ module.exports = {
         sans: ["var(--font-space-grotesk)", ...fontFamily.sans],
       },
       colors: {
-        primary: colors.pink,
+        // BO-1566: jeden róż na całej stronie — ten z przycisku „Kontakt” (#FF1CF7).
+        // Wcześniej primary = róż Tailwinda (#ec4899), więc linki i przyciski formularzy
+        // miały inny odcień niż „Kontakt”.
+        primary: {
+          50: "#fef1fe",
+          100: "#fde2fd",
+          200: "#fcc4fb",
+          300: "#fb95f8",
+          400: "#fc5bf8",
+          500: "#ff1cf7",
+          600: "#e10ad8",
+          700: "#b906b0",
+          800: "#94078e",
+          900: "#790b74",
+          950: "#52004d",
+        },
+        // Paleta marki (baner YouTube/X): niebieski -> fiolet -> purpura -> róż „Kontakt”.
+        brand: {
+          blue: "#1a8cff",
+          violet: "#7b3fff",
+          purple: "#b249f8",
+          pink: "#ff1cf7",
+        },
         gray: colors.gray,
         muted: {
           DEFAULT: "hsl(var(--muted))",
@@ -277,7 +299,7 @@ module.exports = {
         DEFAULT: {
           css: {
             a: {
-              color: theme("colors.primary.500"),
+              color: theme("colors.primary.700"),
               "&:hover": {
                 color: `${theme("colors.primary.600")}`,
               },

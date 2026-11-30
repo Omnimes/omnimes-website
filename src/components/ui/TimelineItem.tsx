@@ -17,7 +17,7 @@ export const TimelineItem = ({ step, subtitle, title, description }: Props) => {
         <Chip
           variant="shadow"
           classNames={{
-            base: "bg-gradient-to-br from-indigo-500 to-pink-500 border-small text-emerald-600 border-white/50 shadow-pink-500/30 left-0 mb-3 text-center sm:inline-flex h-6 min-w-[85px] translate-y-0.5 items-center justify-center rounded-full  text-xs font-semibold uppercase text-emerald-600 sm:absolute sm:mb-0 hidden",
+            base: "bg-gradient-to-br from-[#1a8cff] via-[#7b3fff] to-[#ff1cf7] border-small text-emerald-600 border-white/50 shadow-primary-500/30 left-0 mb-3 text-center sm:inline-flex h-6 min-w-[85px] translate-y-0.5 items-center justify-center rounded-full  text-xs font-semibold uppercase text-emerald-600 sm:absolute sm:mb-0 hidden",
             content: "drop-shadow shadow-black text-white",
           }}
         >

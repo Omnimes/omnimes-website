@@ -97,7 +97,7 @@ export const Widget = ({ items }: WidgetProps) => {
   const current = items[index] ?? items[0]
   const badgeColor =
     current.kind === "news"
-      ? "bg-pink-500/10 text-pink-600 dark:bg-pink-400/15 dark:text-pink-300"
+      ? "bg-primary-500/10 text-primary-600 dark:bg-primary-400/15 dark:text-primary-300"
       : "bg-indigo-500/10 text-indigo-600 dark:bg-indigo-400/15 dark:text-indigo-300"
 
   return (
@@ -113,7 +113,7 @@ export const Widget = ({ items }: WidgetProps) => {
         className="absolute left-[max(-7rem,calc(50%-52rem))] top-1/2 -z-10 -translate-y-1/2 transform-gpu blur-2xl"
       >
         <div
-          className="aspect-[577/310] w-[36.0625rem] bg-gradient-to-r from-[#ff80b5] to-[#9089fc] opacity-20 dark:from-[#F54180] dark:to-[#338EF7] dark:opacity-10"
+          className="aspect-[577/310] w-[36.0625rem] bg-gradient-to-r from-[#7b3fff] to-[#1a8cff] opacity-20 dark:from-[#F54180] dark:to-[#338EF7] dark:opacity-10"
           style={{
             clipPath:
               "polygon(74.8% 41.9%, 97.2% 73.2%, 100% 34.9%, 92.5% 0.4%, 87.5% 0%, 75% 28.6%, 58.5% 54.6%, 50.1% 56.8%, 46.9% 44%, 48.3% 17.4%, 24.7% 53.9%, 0% 27.9%, 11.9% 74.2%, 24.9% 54.1%, 68.6% 100%, 74.8% 41.9%)",
@@ -125,7 +125,7 @@ export const Widget = ({ items }: WidgetProps) => {
         className="absolute left-[max(45rem,calc(50%+8rem))] top-1/2 -z-10 -translate-y-1/2 transform-gpu blur-2xl"
       >
         <div
-          className="aspect-[577/310] w-[36.0625rem] bg-gradient-to-r  from-[#ff80b5] to-[#9089fc] opacity-30 dark:from-[#F54180]  dark:to-[#338EF7] dark:opacity-20"
+          className="aspect-[577/310] w-[36.0625rem] bg-gradient-to-r  from-[#7b3fff] to-[#1a8cff] opacity-30 dark:from-[#F54180]  dark:to-[#338EF7] dark:opacity-20"
           style={{
             clipPath:
               "polygon(74.8% 41.9%, 97.2% 73.2%, 100% 34.9%, 92.5% 0.4%, 87.5% 0%, 75% 28.6%, 58.5% 54.6%, 50.1% 56.8%, 46.9% 44%, 48.3% 17.4%, 24.7% 53.9%, 0% 27.9%, 11.9% 74.2%, 24.9% 54.1%, 68.6% 100%, 74.8% 41.9%)",

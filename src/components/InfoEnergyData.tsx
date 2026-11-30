@@ -59,7 +59,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 1 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 {/* Ikona oszczędności */}
                 <svg
                   aria-hidden="true"
@@ -67,7 +67,7 @@ export const InfoEnergyData = () => {
                   width="24"
                   height="24"
                   fill="none"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M4 12h16M4 16h10M4 8h14"
@@ -87,7 +87,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 2 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 {/* Ikona strat */}
                 <svg
                   aria-hidden="true"
@@ -95,7 +95,7 @@ export const InfoEnergyData = () => {
                   width="24"
                   height="24"
                   fill="none"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M6 18L18 6M14 6h4v4"
@@ -116,7 +116,7 @@ export const InfoEnergyData = () => {
           {/* Kafelek 3 */}
           <div className={cardCls} tabIndex={-1}>
             <div className={cardHeader}>
-              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-pink-500">
+              <div className="bg-secondary-100/80 flex items-center justify-center rounded-full p-2 text-primary-500">
                 {/* Ikona procesu */}
                 <svg
                   aria-hidden="true"
@@ -124,7 +124,7 @@ export const InfoEnergyData = () => {
                   width="24"
                   height="24"
                   fill="none"
-                  className="text-pink-500"
+                  className="text-primary-500"
                 >
                   <path
                     d="M4 7h6v6H4zM14 11h6v6h-6zM10 10l4 4"

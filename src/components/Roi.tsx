@@ -63,7 +63,7 @@ export const Roi = () => {
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4 pt-2">
-            <div className="rounded-xl bg-gradient-to-br from-pink-600 to-purple-700 p-4 text-white">
+            <div className="rounded-xl bg-gradient-to-br from-[#1a8cff] to-[#7b3fff] p-4 text-white">
               <p className="text-sm text-white/80">{t("roiLabel")}</p>
               <p className="font-mono text-4xl font-bold">25%</p>
             </div>
