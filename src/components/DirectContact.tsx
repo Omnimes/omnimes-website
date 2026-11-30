@@ -1,8 +1,7 @@
+import { COMPANY } from "@/data/company"
 import { Avatar } from "@nextui-org/react"
 import { useTranslations } from "next-intl"
 import { LuMail, LuPhone, LuUser } from "react-icons/lu"
-
-import { COMPANY } from "@/data/company"
 
 // BO-1558: telefon i e-mail widoczne od razu (wcześniej przycisk „Pokaż numer”).
 export const DirectContact = () => {

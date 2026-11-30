@@ -1,7 +1,7 @@
 import Image from "next/image"
+import { COMPANY } from "@/data/company"
 import { useLocale, useTranslations } from "next-intl"
 
-import { COMPANY } from "@/data/company"
 import Link from "@/components/LocaleLink"
 
 import { Company } from "./Company"

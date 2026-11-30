@@ -1,10 +1,9 @@
 "use client"
 
 import { useState } from "react"
+import { COMPANY, mapEmbed, mapLink } from "@/data/company"
 import { useTranslations } from "next-intl"
 import { LuMapPin } from "react-icons/lu"
-
-import { COMPANY, mapEmbed, mapLink } from "@/data/company"
 
 // BO-1558: mapa Google ładuje się dopiero po kliknięciu — bez ciasteczek Google przed zgodą.
 export const CompanyMap = () => {

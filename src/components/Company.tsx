@@ -1,7 +1,6 @@
 import Image from "next/image"
 import { useTranslations } from "next-intl"
 
-
 // BO-1558: strona „O nas” zaczyna się od OmniMES, a nie od nazwy „Multiprojekt”.
 export const Company = () => {
   const t = useTranslations("Team")
