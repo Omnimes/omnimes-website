@@ -4,6 +4,7 @@ import dynamic from "next/dynamic"
 import type { OstDocument } from "outstatic"
 
 import { Skeleton } from "@/components/ui/Skeleton"
+import { TrustedBy } from "@/components/TrustedBy"
 
 const sectionSkeleton = () => <Skeleton className="my-16 h-64 w-full" />
 
@@ -22,6 +23,9 @@ type Props = {
 export default function HomeBelowFold({ allNews, allPosts, locale }: Props) {
   return (
     <>
+      <div className="home-section">
+        <TrustedBy />
+      </div>
       <div className="home-section">
         <LastUpdates allNews={allNews} allPosts={allPosts} locale={locale} />
       </div>

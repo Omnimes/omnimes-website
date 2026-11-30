@@ -14,7 +14,6 @@ import { PromoVideo } from "@/components/PromoVideo"
 import { Roi } from "@/components/Roi"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { Timeline } from "@/components/Timeline"
-import { TrustedBy } from "@/components/TrustedBy"
 import { WhatIsOmnimes } from "@/components/WhatIsOmnimes"
 import { genPageMetadata } from "@/app/seo"
 
@@ -73,10 +72,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <Hero />
-      {/* BO-1557: loga klientów i liczby zaraz pod hero (wcześniej przy 88% długości strony) */}
-      <div className="pt-12 sm:pt-16">
-        <TrustedBy />
-      </div>
       {/* BO-1557: px-3 na telefonie — razem z kontenerem 16 px marginesu */}
       <div className="home-section px-3 sm:px-0">
         <PromoVideo />

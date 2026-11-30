@@ -39,8 +39,16 @@ export const Hero = () => {
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#05060f]/40 sm:hidden" />
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 py-8 sm:grid-cols-3 sm:gap-12 sm:px-8 sm:py-12">
-        {/* LEWA STRONA – ANIMACJA. BO-1557: bez dużego napisu „omnimes” (logo jest w nagłówku) */}
+        {/* LEWA STRONA – DUŻE LOGO I ANIMACJA */}
         <div className="flex flex-col gap-6 sm:col-span-2 sm:gap-8">
+          <Image
+            src="/images/hero/omnimes-wordmark.svg"
+            alt="OmniMES"
+            width={2595}
+            height={510}
+            unoptimized
+            className="h-auto w-full drop-shadow-[0_0_28px_rgba(47,155,255,0.55)]"
+          />
           <HeroFactory />
         </div>
 
