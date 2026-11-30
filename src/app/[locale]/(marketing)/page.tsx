@@ -43,7 +43,7 @@ async function getData(locale: string) {
       "description",
     ])
     .sort({ publishedAt: -1 })
-    .limit(3)
+    .limit(5)
     .toArray()
 
   return {
