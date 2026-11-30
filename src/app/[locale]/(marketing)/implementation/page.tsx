@@ -38,7 +38,7 @@ async function getData(locale: string) {
   const allimplementation = await db
     .find<ExtendedOstDocument>(
       { collection: "implementation", status: "published", lang: locale },
-      ["title", "publishedAt", "slug", "description", "author", "tags", "coverImage"]
+      ["title", "publishedAt", "slug", "description", "author", "tags", "coverImage", "facts"]
     )
     .sort({ publishedAt: -1 })
     .limit(20)
@@ -98,7 +98,8 @@ export default async function implementationPage({
       posts={allimplementation} // ListImplementation może używać nazwy "posts" – struktura ta sama
       initialDisplayPosts={allimplementation}
       pagination={pagination}
-      title={t("title")} // np. "Kursy" / "implementation"
+      title={t("title")}
+      intro={t("intro")}
     />
   )
 }

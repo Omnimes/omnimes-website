@@ -1,4 +1,4 @@
-import { changelog, roadmap, type ChangeCategory } from "@/data/changelog"
+import { changelog, roadmap, type ChangeCategory, type Release } from "@/data/changelog"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { LuFlaskConical } from "react-icons/lu"
@@ -70,6 +70,53 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
   const latest = releases[0]
   const docsUrl = DOCS_URL[lang]
 
+  // BO-1559: strona miała ok. 45 tys. px. Na górze podsumowanie linii 5.x, rozwinięte tylko
+  // wydania najnowszej wersji X.Y, starsze zwinięte; pusta kolumna planu rozwoju schowana.
+  const minor = (v: string) => v.split(".").slice(0, 2).join(".")
+  const latestMinor = latest ? minor(latest.version) : ""
+  const openReleases = releases.filter((r) => minor(r.version) === latestMinor)
+  const olderReleases = releases.filter((r) => minor(r.version) !== latestMinor)
+  const summary: { minor: string; head: Release; count: number }[] = []
+  for (const r of releases) {
+    if (!r.version.startsWith("5.")) continue
+    const m = minor(r.version)
+    const g = summary.find((x) => x.minor === m)
+    if (g) {
+      g.count += r.entries.length
+      if (r.version.endsWith(".0")) g.head = r
+    } else summary.push({ minor: m, head: r, count: r.entries.length })
+  }
+  const anchor = (v: string) => `v${v.replace(/\./g, "-")}`
+
+  const renderEntries = (release: Release) => (
+    <ul className="space-y-4">
+      {release.entries.map((entry, j) => {
+        const styles = CATEGORY_STYLES[entry.category]
+        return (
+          <li
+            key={j}
+            className="rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors hover:border-neutral-300 dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-neutral-700"
+          >
+            <div className="mb-3 flex flex-wrap items-center gap-2">
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider ${styles.badge}`}
+              >
+                <span className={`size-1.5 rounded-full ${styles.dot}`} />
+                {t(`category.${entry.category}`)}
+              </span>
+              <span className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
+                {entry.scope}
+              </span>
+            </div>
+            <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
+              {entry.body}
+            </p>
+          </li>
+        )
+      })}
+    </ul>
+  )
+
   return (
     <main className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
       <header className="mb-14">
@@ -93,9 +140,47 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
         )}
       </header>
 
-      <div className="grid gap-12 lg:grid-cols-3 lg:gap-10">
+      {summary.length > 0 && (
+        <section className="mb-14" aria-labelledby="summary-heading">
+          <h2
+            id="summary-heading"
+            className="text-2xl font-bold tracking-tight text-neutral-900 dark:text-neutral-50"
+          >
+            {t("summaryTitle")}
+          </h2>
+          <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t("summaryIntro")}</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {summary.map(({ minor: m, head, count }) => {
+              const highlights = head.entries.filter((e) => e.category === "added").slice(0, 3)
+              return (
+                <a
+                  key={m}
+                  href={`#${anchor(head.version)}`}
+                  className="flex flex-col rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors hover:border-pink-300 dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-pink-700"
+                >
+                  <span className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
+                    {head.name ?? `OmniMES ${m}`}
+                  </span>
+                  <span className="mt-1 font-mono text-xs text-neutral-500 dark:text-neutral-400">
+                    {formatDate(head.date, locale)} · {t("changes", { count })}
+                  </span>
+                  <ul className="mt-3 space-y-1.5 text-sm leading-snug text-neutral-700 dark:text-neutral-300">
+                    {highlights.map((e, k) => (
+                      <li key={k} className="line-clamp-2">
+                        {e.scope}
+                      </li>
+                    ))}
+                  </ul>
+                </a>
+              )
+            })}
+          </div>
+        </section>
+      )}
+
+      <div className={`grid gap-12 lg:gap-10 ${upcoming.length > 0 ? "lg:grid-cols-3" : ""}`}>
         {/* LEFT COLUMN — released timeline */}
-        <section className="lg:col-span-2">
+        <section className={upcoming.length > 0 ? "lg:col-span-2" : ""}>
           <div className="mb-6 flex items-baseline justify-between border-b border-neutral-200 pb-3 dark:border-neutral-800">
             <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-neutral-500 dark:text-neutral-400">
               {t("releasedTitle")}
@@ -106,13 +191,12 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
           </div>
 
           <ol className="relative space-y-14 border-l-2 border-neutral-200 pl-8 sm:pl-12 dark:border-neutral-800">
-            {releases.map((release, i) => (
-              <li key={release.version} className="relative">
+            {openReleases.map((release, i) => (
+              <li key={release.version} id={anchor(release.version)} className="relative scroll-mt-24">
                 <span
                   aria-hidden
                   className="absolute left-0 top-2 -ml-8 flex size-3.5 -translate-x-1/2 rounded-full border-2 border-white bg-pink-500 sm:-ml-12 dark:border-neutral-950"
                 />
-
                 <div className="mb-5 flex flex-wrap items-baseline gap-3">
                   <h3 className="text-2xl font-semibold text-neutral-900 dark:text-neutral-50">
                     v{release.version}
@@ -129,39 +213,53 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
                     </span>
                   )}
                 </div>
-
-                <ul className="space-y-4">
-                  {release.entries.map((entry, j) => {
-                    const styles = CATEGORY_STYLES[entry.category]
-                    return (
-                      <li
-                        key={j}
-                        className="rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors hover:border-neutral-300 dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-neutral-700"
-                      >
-                        <div className="mb-3 flex flex-wrap items-center gap-2">
-                          <span
-                            className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider ${styles.badge}`}
-                          >
-                            <span className={`size-1.5 rounded-full ${styles.dot}`} />
-                            {t(`category.${entry.category}`)}
-                          </span>
-                          <span className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
-                            {entry.scope}
-                          </span>
-                        </div>
-                        <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
-                          {entry.body}
-                        </p>
-                      </li>
-                    )
-                  })}
-                </ul>
+                {renderEntries(release)}
               </li>
             ))}
           </ol>
+
+          {olderReleases.length > 0 && (
+            <div className="mt-14">
+              <h2 className="mb-4 border-b border-neutral-200 pb-3 font-mono text-xs uppercase tracking-[0.18em] text-neutral-500 dark:border-neutral-800 dark:text-neutral-400">
+                {t("olderTitle")}
+              </h2>
+              <div className="divide-y divide-neutral-200 dark:divide-neutral-800">
+                {olderReleases.map((release) => (
+                  <details
+                    key={release.version}
+                    id={anchor(release.version)}
+                    className="group scroll-mt-24 py-3"
+                  >
+                    <summary className="flex cursor-pointer list-none flex-wrap items-baseline gap-3 rounded-lg px-2 py-1 hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+                      <span className="text-neutral-400 transition-transform group-open:rotate-90">›</span>
+                      <span className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
+                        v{release.version}
+                      </span>
+                      {release.name && (
+                        <span className="text-sm font-medium text-pink-600 dark:text-pink-400">
+                          {release.name}
+                        </span>
+                      )}
+                      <time
+                        dateTime={release.date}
+                        className="font-mono text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400"
+                      >
+                        {formatDate(release.date, locale)}
+                      </time>
+                      <span className="ml-auto font-mono text-xs text-neutral-500 dark:text-neutral-400">
+                        {t("changes", { count: release.entries.length })}
+                      </span>
+                    </summary>
+                    <div className="mt-4 pl-6">{renderEntries(release)}</div>
+                  </details>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
-        {/* RIGHT COLUMN — roadmap / upcoming */}
+        {/* RIGHT COLUMN — roadmap / upcoming (BO-1559: tylko gdy coś jest w planie) */}
+        {upcoming.length > 0 && (
         <aside className="lg:col-span-1">
           <div className="lg:sticky lg:top-24">
             <div className="mb-6 flex items-baseline justify-between border-b border-dashed border-violet-300 pb-3 dark:border-violet-700/60">
@@ -213,6 +311,7 @@ export default async function ChangelogPage({ params }: { params: Promise<{ loca
             )}
           </div>
         </aside>
+        )}
       </div>
 
       <footer className="mt-16 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-sm text-neutral-600 sm:p-8 dark:border-neutral-800 dark:bg-neutral-900/40 dark:text-neutral-400">

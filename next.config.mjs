@@ -46,6 +46,8 @@ const nextConfig = {
     return [
       // BO-1553: GSC zgłaszał /index.html jako błąd 5xx
       { source: "/index.html", destination: "/", permanent: true },
+      // BO-1559: lista realizacji ma polski adres
+      { source: "/pl/implementation", destination: "/pl/realizacje", permanent: true },
       // BO-1553: dawne strony funkcji (/project/*, wyłączone 2026-05) dają 404 —
       // przenosimy ich wartość na stronę „System MES”. Przy przywróceniu funkcji usuń te wpisy.
       { source: "/pl/projekt", destination: "/pl/system-mes", permanent: true },

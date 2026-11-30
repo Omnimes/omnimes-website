@@ -5,6 +5,7 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'chp-group-sheet-metal-cutting-machine-monitoring'
+facts: '3 cutting machines · electricity and compressed air · OmniMES + OmniEnergy'
 description: 'At CHP Group we implemented OmniMES with the OmniEnergy module, monitoring three sheet metal cutting machines: operating status and consumption of electricity and compressed air. The company knows the real cost of each cutting method and prices its services based on data rather than estimates.'
 coverImage: '/images/chp/chp-group-wypalarki.png'
 lang: 'en'

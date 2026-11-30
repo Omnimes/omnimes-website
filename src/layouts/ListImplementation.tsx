@@ -18,6 +18,7 @@ interface ListLayoutProps {
   title: string
   initialDisplayPosts?: ExtendedOstDocument[]
   pagination?: PaginationProps
+  intro?: string
 }
 
 function Pagination({ totalPages, currentPage }: PaginationProps) {
@@ -73,6 +74,7 @@ export default function ListLayout({
   title,
   initialDisplayPosts = [],
   pagination,
+  intro,
 }: ListLayoutProps) {
   const [searchValue, setSearchValue] = useState("")
   const filteredBlogPosts = posts.filter((post) => {
@@ -93,9 +95,15 @@ export default function ListLayout({
         <h1 className="text-2xl font-bold leading-tight text-gray-900 sm:text-3xl md:text-4xl lg:text-5xl dark:text-white">
           {title}
         </h1>
+        {intro && (
+          <p className="mt-3 max-w-3xl text-base leading-relaxed text-gray-600 sm:text-lg dark:text-gray-300">
+            {intro}
+          </p>
+        )}
       </div>
 
-      {/* Search Bar */}
+      {/* Search Bar — BO-1559: tylko przy większej liczbie realizacji */}
+      {posts.length > 6 && (
       <div className="mb-6 sm:mb-8">
         <div className="mx-auto mt-3 max-w-2xl">
           <Input
@@ -114,6 +122,7 @@ export default function ListLayout({
           />
         </div>
       </div>
+      )}
 
       {/* Posts List - Horizontal Layout */}
       {!filteredBlogPosts.length ? (
@@ -126,7 +135,7 @@ export default function ListLayout({
       ) : (
         <div className="mb-8 space-y-6 sm:mb-12 sm:space-y-8">
           {displayPosts.map((post, index) => {
-            const { title, description, publishedAt, slug, coverImage } = post
+            const { title, description, publishedAt, slug, coverImage, facts } = post
 
             return (
               <article
@@ -174,6 +183,20 @@ export default function ListLayout({
                       </CustomLink>
                     </h2>
 
+                    {/* BO-1559: wdrożenie w liczbach */}
+                    {facts && (
+                      <ul className="flex flex-wrap gap-2">
+                        {facts.split(" · ").map((f) => (
+                          <li
+                            key={f}
+                            className="rounded-full border border-pink-200 bg-pink-50 px-3 py-1 text-sm font-semibold text-pink-700 dark:border-pink-800/60 dark:bg-pink-950/40 dark:text-pink-300"
+                          >
+                            {f}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+
                     {/* Description */}
                     <p className="line-clamp-3 text-base leading-relaxed text-gray-600 sm:text-lg lg:text-xl dark:text-gray-300">
                       {description}
@@ -185,7 +208,7 @@ export default function ListLayout({
                         href={`/${basePath}/${slug}`}
                         className="group/link inline-flex items-center space-x-2 text-base font-medium text-blue-600 transition-colors duration-300 hover:text-blue-700 sm:text-lg dark:text-blue-400 dark:hover:text-blue-300"
                       >
-                        <span>Czytaj więcej</span>
+                        <span>{t("readMore")}</span>
                         <svg
                           className="size-4 transition-transform duration-300 group-hover/link:translate-x-1 sm:size-5"
                           fill="none"

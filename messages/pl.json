@@ -11,7 +11,7 @@
     "courses_desc": "Aktualna lista kursów i szkoleń OmniMES. Poznaj materiały edukacyjne, przewodniki i praktyczne przykłady.",
     "courses_keywords": "kursy, szkolenia, edukacja, przewodniki, OmniMES",
     "coursesNotFound": "Nie znaleziono kursów",
-    "implementation_title": "Wdrożenia – realizacje systemu MES | OmniMES",
+    "implementation_title": "Realizacje – wdrożenia systemu MES | OmniMES",
     "implementation_desc": "Aktualna lista wdrożeń OmniMES. Poznaj nasze praktyczne wdrożenia.",
     "implementation_keywords": "Wdrożenia, szkolenia, edukacja, przewodniki, OmniMES",
     "implementationNotFound": "Nie znaleziono wdrożen"
@@ -128,9 +128,11 @@
     "no_date_description": "Skontaktuj się z nami, aby dowiedzieć się o kolejnych planowanych szkoleniach."
   },
   "Implementation": {
-    "title": "Wybrane realizacje",
+    "title": "Realizacje",
     "NotFound": "Już wkrótce",
-    "search": "Wyszukaj..."
+    "search": "Wyszukaj...",
+    "intro": "Zakłady, w których działa OmniMES: co monitorujemy, jakie dane zbieramy i co dzięki nim widać.",
+    "readMore": "Zobacz realizację"
   },
   "OmniEnergy": {
     "meta": {
@@ -693,16 +695,24 @@
     "roadmapBadge": "roadmap",
     "roadmapDisclaimer": "Funkcjonalności, nad którymi obecnie pracujemy. Nie są jeszcze dostępne w wydaniach produkcyjnych — trafią do changelogu po wdrożeniu u klientów.",
     "roadmapEta": "Planowana wersja",
-    "roadmapEmpty": "Nic w kolejce — najbliższe pomysły publikujemy tutaj, zanim trafią do wydania."
+    "roadmapEmpty": "Nic w kolejce — najbliższe pomysły publikujemy tutaj, zanim trafią do wydania.",
+    "summaryTitle": "OmniMES 5.x w skrócie",
+    "summaryIntro": "Najważniejsze nowości każdej wersji linii 5. Pełna lista zmian jest niżej.",
+    "changes": "{count, plural, one {# zmiana} few {# zmiany} many {# zmian} other {# zmiany}}",
+    "olderTitle": "Starsze wersje",
+    "showMore": "i więcej"
   },
   "Blog": {
-    "title": "Wszystkie posty",
-    "NotFound": "Przepraszamy, brak dostępnych postów"
+    "title": "Blog",
+    "NotFound": "Przepraszamy, brak dostępnych postów",
+    "intro": "Praktycznie o systemach MES, monitoringu maszyn, OEE i zarządzaniu energią w zakładach produkcyjnych."
   },
   "ListLayout": {
     "search": "Wyszukaj...",
     "publishedOn": "Opublikowano dnia",
-    "NotFound": "Przepraszamy, nic nie znaleziono"
+    "NotFound": "Przepraszamy, nic nie znaleziono",
+    "readMore": "Czytaj więcej",
+    "archive": "Archiwum"
   },
   "Pagination": {
     "next": "Następna",
@@ -1342,7 +1352,9 @@
   "NewsMeta": {
     "title": "Aktualności – nowe wersje i wydarzenia | OmniMES",
     "desc": "Odwiedź naszą stronę, aby poznać najnowsze informacje i aktualności dotyczące OmniMES. Bądź na bieżąco z najnowszymi wydarzeniami, innowacjami i ofertami.",
-    "keywords": "OmniMES, aktualności, nowości, wydarzenia, innowacje, oferta"
+    "keywords": "OmniMES, aktualności, nowości, wydarzenia, innowacje, oferta",
+    "heading": "Aktualności",
+    "intro": "Nowe wersje OmniMES i OmniEnergy, premiery funkcji i wydarzenia z naszym udziałem."
   },
   "NewsData": {
     "newsNotFound": "Nie znaleziono artykułu",

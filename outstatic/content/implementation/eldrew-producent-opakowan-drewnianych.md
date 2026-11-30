@@ -5,6 +5,7 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'eldrew-producent-opakowan-drewnianych'
+facts: 'Od 2023 · produkcja palet · integracja z maszynami'
 description: 'W Eldrew wdrożyliśmy system OmniMES, obejmujący wybrane procesy produkcyjne związane z wytwarzaniem palet. Projekt pozwolił na integrację systemu z maszynami wykorzystywanymi w procesie produkcji oraz dopasowanie funkcjonalności OmniMES do specyfiki branży opakowań drewnianych.'
 coverImage: '/images/logo2-c0MD.png'
 lang: 'pl'

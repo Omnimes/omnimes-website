@@ -5,6 +5,7 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'eldrew-hersteller-von-holzverpackungen'
+facts: 'Seit 2023 · Palettenproduktion · Maschinenintegration'
 description: 'Bei Eldrew haben wir das System OmniMES eingeführt, das ausgewählte Produktionsprozesse im Zusammenhang mit der Palettenherstellung abdeckt. Das Projekt ermöglichte die Integration des Systems mit den in der Produktion eingesetzten Maschinen sowie die Anpassung der OmniMES-Funktionalitäten an die Besonderheiten der Holzverpackungsbranche.'
 coverImage: '/images/logo2-UyND.png'
 lang: 'de'

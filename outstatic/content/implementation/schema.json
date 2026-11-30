@@ -2,6 +2,13 @@
   "title": "implementation",
   "type": "object",
   "properties": {
+    "facts": {
+      "required": false,
+      "description": "Wdrożenie w liczbach na karcie listy, części oddzielone „ · ”, np. 3 wypalarki · prąd i sprężone powietrze",
+      "fieldType": "String",
+      "dataType": "string",
+      "title": "Facts"
+    },
     "lang": {
       "required": true,
       "description": "Dodaj język w którym napisałeś artykuł, podając jego skrót np.  Polska - pl, Anglia - en, Niemcy - de.",

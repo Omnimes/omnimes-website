@@ -1,5 +1,5 @@
 ---
-title: 'OmniCloud is ready'
+title: 'OmniCloud jest gotowy'
 status: 'published'
 author:
   name: 'OmniMES'

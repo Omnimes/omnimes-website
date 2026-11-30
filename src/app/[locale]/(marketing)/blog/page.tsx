@@ -10,6 +10,8 @@ import { genPageMetadata } from "@/app/seo"
 export type ExtendedOstDocument = OstDocument & {
   tags?: { value: string; label: string }[]
   coverFit?: "cover" | "contain"
+  /** BO-1559: realizacje — wdrożenie w liczbach, części oddzielone „ · ” */
+  facts?: string
 }
 export const revalidate = 3600
 
@@ -98,6 +100,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
       initialDisplayPosts={allPosts}
       pagination={pagination}
       title={t("title")}
+      intro={t("intro")}
     />
   )
 }

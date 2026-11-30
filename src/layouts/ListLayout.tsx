@@ -7,6 +7,7 @@ import { useLocale, useTranslations } from "next-intl"
 import { LuCalendar, LuSearch } from "react-icons/lu"
 
 import getFormattedDate from "@/lib/getFormattedDate"
+import { tagLabel } from "@/data/tagLabels"
 import { CustomLink } from "@/components/Link"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
 
@@ -20,6 +21,10 @@ interface ListLayoutProps {
   initialDisplayPosts?: ExtendedOstDocument[]
   pagination?: PaginationProps
   imageFit?: "cover" | "contain"
+  /** BO-1559: zdanie wstępu pod widocznym nagłówkiem */
+  intro?: string
+  /** BO-1559: wpisy starsze niż ta data (ISO) trafiają do zwiniętego „Archiwum” */
+  archiveBefore?: string
 }
 
 function Pagination({ totalPages, currentPage }: PaginationProps) {
@@ -68,6 +73,8 @@ export default function ListLayout({
   initialDisplayPosts = [],
   pagination,
   imageFit = "cover",
+  intro,
+  archiveBefore,
 }: ListLayoutProps) {
   const [searchValue, setSearchValue] = useState("")
   const filteredBlogPosts = posts.filter((post) => {
@@ -82,17 +89,83 @@ export default function ListLayout({
   const basePath = pathname?.split("/")[1]
   const displayPosts =
     initialDisplayPosts.length > 0 && !searchValue ? initialDisplayPosts : filteredBlogPosts
+  // BO-1559: przy kilku wpisach wyszukiwarka tylko przeszkadza
+  const showSearch = posts.length > 6
+  const isArchived = (post: ExtendedOstDocument) =>
+    !!archiveBefore && !searchValue && !!post.publishedAt && post.publishedAt < archiveBefore
+  const currentPosts = displayPosts.filter((p) => !isArchived(p))
+  const archivedPosts = displayPosts.filter(isArchived)
+
+  const renderCard = (post: ExtendedOstDocument) => {
+    const { title, description, tags, publishedAt, slug, coverImage } = post
+    const tagList = Array.isArray(tags) ? (tags as { value: string; label: string }[]) : []
+    const href = `/${basePath}/${slug}`
+
+    return (
+      <article key={slug} className="ol-card">
+        <CustomLink href={href} className="ol-card-cover-link">
+          {coverImage ? (
+            <div className="ol-card-cover">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={coverImage}
+                alt={`${lang === "pl" ? "Okładka" : "Cover"}: ${title}`}
+                loading="lazy"
+                style={{ objectFit: post.coverFit ?? imageFit }}
+              />
+              <div className="ol-card-date">
+                <LuCalendar aria-hidden />
+                <time dateTime={publishedAt}>{getFormattedDate(publishedAt, lang)}</time>
+              </div>
+            </div>
+          ) : (
+            <div className="ol-card-cover ol-card-cover-empty">
+              <LuSearch aria-hidden />
+            </div>
+          )}
+        </CustomLink>
+
+        <div className="ol-card-body">
+          {tagList.length > 0 && (
+            <div className="ol-card-tags">
+              {tagList.map((tag, i) => (
+                <CustomLink
+                  key={`${slug}-${tag.value}-${i}`}
+                  href={`/tags/${slugify(tag.label)}`}
+                  className="ol-card-tag"
+                >
+                  {tagLabel(tag.label, lang)}
+                </CustomLink>
+              ))}
+            </div>
+          )}
+
+          <h2 className="ol-card-title">
+            <CustomLink href={href}>{title}</CustomLink>
+          </h2>
+
+          {description && <p className="ol-card-desc">{description}</p>}
+
+          <CustomLink href={href} className="ol-card-cta">
+            {t("readMore")} →
+          </CustomLink>
+        </div>
+      </article>
+    )
+  }
 
   return (
     <div className="ol-root">
-      {/* BO-1426: one <h1> per list page (visible design has no page title) */}
-      <h1 className="sr-only">{title}</h1>
       <link
         rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap"
       />
 
       <header className="ol-header">
+        {/* BO-1559: widoczny nagłówek i wstęp zamiast samej wyszukiwarki */}
+        <h1 className="ol-h1">{title}</h1>
+        {intro && <p className="ol-intro">{intro}</p>}
+        {showSearch && (
         <div className="ol-search">
           <LuSearch aria-hidden />
           <input
@@ -103,6 +176,7 @@ export default function ListLayout({
             onChange={(e) => setSearchValue(e.target.value)}
           />
         </div>
+        )}
       </header>
 
       {!filteredBlogPosts.length ? (
@@ -111,65 +185,17 @@ export default function ListLayout({
           <p>{t("NotFound")}</p>
         </div>
       ) : (
-        <div className="ol-grid">
-          {displayPosts.map((post) => {
-            const { title, description, tags, publishedAt, slug, coverImage } = post
-            const tagList = Array.isArray(tags) ? (tags as { value: string; label: string }[]) : []
-            const href = `/${basePath}/${slug}`
-
-            return (
-              <article key={slug} className="ol-card">
-                <CustomLink href={href} className="ol-card-cover-link">
-                  {coverImage ? (
-                    <div className="ol-card-cover">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={coverImage}
-                        alt={`Okładka: ${title}`}
-                        loading="lazy"
-                        style={{ objectFit: post.coverFit ?? imageFit }}
-                      />
-                      <div className="ol-card-date">
-                        <LuCalendar aria-hidden />
-                        <time dateTime={publishedAt}>{getFormattedDate(publishedAt, lang)}</time>
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="ol-card-cover ol-card-cover-empty">
-                      <LuSearch aria-hidden />
-                    </div>
-                  )}
-                </CustomLink>
-
-                <div className="ol-card-body">
-                  {tagList.length > 0 && (
-                    <div className="ol-card-tags">
-                      {tagList.map((tag, i) => (
-                        <CustomLink
-                          key={`${slug}-${tag.value}-${i}`}
-                          href={`/tags/${slugify(tag.label)}`}
-                          className="ol-card-tag"
-                        >
-                          {tag.label}
-                        </CustomLink>
-                      ))}
-                    </div>
-                  )}
-
-                  <h2 className="ol-card-title">
-                    <CustomLink href={href}>{title}</CustomLink>
-                  </h2>
-
-                  {description && <p className="ol-card-desc">{description}</p>}
-
-                  <CustomLink href={href} className="ol-card-cta">
-                    {t("search") === "Search" ? "Read more" : "Czytaj więcej"} →
-                  </CustomLink>
-                </div>
-              </article>
-            )
-          })}
-        </div>
+        <>
+          <div className="ol-grid">{currentPosts.map(renderCard)}</div>
+          {archivedPosts.length > 0 && (
+            <details className="ol-archive">
+              <summary>
+                {t("archive")} ({archivedPosts.length})
+              </summary>
+              <div className="ol-grid">{archivedPosts.map(renderCard)}</div>
+            </details>
+          )}
+        </>
       )}
 
       {pagination && pagination.totalPages > 1 && !searchValue && (
@@ -249,6 +275,28 @@ export default function ListLayout({
           font-weight: 700;
           line-height: 1.15;
           letter-spacing: -.02em;
+          margin-bottom: 24px;
+        }
+        .ol-intro {
+          font-family: var(--sans);
+          font-size: 1.05rem;
+          line-height: 1.6;
+          color: var(--ink2);
+          max-width: 46rem;
+          margin: -8px 0 24px;
+        }
+        .ol-archive {
+          margin-top: 48px;
+          border-top: 1px solid var(--rule);
+          padding-top: 24px;
+        }
+        .ol-archive summary {
+          cursor: pointer;
+          font-family: var(--mono);
+          font-size: .8rem;
+          letter-spacing: .12em;
+          text-transform: uppercase;
+          color: var(--ink3);
           margin-bottom: 24px;
         }
         .ol-search {

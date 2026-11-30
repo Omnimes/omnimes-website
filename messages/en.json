@@ -128,9 +128,11 @@
     }
   },
   "Implementation": {
-    "title": "Selected implementations",
+    "title": "Implementations",
     "NotFound": "Coming soon",
-    "search": "Search..."
+    "search": "Search...",
+    "intro": "Plants running OmniMES: what we monitor, which data we collect and what it shows.",
+    "readMore": "See the case study"
   },
   "LocaleSwitcher": {
     "label": "Change language",
@@ -641,7 +643,7 @@
     "documentationEN": "Documentation EN",
     "chatDocs": "Documentation assistant (AI)",
     "changelog": "Changelog",
-    "implementation": "Implementation",
+    "implementation": "Implementations",
     "courses": "Courses",
     "system-mes-sub": "OmniMES",
     "energy": "Energy management",
@@ -692,16 +694,24 @@
     "roadmapBadge": "roadmap",
     "roadmapDisclaimer": "Features we're currently working on. Not yet available in production releases — they will move to the changelog once deployed at customer sites.",
     "roadmapEta": "Target version",
-    "roadmapEmpty": "Nothing in the queue — the next ideas will be posted here before they ship."
+    "roadmapEmpty": "Nothing in the queue — the next ideas will be posted here before they ship.",
+    "summaryTitle": "OmniMES 5.x at a glance",
+    "summaryIntro": "The key additions of each release in the 5 line. The full list of changes is below.",
+    "changes": "{count, plural, one {# change} other {# changes}}",
+    "olderTitle": "Older versions",
+    "showMore": "and more"
   },
   "Blog": {
-    "title": "All posts",
-    "NotFound": "Sorry, no posts available."
+    "title": "Blog",
+    "NotFound": "Sorry, no posts available.",
+    "intro": "Practical articles on MES systems, machine monitoring, OEE and energy management in manufacturing plants."
   },
   "ListLayout": {
     "search": "Search articles",
     "publishedOn": "Published on",
-    "NotFound": "Sorry, no posts found."
+    "NotFound": "Sorry, no posts found.",
+    "readMore": "Read more",
+    "archive": "Archive"
   },
   "Pagination": {
     "next": "Next",
@@ -1341,7 +1351,9 @@
   "NewsMeta": {
     "title": "News – releases and events | OmniMES",
     "desc": "Visit our site to get the latest news and updates about OmniMES. Stay informed about the latest events, innovations, and offers.",
-    "keywords": "OmniMES, news, updates, events, innovations, offers"
+    "keywords": "OmniMES, news, updates, events, innovations, offers",
+    "heading": "News",
+    "intro": "New OmniMES and OmniEnergy releases, feature launches and events we take part in."
   },
   "NewsData": {
     "newsNotFound": "Article not found",

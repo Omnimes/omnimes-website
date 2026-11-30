@@ -54,7 +54,9 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
     <ListLayout
       posts={allNews}
       initialDisplayPosts={allNews}
-      title={t("title")}
+      title={t("heading")}
+      intro={t("intro")}
+      archiveBefore="2025-01-01"
       imageFit="contain"
     />
   )

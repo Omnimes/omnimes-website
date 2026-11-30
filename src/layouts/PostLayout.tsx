@@ -9,6 +9,7 @@ import { CustomLink } from "@/components/Link"
 import MDXComponent from "@/components/mdx/MdxComponent"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
+import { tagLabel } from "@/data/tagLabels"
 
 interface LayoutProps {
   post: ExtendedOstDocument
@@ -68,7 +69,7 @@ export default function PostLayout({
     }
   })()
 
-  const primaryTag = Array.isArray(tags) && tags.length > 0 ? tags[0]?.label : null
+  const primaryTag = Array.isArray(tags) && tags.length > 0 ? tagLabel(tags[0]?.label, lang) : null
 
   return (
     <div className="oe-root">
@@ -169,7 +170,7 @@ export default function PostLayout({
               <ul className="oe-sb-tags">
                 {tags.map((tag) => (
                   <li key={tag.value}>
-                    <CustomLink href={`/tags/${slug(tag.label)}`}>{tag.label}</CustomLink>
+                    <CustomLink href={`/tags/${slug(tag.label)}`}>{tagLabel(tag.label, lang)}</CustomLink>
                   </li>
                 ))}
               </ul>
@@ -219,7 +220,7 @@ export default function PostLayout({
           <div className="oe-footer-tags">
             {tags.map((tag) => (
               <CustomLink key={tag.value} href={`/tags/${slug(tag.label)}`} className="oe-ftag">
-                {tag.label}
+                {tagLabel(tag.label, lang)}
               </CustomLink>
             ))}
           </div>

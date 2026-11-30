@@ -58,7 +58,11 @@ export const pathnames = {
     en: "/mes-system",
     pl: "/system-mes",
   },
-  "/implementation": "/implementation",
+  // BO-1559: polski adres listy realizacji; wpisy zostają pod /pl/implementation/<slug>
+  "/implementation": {
+    en: "/implementation",
+    pl: "/realizacje",
+  },
   "/login": "/login",
   "/register": {
     en: "/register",
