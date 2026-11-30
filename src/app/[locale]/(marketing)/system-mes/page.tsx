@@ -211,11 +211,12 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
       )
     case "callout":
       return (
-        <div className={`mx-auto max-w-4xl p-8 text-center md:p-12 ${SOFT_CARD}`}>
+        // 30.11: bez własnej ramki — sekcja ma już tło, ramka w ramce wyglądała źle.
+        <div className="mx-auto max-w-4xl text-center">
           <p className={`mb-4 text-sm font-semibold uppercase tracking-wider ${ACCENT_TEXT}`}>
             {block.title}
           </p>
-          <p className="text-xl font-semibold leading-relaxed text-gray-900 md:text-2xl dark:text-neutral-50">
+          <p className="text-xl font-semibold leading-relaxed text-gray-900 md:text-3xl md:leading-snug dark:text-neutral-50">
             {block.text}
           </p>
         </div>
@@ -374,9 +375,10 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
           {block.items.map((sc, i) => {
             const textFirst = i % 2 === 0
             return (
-              <div key={sc.src} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+              // 30.11: karta z opisem i zrzut w jednym wierszu mają tę samą wysokość.
+              <div key={sc.src} className="grid items-stretch gap-10 lg:grid-cols-2 lg:gap-12">
                 <div className={textFirst ? "order-2 lg:order-1" : "order-2"}>
-                  <div className={`p-8 ${SOFT_CARD}`}>
+                  <div className={`flex h-full flex-col justify-center p-8 ${SOFT_CARD}`}>
                     <h3 className="mb-4 text-2xl font-bold text-gray-900 dark:text-neutral-100">
                       {sc.title}
                     </h3>
@@ -384,7 +386,7 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                   </div>
                 </div>
                 <div className={textFirst ? "order-1 lg:order-2" : "order-1"}>
-                  <div className="overflow-hidden rounded-3xl border-4 border-purple-100 shadow-2xl dark:border-purple-800/60">
+                  <div className="h-full overflow-hidden rounded-3xl border-4 border-purple-100 shadow-2xl dark:border-purple-800/60">
                     <ZoomableImage
                       src={sc.src}
                       alt={sc.alt}
@@ -393,6 +395,8 @@ function Block({ block, locale }: { block: MesBlock; locale: string }) {
                       sizes="(min-width: 1024px) 50vw, 100vw"
                       zoomLabel={t.zoom}
                       closeLabel={t.close}
+                      className="lg:h-full"
+                      imgClassName="h-auto w-full lg:h-full lg:object-cover lg:object-left-top"
                     />
                   </div>
                 </div>

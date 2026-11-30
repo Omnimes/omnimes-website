@@ -15,6 +15,8 @@ type Props = {
   closeLabel: string
   priority?: boolean
   className?: string
+  /** Klasy samego obrazu (domyślnie naturalne proporcje); strona System MES wypełnia nim wysokość wiersza. */
+  imgClassName?: string
 }
 
 export default function ZoomableImage({
@@ -27,6 +29,7 @@ export default function ZoomableImage({
   closeLabel,
   priority,
   className = "",
+  imgClassName = "h-auto w-full",
 }: Props) {
   const [open, setOpen] = useState(false)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -58,7 +61,7 @@ export default function ZoomableImage({
           height={height}
           sizes={sizes}
           priority={priority}
-          className="h-auto w-full"
+          className={imgClassName}
         />
         <span className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors group-hover:bg-black/10">
           <svg
