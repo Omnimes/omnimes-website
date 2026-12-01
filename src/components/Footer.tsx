@@ -19,7 +19,6 @@ export const Footer = () => {
   // BO-1558: kolumny Produkt / Firma / Kontakt z danymi firmy
   const product = [
     "system-mes",
-    "system-zarzadzania-produkcja",
     "omnienergy",
     "implementation",
     "offer",

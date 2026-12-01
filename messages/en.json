@@ -646,7 +646,6 @@
     "implementation": "Implementations",
     "courses": "Courses",
     "system-mes-sub": "OmniMES",
-    "system-zarzadzania-produkcja": "Production management",
     "energy": "EMS system",
     "energySub": "OmniEnergy",
     "energyTitle": "Energy management system (EMS) – OmniEnergy",
@@ -1011,8 +1010,7 @@
     "title4": "IT department",
     "descriptionCard4": "Cloud or your own server, updates with automatic rollback, encrypted backups, an event log and permissions prepared for the CRA.",
     "gateways": "See our communication gateways",
-    "systemMesLink": "See how an MES system works",
-    "productionMgmtLink": "ERP, MES or APS? How a production management system works"
+    "systemMesLink": "See how an MES system works"
   },
   "EnergyInfo": {
     "smallSubtitle": "OmniEnergy in OmniMES",

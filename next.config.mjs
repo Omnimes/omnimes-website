@@ -51,6 +51,10 @@ const nextConfig = {
       // BO-1553: dawne strony funkcji (/project/*, wyłączone 2026-05) dają 404 —
       // przenosimy ich wartość na stronę „System MES”. Przy przywróceniu funkcji usuń te wpisy.
       { source: "/pl/projekt", destination: "/pl/system-mes", permanent: true },
+      // BO-1568: osobna strona „System zarządzania produkcją” scalona z /system-mes (decyzja Martina 1.12)
+      { source: "/pl/system-zarzadzania-produkcja", destination: "/pl/system-mes", permanent: true },
+      { source: "/en/system-zarzadzania-produkcja", destination: "/en/mes-system", permanent: true },
+      { source: "/en/production-management-system", destination: "/en/mes-system", permanent: true },
       { source: "/pl/project/:path*", destination: "/pl/system-mes", permanent: true },
       { source: "/en/project", destination: "/en/mes-system", permanent: true },
       { source: "/en/project/:path*", destination: "/en/mes-system", permanent: true },

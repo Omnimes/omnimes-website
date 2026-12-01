@@ -99,11 +99,11 @@ export type MesContent = {
 
 const pl: MesContent = {
   meta: {
-    title: "System MES – system realizacji produkcji | OmniMES",
+    title: "System MES – system realizacji i zarządzania produkcją | OmniMES",
     description:
       "System MES (Manufacturing Execution System) – system realizacji i zarządzania produkcją na hali: funkcje, różnice wobec ERP i SCADA, wdrożenie i koszt. Zobacz OmniMES.",
     keywords:
-      "system MES, MES, MES system, systemy MES, system realizacji produkcji, system zarządzania produkcją, Manufacturing Execution System, system klasy MES, co to jest system MES, wdrożenie systemu MES, oprogramowanie MES, MES a ERP, OEE, ISA-95, monitoring produkcji, OmniMES",
+      "system MES, MES, MES system, systemy MES, system realizacji produkcji, system zarządzania produkcją, systemy zarządzania produkcją, program do zarządzania produkcją, oprogramowanie do zarządzania produkcją, Manufacturing Execution System, system klasy MES, co to jest system MES, wdrożenie systemu MES, oprogramowanie MES, MES a ERP, OEE, ISA-95, monitoring produkcji, OmniMES",
   },
   breadcrumbHome: "Strona główna",
   breadcrumb: "System MES",
@@ -111,7 +111,7 @@ const pl: MesContent = {
     badge: "Przewodnik po systemach MES",
     title: "System MES",
     titleHighlight: "– czym jest system realizacji produkcji i co daje fabryce",
-    lead: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji) to oprogramowanie, które prowadzi i rejestruje produkcję na hali: zbiera dane z maszyn, liczy OEE i pokazuje, co hamuje produkcję.",
+    lead: "System MES (ang. Manufacturing Execution System, po polsku system realizacji produkcji, nazywany też systemem zarządzania produkcją) to oprogramowanie, które prowadzi i rejestruje produkcję na hali: zbiera dane z maszyn, liczy OEE i pokazuje, co hamuje produkcję.",
     ctaDemo: "Zobacz demo OmniMES",
     ctaContact: "Porozmawiaj o wdrożeniu",
     facts: [
@@ -234,9 +234,35 @@ const pl: MesContent = {
           type: "p",
           text: "W praktyce MES pobiera zlecenia z ERP, a po ich wykonaniu odsyła meldunki, przyjęcia wyrobu i zużycia materiału. OmniMES ma gotowe ustawienia dla SAP Business One, enova365, Comarch Optima i XL, Symfonii i Subiekta oraz bezpośrednie połączenia z Business Central, SAP S/4HANA i Odoo.",
         },
+      ],
+    },
+    {
+      id: "system-zarzadzania-produkcja",
+      title: "System MES a system zarządzania produkcją",
+      lead: "Wiele osób szuka „systemu zarządzania produkcją”. To pojęcie obejmuje kilka klas oprogramowania – system MES jest tą, która zarządza produkcją na hali.",
+      blocks: [
+        {
+          type: "table",
+          head: ["System", "Czym zarządza", "Skala czasu", "Typowy użytkownik"],
+          rows: [
+            ["ERP", "zamówienia, magazyn, zakupy, koszty i finanse firmy", "tygodnie, miesiące", "zarząd, sprzedaż, finanse"],
+            ["MRP / MRP II", "zapotrzebowanie na materiały i zdolności produkcyjne", "dni, tygodnie", "planista, zaopatrzenie"],
+            ["APS", "szczegółowy harmonogram z ograniczeniami maszyn i ludzi", "godziny, dni", "planista produkcji"],
+            ["MES", "wykonanie zleceń na hali: maszyny, operatorzy, przestoje, jakość, partie", "minuty, zmiany", "kierownik produkcji, mistrz, operator, utrzymanie ruchu"],
+          ],
+        },
         {
           type: "p",
-          text: "Razem ERP i MES tworzą pełny [system zarządzania produkcją](/system-zarzadzania-produkcja): ERP planuje, a MES prowadzi i rozlicza wykonanie. Gdzie w tym podziale są jeszcze MRP i APS, opisaliśmy osobno.",
+          text: "MRP i APS bywają modułami ERP albo osobnymi programami. Pełny system zarządzania produkcją to zwykle para ERP i MES: ERP planuje, co, ile i na kiedy wyprodukować, a MES prowadzi zlecenia na stanowiskach, zbiera dane z maszyn i rozlicza czas, ilość i jakość. ERP nie widzi, kiedy maszyna stanęła i dlaczego zlecenie się opóźnia – to wie dopiero MES.",
+        },
+        {
+          type: "list",
+          items: [
+            "**Masz ERP, ale nie wiesz, co dzieje się na hali?** Potrzebujesz MES – ERP zostaje.",
+            "**Nie masz ERP, a produkcję prowadzisz w Excelu?** Zacznij od monitoringu maszyn i zleceń w MES, ERP możesz dodać później.",
+            "**Masz harmonogram, który rozjeżdża się z rzeczywistością?** MES pokaże realne czasy zleceń i postojów, na których oprzesz kolejny plan.",
+            "**Szukasz programu do zarządzania produkcją dla małej firmy?** Zacznij od monitoringu najważniejszych maszyn w chmurze – bez serwera i administratora.",
+          ],
         },
       ],
     },
@@ -677,7 +703,7 @@ const en: MesContent = {
     description:
       "What is an MES (Manufacturing Execution System)? Functions, MES vs ERP vs SCADA, implementation steps, costs and ROI – and how the OmniMES system works.",
     keywords:
-      "MES system, MES, manufacturing execution system, MES software, what is MES, MES vs ERP, MES implementation, OEE, ISA-95, production monitoring, shop floor system, OmniMES",
+      "MES system, MES, manufacturing execution system, production management system, production management software, MES software, what is MES, MES vs ERP, MES implementation, OEE, ISA-95, production monitoring, shop floor system, OmniMES",
   },
   breadcrumbHome: "Home",
   breadcrumb: "MES system",
@@ -685,7 +711,7 @@ const en: MesContent = {
     badge: "A practical guide to MES",
     title: "MES system",
     titleHighlight: "– what a manufacturing execution system is and what it does for your plant",
-    lead: "An MES (Manufacturing Execution System) is software that runs and records production on the shop floor: it collects data from machines, calculates OEE and shows what slows production down.",
+    lead: "An MES (Manufacturing Execution System), also called a production management system, is software that runs and records production on the shop floor: it collects data from machines, calculates OEE and shows what slows production down.",
     ctaDemo: "See the OmniMES demo",
     ctaContact: "Talk to us about implementation",
     facts: [
@@ -813,9 +839,35 @@ const en: MesContent = {
           type: "p",
           text: "In practice the MES pulls orders from ERP and, once they are done, sends back completion reports, goods receipts and material consumption. OmniMES has ready-made settings for SAP Business One and popular Polish ERPs, and direct connections to Business Central, SAP S/4HANA and Odoo.",
         },
+      ],
+    },
+    {
+      id: "production-management-system",
+      title: "MES and production management systems",
+      lead: "Many people search for a “production management system”. The term covers several classes of software – the MES is the one that manages production on the shop floor.",
+      blocks: [
+        {
+          type: "table",
+          head: ["System", "What it manages", "Time scale", "Typical user"],
+          rows: [
+            ["ERP", "orders, inventory, purchasing, costs and company finance", "weeks, months", "management, sales, finance"],
+            ["MRP / MRP II", "material requirements and production capacity", "days, weeks", "planner, purchasing"],
+            ["APS", "detailed schedule with machine and staff constraints", "hours, days", "production planner"],
+            ["MES", "order execution on the shop floor: machines, operators, downtime, quality, batches", "minutes, shifts", "production manager, supervisor, operator, maintenance"],
+          ],
+        },
         {
           type: "p",
-          text: "Together, ERP and MES make up a complete [production management system](/system-zarzadzania-produkcja): ERP plans, MES runs and accounts for execution. Where MRP and APS fit into this split is described separately.",
+          text: "MRP and APS can be ERP modules or separate tools. A complete production management system is usually the ERP and MES pair: ERP plans what, how much and by when to produce, while the MES runs orders at workstations, collects machine data and accounts for time, quantity and quality. ERP does not see when a machine stopped or why an order is late – only the MES does.",
+        },
+        {
+          type: "list",
+          items: [
+            "**You have ERP but cannot see the shop floor?** You need an MES – ERP stays.",
+            "**No ERP and production runs in spreadsheets?** Start with machine and order monitoring in an MES and add ERP later.",
+            "**Your schedule drifts away from reality?** MES shows real order and downtime durations to base the next plan on.",
+            "**Looking for production management software for a small company?** Start with monitoring of the key machines in the cloud – no server, no administrator.",
+          ],
         },
       ],
     },

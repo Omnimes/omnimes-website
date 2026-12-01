@@ -647,7 +647,6 @@
     "implementation": "Realizacje",
     "courses": "Kursy",
     "system-mes-sub": "OmniMES",
-    "system-zarzadzania-produkcja": "Zarządzanie produkcją",
     "energy": "System EMS",
     "energySub": "OmniEnergy",
     "energyTitle": "System zarządzania energią (EMS) – OmniEnergy",
@@ -1012,8 +1011,7 @@
     "title4": "Dział IT",
     "descriptionCard4": "Chmura albo własny serwer, aktualizacja z automatycznym wycofaniem, szyfrowane kopie, dziennik zdarzeń i uprawnienia przygotowane pod CRA.",
     "gateways": "Poznaj nasze bramki komunikacyjne",
-    "systemMesLink": "Zobacz, jak działa system MES",
-    "productionMgmtLink": "ERP, MES czy APS? Jak działa system zarządzania produkcją"
+    "systemMesLink": "Zobacz, jak działa system MES"
   },
   "EnergyInfo": {
     "smallSubtitle": "OmniEnergy w OmniMES",

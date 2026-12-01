@@ -1,7 +1,7 @@
 // src/app/[locale]/(marketing)/system-mes/PillarPage.tsx
-// BO-1553: szablon stron filarowych SEO. Używają go „System MES” (/pl/system-mes, /en/mes-system)
-// i od BO-1568 „System zarządzania produkcją” (/pl/system-zarzadzania-produkcja,
-// /en/production-management-system). Treść stron jest w src/data (MesContent).
+// BO-1553: szablon strony filarowej SEO „System MES” (/pl/system-mes, /en/mes-system).
+// Treść w src/data/systemMes.ts (MesContent). BO-1568: fraza „system zarządzania produkcją”
+// jest sekcją tej strony (osobna strona scalona 1.12, 301 w next.config.mjs).
 // Server component: cała treść jest w HTML z serwera.
 // 30.11: układ jak strona OmniEnergy (wyśrodkowane sekcje na przemian z tłem, duże karty,
 // zrzuty z powiększaniem, pasek CTA) w kolorach OmniMES; treść i frazy SEO bez zmian.
