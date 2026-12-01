@@ -25,7 +25,7 @@ Efektywne zarządzanie danymi z maszyn przemysłowych jest kluczowe dla predykcj
 
 ### **System OMNIMES firmy Multiprojekt**
 
-Jeśli w zakładzie nie ma jeszcze systemu zbierania danych, dobrym rozwiązaniem jest implementacja systemu MES (Manufacturing Execution System), takiego jak **OMNIMES** firmy Multiprojekt.
+Jeśli w zakładzie nie ma jeszcze systemu zbierania danych, dobrym rozwiązaniem jest implementacja [systemu MES](/pl/system-mes) (Manufacturing Execution System), takiego jak **OMNIMES** firmy Multiprojekt.
 
 #### **Czym jest OMNIMES?**
 

@@ -71,7 +71,7 @@ Wydatki na enterprise IoT wzrosły o 10% w 2024 roku, choć był to najniższy w
 
 ### Zwrot z inwestycji w MES
 
-ROI 0,25 oznacza, że firma zaoszczędzi 25% zainwestowanych środków już w pierwszym roku korzystania z systemu MES. Kluczowe obszary generujące oszczędności to:
+ROI 0,25 oznacza, że firma zaoszczędzi 25% zainwestowanych środków już w pierwszym roku korzystania z [systemu MES](/pl/system-mes). Kluczowe obszary generujące oszczędności to:
 
 **Redukcja mikroprzestojów**: Automatyczne wykrywanie i eliminacja krótkich przerw w produkcji może zwiększyć wydajność o 15-20%.
 

@@ -59,7 +59,7 @@ Wady i błędy to strata związana z koniecznością poprawiania lub wyrzucania 
 
 ## **Jak system MES pozwala na optymalizację strat Muda**
 
-Zidentyfikowanie i ograniczenie strat Muda wymaga pełnej przejrzystości procesów oraz dostępu do danych w czasie rzeczywistym. W tym zakresie niezastąpionym narzędziem jest **system MES (Manufacturing Execution System)**, który łączy świat planowania i produkcji, umożliwiając precyzyjne monitorowanie przebiegu pracy.
+Zidentyfikowanie i ograniczenie strat Muda wymaga pełnej przejrzystości procesów oraz dostępu do danych w czasie rzeczywistym. W tym zakresie niezastąpionym narzędziem jest **[system MES](/pl/system-mes) (Manufacturing Execution System)**, który łączy świat planowania i produkcji, umożliwiając precyzyjne monitorowanie przebiegu pracy.
 
 System MES pozwala automatycznie gromadzić dane z maszyn i stanowisk, śledzić postęp produkcji, analizować przestoje i identyfikować wąskie gardła. Dzięki temu można łatwo wskazać źródło marnotrawstwa i wprowadzić odpowiednie działania naprawcze. MES dostarcza również szczegółowych raportów OEE (Overall Equipment Effectiveness), pomagając zrozumieć, jak poszczególne straty wpływają na ogólną efektywność zakładu.
 

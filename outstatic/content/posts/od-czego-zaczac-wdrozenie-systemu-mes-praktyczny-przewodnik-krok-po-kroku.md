@@ -12,7 +12,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"label":"Wdrozenie","value":"wdroz
 publishedAt: '2025-11-10T09:38:00.000Z'
 ---
 
-**Od czego zacząć wdrożenie systemu MES? Praktyczny przewodnik krok po kroku**
+**Od czego zacząć wdrożenie [systemu MES](/pl/system-mes)? Praktyczny przewodnik krok po kroku**
 
 Wdrożenie systemu MES (Manufacturing Execution System) to nie tylko instalacja oprogramowania i podłączenie maszyn. To przede wszystkim proces transformacji organizacyjnej, w którym technologia staje się narzędziem do realizacji jasno zdefiniowanych celów biznesowych.
 

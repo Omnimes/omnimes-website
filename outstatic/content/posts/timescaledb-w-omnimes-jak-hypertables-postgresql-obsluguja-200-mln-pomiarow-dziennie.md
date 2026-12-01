@@ -26,7 +26,7 @@ To istotne, bo w MES typowo mamy dwa rodzaje danych:
 - **transakcyjne** (zlecenia produkcyjne, operatorzy, kontrola jakości, magazyn) — klasyczny OLTP, naturalna dziedzina PostgreSQL
 - **czasowe** (sensor readings, alarmy, OEE counters, energy metering) — wymagają innej obsługi: szybkiego appendu, kompresji, agregacji po okresach
 
-Większość systemów MES rozwiązuje to przez **dwa silniki**: PostgreSQL/MS SQL/Oracle dla OLTP, plus InfluxDB/MongoDB/ClickHouse dla danych czasowych. To działa, ale wprowadza koszty: dwa systemy do utrzymania, dwie filozofie zapytań, dwa stosy monitoringu, dwa zespoły wiedzy, dwie kopie zapasowe, dwa wektory audytu dla [NIS2](/pl/blog/nis2-i-ksc2-w-2026-jak-mes-staje-sie-elementem-cyber-compliance-polskiej-fabryki).
+Większość [systemów MES](/pl/system-mes) rozwiązuje to przez **dwa silniki**: PostgreSQL/MS SQL/Oracle dla OLTP, plus InfluxDB/MongoDB/ClickHouse dla danych czasowych. To działa, ale wprowadza koszty: dwa systemy do utrzymania, dwie filozofie zapytań, dwa stosy monitoringu, dwa zespoły wiedzy, dwie kopie zapasowe, dwa wektory audytu dla [NIS2](/pl/blog/nis2-i-ksc2-w-2026-jak-mes-staje-sie-elementem-cyber-compliance-polskiej-fabryki).
 
 TimescaleDB pozwala mieć **jeden silnik** — z dedykowanymi mechanizmami dla time-series tam, gdzie są potrzebne. Konsolidacja stacku jest realnym argumentem operacyjnym, nie tylko estetycznym.
 

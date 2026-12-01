@@ -89,7 +89,7 @@ McKinsey w analizie z 2025 roku pokazał, że w regionach o niskich kosztach pra
 
 ### 5. Integracja z MES i ERP
 
-Fabryka zarządzana przez system MES potrzebuje humanoida, który raportuje status zadania, OEE, anomalie i zużycie materiału. W 2026 roku warstwa integracji robot–MES jest **indywidualnie kodowana dla każdego wdrożenia**. Standardów branżowych na poziomie OPC UA Companion Specification dla humanoidów jeszcze nie ma.
+Fabryka zarządzana przez [system MES](/pl/system-mes) potrzebuje humanoida, który raportuje status zadania, OEE, anomalie i zużycie materiału. W 2026 roku warstwa integracji robot–MES jest **indywidualnie kodowana dla każdego wdrożenia**. Standardów branżowych na poziomie OPC UA Companion Specification dla humanoidów jeszcze nie ma.
 
 ## Co to oznacza dla Twojej fabryki — praktyczne wnioski
 

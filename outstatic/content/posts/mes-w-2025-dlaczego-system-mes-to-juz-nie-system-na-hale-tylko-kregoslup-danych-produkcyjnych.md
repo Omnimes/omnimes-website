@@ -14,7 +14,7 @@ publishedAt: '2025-12-13T22:34:57.129Z'
 
 ## System MES jako warstwa operacyjnej prawdy
 
-Jeśli w 2025 roku ktoś nadal myśli o systemie MES jako o "terminalach na stanowiskach i raportach z wydziału", to jest mniej więcej tak aktualne jak faks w integracji OT-IT. **System Manufacturing Execution System przestał być aplikacją na halę. MES stał się warstwą operacyjnej prawdy** między światem automatyki (OT) a światem biznesu (IT).
+Jeśli w 2025 roku ktoś nadal myśli o [systemie MES](/pl/system-mes) jako o "terminalach na stanowiskach i raportach z wydziału", to jest mniej więcej tak aktualne jak faks w integracji OT-IT. **System Manufacturing Execution System przestał być aplikacją na halę. MES stał się warstwą operacyjnej prawdy** między światem automatyki (OT) a światem biznesu (IT).
 
 Systemy MES w 2025 roku to platformy operacyjne, które decydują o tym, czy firma żyje z dostępności, jakości, czasu realizacji i efektywności energetycznej. System MES przestał być kosztem—stał się mechanizmem sterowania konkurencyjnością.
 

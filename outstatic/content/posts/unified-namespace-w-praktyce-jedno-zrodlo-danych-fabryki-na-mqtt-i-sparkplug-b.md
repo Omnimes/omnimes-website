@@ -83,7 +83,7 @@ Poniższe dwa akapity to nasza ocena. **MES** dostaje zdarzenia w chwili ich wys
 
 - **Ford** wybrał HiveMQ jako szkielet ogólnofirmowego systemu monitorowania IIoT dla tysięcy maszyn w każdym z kilkudziesięciu zakładów. Gopalakrishnan Rajaram, architekt systemów przemysłowych Forda, mówi o ogromnych oszczędnościach po odejściu od rozproszonej infrastruktury. Studium nie używa nazw UNS ani Sparkplug (HiveMQ, 2025).
 - **Mercedes-Benz** prowadzi na HiveMQ system diagnostyki pojazdów w 24 fabrykach: 10 tysięcy urządzeń testowych, około 470 mln wiadomości miesięcznie. Niedostępność dłuższa niż 10 minut grozi zatrzymaniem linii montażowej (HiveMQ, 2023).
-- **Eli Lilly** od 2022 roku buduje platformę łączności, w której kilkaset instrumentów laboratoryjnych i produkcyjnych publikuje dane w Sparkplug B, a platforma łączy je z systemami MES i LES (HiveMQ).
+- **Eli Lilly** od 2022 roku buduje platformę łączności, w której kilkaset instrumentów laboratoryjnych i produkcyjnych publikuje dane w Sparkplug B, a platforma łączy je z [systemami MES](/pl/system-mes) i LES (HiveMQ).
 - **Anglian Water**, największe pod względem obszaru przedsiębiorstwo wodno-kanalizacyjne w Wielkiej Brytanii, zbudowało UNS na MQTT z HiveMQ (HiveMQ, 2024). Według Novotek obejmuje on ponad 10 tysięcy obiektów i ponad milion punktów telemetrycznych (Novotek, 2025).
 
 ## Jak to wygląda w działającym MES

@@ -103,7 +103,7 @@ Przykładowa struktura danych dla maszyny produkcyjnej:
 
 ### Metodologie analityczne
 
-Skuteczna predykcja awarii w systemie MES z protokołem Sparkplug B opiera się na następujących podejściach:
+Skuteczna predykcja awarii w [systemie MES](/pl/system-mes) z protokołem Sparkplug B opiera się na następujących podejściach:
 
 **1. Statistical Process Control (SPC):**
 

@@ -58,7 +58,7 @@ Hitachi zastosowało agenta CMMS w zakładach półprzewodnikowych. Agent czyta 
 
 ### BMW i multi-agent quality control
 
-BMW testuje w Regensburgu agenta jakości, który konsumuje obrazy z wizji maszynowej oraz dane z systemu MES, koreluje defekty z parametrami procesu (temperatura formy, ciśnienie) i sam proponuje korektę receptury — zmiana wchodzi do produkcji po akceptacji inżyniera procesu. Redukcja defektów w pilotażu: **17%**.
+BMW testuje w Regensburgu agenta jakości, który konsumuje obrazy z wizji maszynowej oraz dane z [systemu MES](/pl/system-mes), koreluje defekty z parametrami procesu (temperatura formy, ciśnienie) i sam proponuje korektę receptury — zmiana wchodzi do produkcji po akceptacji inżyniera procesu. Redukcja defektów w pilotażu: **17%**.
 
 ### OmniMES i agenci operacyjni
 

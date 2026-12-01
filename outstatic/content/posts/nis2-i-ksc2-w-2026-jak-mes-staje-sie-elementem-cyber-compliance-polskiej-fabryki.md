@@ -49,7 +49,7 @@ To są obowiązki **organizacji jako całości**, ale w fabryce produkcyjnej zna
 
 ## Funkcje MES, które już dostarczają dowodów zgodności
 
-Mapując typowe moduły OmniMES (i konkurencyjnych systemów MES) na środki Art. 21:
+Mapując typowe moduły OmniMES (i konkurencyjnych [systemów MES](/pl/system-mes)) na środki Art. 21:
 
 **Dziennik audytu każdej akcji operatora** — dowód dla obowiązków 2, 6 i 9. Każde wejście do trybu serwisowego, każda zmiana parametru produkcji, każde wymuszone wyciszenie alarmu — wszystko ze znacznikiem czasu, identyfikatorem użytkownika i adresem IP. Dla audytora KSC2 jest to absolutnie kluczowe. Bez dzienników audytu nie udowodnicie ani kontroli dostępu, ani obsługi incydentów — i nie zamkniecie wymogu.
 

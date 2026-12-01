@@ -86,7 +86,7 @@ Skuteczna integracja wymaga zastosowania hierarchicznego modelu obliczeniowego, 
 **Faza 1: Zbieranie danych**
 
 - Systemy HMI dostarczają dane produkcyjne w czasie rzeczywistym
-- Integracja z systemami MES, ERP i SCADA
+- Integracja z [systemami MES](/pl/system-mes), ERP i SCADA
 
 **Faza 2: Modelowanie**
 

@@ -72,7 +72,7 @@ Asystent pisze kilkanaście zapytań SQL bezpośrednio do bazy **TimescaleDB**, 
 
 ## Dla kogo
 
-- **Właściciele i kadra MŚP** — pełny system MES sterowany rozmową, bez potrzeby zatrudniania integratora do każdej zmiany konfiguracji.
+- **Właściciele i kadra MŚP** — pełny [system MES](/pl/system-mes) sterowany rozmową, bez potrzeby zatrudniania integratora do każdej zmiany konfiguracji.
 - **Kierownicy produkcji** — analizy i raporty ad-hoc na żądanie, bez czekania na dział IT.
 - **Integratorzy** — błyskawiczna konfiguracja wdrożeń u klientów: struktura, sygnały i pulpity w kilka minut.
 

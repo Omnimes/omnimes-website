@@ -17,7 +17,7 @@ Firma Multiprojekt, lider w dziedzinie automatyki przemysłowej, miała zaszczyt
 
 ## Wykład na Temat Sztucznej Inteligencji i Big Data w MES
 
-Systemy typu MES (Manufacturing Execution System) są kluczowymi elementami nowoczesnych zakładów produkcyjnych, umożliwiając monitorowanie i kontrolowanie procesów produkcyjnych w czasie rzeczywistym. Podczas wykładu specjaliści z firmy Multiprojekt zaprezentowali, jak sztuczna inteligencja (AI) i big data mogą być zintegrowane z systemami MES, aby znacznie zwiększyć efektywność i precyzję operacji produkcyjnych.
+Systemy typu MES (Manufacturing Execution System) są kluczowymi elementami nowoczesnych zakładów produkcyjnych, umożliwiając monitorowanie i kontrolowanie procesów produkcyjnych w czasie rzeczywistym. Podczas wykładu specjaliści z firmy Multiprojekt zaprezentowali, jak sztuczna inteligencja (AI) i big data mogą być zintegrowane z [systemami MES](/pl/system-mes), aby znacznie zwiększyć efektywność i precyzję operacji produkcyjnych.
 
 ## Główne Tematy Poruszone Podczas Wykładu
 

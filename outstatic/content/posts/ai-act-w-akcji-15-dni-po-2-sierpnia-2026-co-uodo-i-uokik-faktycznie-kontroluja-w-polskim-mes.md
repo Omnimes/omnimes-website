@@ -141,7 +141,7 @@ Poniższy plan to **nasza rekomendacja**, a nie wymóg prawny.
 9. Poinformowanie przedstawicieli pracowników i pracowników przed 2 grudnia 2027 r.
 10. Aktualizacja DPIA z wykorzystaniem informacji od dostawcy.
 
-**Co powinien umieć system MES** (nasza ocena, na podstawie art. 12 i 26). Przy każdej rekomendacji lub decyzji modułu AI dotyczącej ludzi system powinien zapisywać czas zdarzenia, wersję modelu, odniesienie do danych wejściowych, wynik modelu, podjęte działanie i osobę, która je zatwierdziła lub odrzuciła. Okres przechowywania powinien być konfigurowalny i nie krótszy niż sześć miesięcy, zapis — możliwy do wyeksportowania na żądanie organu, a podpowiedzi pochodzące z AI — wyraźnie oznaczone w interfejsie.
+**Co powinien umieć [system MES](/pl/system-mes)** (nasza ocena, na podstawie art. 12 i 26). Przy każdej rekomendacji lub decyzji modułu AI dotyczącej ludzi system powinien zapisywać czas zdarzenia, wersję modelu, odniesienie do danych wejściowych, wynik modelu, podjęte działanie i osobę, która je zatwierdziła lub odrzuciła. Okres przechowywania powinien być konfigurowalny i nie krótszy niż sześć miesięcy, zapis — możliwy do wyeksportowania na żądanie organu, a podpowiedzi pochodzące z AI — wyraźnie oznaczone w interfejsie.
 
 Obowiązki dla AI wysokiego ryzyka zaczną się stosować w grudniu 2027 r., a nie w sierpniu 2026 r. Zakaz rozpoznawania emocji, obowiązki przejrzystości i RODO obowiązują już teraz.
 

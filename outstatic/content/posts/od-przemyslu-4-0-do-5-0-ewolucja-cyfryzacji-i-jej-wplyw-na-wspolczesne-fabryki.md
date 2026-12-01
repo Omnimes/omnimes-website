@@ -72,7 +72,7 @@ Każdy kolejny etap nie tyle neguje poprzedni, ile go rozszerza, odpowiadając n
 
 ### **Wpływ na cyfryzację współczesnych fabryk**
 
-- **Integracja z systemami MES/ERP:** rośnie znaczenie platform, które łączą dane produkcyjne z biznesowymi (np. OmniMES, SAP, Siemens Opcenter).
+- **Integracja z [systemami MES](/pl/system-mes)/ERP:** rośnie znaczenie platform, które łączą dane produkcyjne z biznesowymi (np. OmniMES, SAP, Siemens Opcenter).
 
 - **Nowe modele biznesowe:** subskrypcje, produkcja na żądanie, cyfrowe bliźniaki (digital twins).
 

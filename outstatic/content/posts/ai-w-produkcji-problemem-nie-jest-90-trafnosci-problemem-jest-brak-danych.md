@@ -42,7 +42,7 @@ W takim środowisku pytanie „czy AI osiągnie 90% czy 95% trafności?” jest 
 
 ![](/images/image-AwNT.png)
 
-System MES nie jest kolejnym „narzędziem IT do wdrożenia”. Jest warstwą infrastrukturalną, która umożliwia:
+[System MES](/pl/system-mes) nie jest kolejnym „narzędziem IT do wdrożenia”. Jest warstwą infrastrukturalną, która umożliwia:
 
 - ciągły pomiar parametrów produkcyjnych i energetycznych,
 

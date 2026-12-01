@@ -55,7 +55,7 @@ To obszar, w którym działa MES.
 
 ## Rola systemu OmniMES jako źródła prawdy operacyjnej
 
-System MES, taki jak OmniMES, pełni funkcję warstwy logicznej pomiędzy automatyką a warstwą wizualno-analityczną.
+[System MES](/pl/system-mes), taki jak OmniMES, pełni funkcję warstwy logicznej pomiędzy automatyką a warstwą wizualno-analityczną.
 
 OmniMES:
 

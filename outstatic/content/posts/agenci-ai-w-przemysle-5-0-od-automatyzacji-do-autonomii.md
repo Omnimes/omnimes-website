@@ -45,7 +45,7 @@ Przykładem są wdrożenia Siemens, gdzie AI wspiera optymalizację stanu maszyn
 
 ### Dynamiczne planowanie produkcji
 
-W tradycyjnych systemach MES planowanie jest statyczne lub półautomatyczne. Agenci AI wprowadzają pełną dynamikę.
+W tradycyjnych [systemach MES](/pl/system-mes) planowanie jest statyczne lub półautomatyczne. Agenci AI wprowadzają pełną dynamikę.
 
 Agenci:
 

@@ -24,7 +24,7 @@ Poniżej wyjaśniamy, po co to zrobiliśmy, jak przebiega budowa aplikacji, co p
 
 ## Każdy zakład ma pytania, których nie przewidział żaden dostawca
 
-System MES jest budowany pod to, co wspólne dla wielu zakładów: stany maszyn, OEE, zlecenia, raporty zmianowe. Na co dzień kierownik produkcji zadaje jednak pytania, które są tylko jego:
+[System MES](/pl/system-mes) jest budowany pod to, co wspólne dla wielu zakładów: stany maszyn, OEE, zlecenia, raporty zmianowe. Na co dzień kierownik produkcji zadaje jednak pytania, które są tylko jego:
 
 - ile kosztuje nas godzina postoju na tej konkretnej gilotynie, licząc po naszej stawce,
 - które zlecenie nie zdąży na termin i ile sztuk na godzinę trzeba robić, żeby jednak zdążyło,

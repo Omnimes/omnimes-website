@@ -24,7 +24,7 @@ To nie jest kwestia technologicznego trendu. To fundament nowoczesnych, zwinnych
 
 ## **Rola suwerenności danych w nowoczesnym zakładzie**
 
-Dane produkcyjne nie są zwykłym zasobem informacyjnym – to **serce operacji przemysłowych**. Napędzają systemy MES, IIoT, algorytmy AI i cyfrowe bliźniaki. Gdy ta „krew” zostanie przerwana lub przetwarzana poza kontrolą przedsiębiorstwa, zagrożenia rosną wykładniczo.
+Dane produkcyjne nie są zwykłym zasobem informacyjnym – to **serce operacji przemysłowych**. Napędzają [systemy MES](/pl/system-mes), IIoT, algorytmy AI i cyfrowe bliźniaki. Gdy ta „krew” zostanie przerwana lub przetwarzana poza kontrolą przedsiębiorstwa, zagrożenia rosną wykładniczo.
 
 Kluczowe konsekwencje braku kontroli nad danymi:
 

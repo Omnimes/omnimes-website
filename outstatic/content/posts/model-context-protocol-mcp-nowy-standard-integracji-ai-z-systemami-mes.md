@@ -18,7 +18,7 @@ Dla świata przemysłowego — operatorów MES, integratorów, dostawców SCADA 
 
 ## Problem, który MCP rozwiązuje: integracje M × N
 
-Klasyczny scenariusz integracji AI z systemem MES wygląda tak: zespół wewnętrzny (lub partner) pisze wrapper na REST API MES-a, dopasowany pod konkretny model — function calling dla GPT-4, tool use dla Claude, własna pętla dla LangChaina, plugin dla ChatGPT (deprecated od kwietnia 2024). Każdy nowy model = nowy wrapper. Każdy nowy zakład = ponowne wdrożenie. Każda zmiana w API MES = aktualizacja N wrapperów.
+Klasyczny scenariusz integracji AI z [systemem MES](/pl/system-mes) wygląda tak: zespół wewnętrzny (lub partner) pisze wrapper na REST API MES-a, dopasowany pod konkretny model — function calling dla GPT-4, tool use dla Claude, własna pętla dla LangChaina, plugin dla ChatGPT (deprecated od kwietnia 2024). Każdy nowy model = nowy wrapper. Każdy nowy zakład = ponowne wdrożenie. Każda zmiana w API MES = aktualizacja N wrapperów.
 
 To problem M × N: M modeli razy N systemów. W praktyce większość projektów AI w przemyśle utyka właśnie tutaj — nie dlatego, że LLM nie potrafi wygenerować raportu zmianowego, ale dlatego, że koszt utrzymania integracji rośnie szybciej niż wartość, którą daje agent.
 

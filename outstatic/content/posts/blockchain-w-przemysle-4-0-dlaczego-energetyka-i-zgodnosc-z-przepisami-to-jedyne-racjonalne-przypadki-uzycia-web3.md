@@ -57,7 +57,7 @@ Przemysł nie potrzebuje kolejnej rewolucji technologicznej, ale przewidywalnoś
 
 - Dane maszynowe są wysokoczęstotliwościowe i objętościowe
 - Przechowywanie on-chain jest zbyt drogie
-- Systemy MES, EMS, SCADA już doskonale radzą sobie z przechowywaniem
+- [Systemy MES](/pl/system-mes), EMS, SCADA już doskonale radzą sobie z przechowywaniem
 - Blockchain dodaje wartość tylko tam, gdzie zaufanie jednej strony jest niewystarczające
 
 **Praktyczny przykład: Tokenizacja energii**

@@ -64,7 +64,7 @@ Dzięki takim rozwiązaniom nawet starsze maszyny mogą zostać włączone w arc
 
 # System MES jako jedno źródło prawdy
 
-Najważniejszym elementem całej architektury jest system MES, który zbiera dane ze wszystkich maszyn, urządzeń i systemów w jednym miejscu. To właśnie tutaj informacje są porządkowane, analizowane i prezentowane w kontekście produkcji.
+Najważniejszym elementem całej architektury jest [system MES](/pl/system-mes), który zbiera dane ze wszystkich maszyn, urządzeń i systemów w jednym miejscu. To właśnie tutaj informacje są porządkowane, analizowane i prezentowane w kontekście produkcji.
 
 System MES nie tylko zapisuje dane, ale przypisuje je do konkretnych zleceń, operatorów, zmian i produktów. Dzięki temu możliwe jest obliczanie wskaźników efektywności, takich jak OEE, analiza przestojów, kontrola wydajności oraz porównywanie wyników między liniami produkcyjnymi.
 

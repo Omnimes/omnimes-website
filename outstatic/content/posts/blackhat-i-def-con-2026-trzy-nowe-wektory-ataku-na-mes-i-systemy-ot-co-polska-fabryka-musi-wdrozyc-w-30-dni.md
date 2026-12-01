@@ -14,7 +14,7 @@ publishedAt: '2026-08-24T08:00:00.000Z'
 
 *Artykuł poprawiony 6 października 2026 r. Pierwsza wersja zawierała nieprawdziwe informacje o prezentacjach, podatnościach i pakietach oprogramowania.*
 
-Black Hat USA 2026 trwał od 1 do 6 sierpnia w Mandalay Bay w Las Vegas, a prelekcje odbyły się 5 i 6 sierpnia. Od 6 do 9 sierpnia w Las Vegas Convention Center odbywał się DEF CON 34. Z obu programów wybraliśmy trzy wątki, które bezpośrednio dotyczą sieci OT i otoczenia systemu MES w zakładzie produkcyjnym:
+Black Hat USA 2026 trwał od 1 do 6 sierpnia w Mandalay Bay w Las Vegas, a prelekcje odbyły się 5 i 6 sierpnia. Od 6 do 9 sierpnia w Las Vegas Convention Center odbywał się DEF CON 34. Z obu programów wybraliśmy trzy wątki, które bezpośrednio dotyczą sieci OT i otoczenia [systemu MES](/pl/system-mes) w zakładzie produkcyjnym:
 
 1. przebieg ataku na polską energetykę i firmę produkcyjną z 29 grudnia 2025 r.,
 2. słabości protokołów przemysłowych i oprogramowania inżynierskiego,

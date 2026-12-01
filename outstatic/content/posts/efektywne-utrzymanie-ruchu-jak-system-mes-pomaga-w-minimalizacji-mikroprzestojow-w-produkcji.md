@@ -38,7 +38,7 @@ Przykładem protokołu komunikacyjnego, który zapewnia integralność danych, j
 
 ## **MES jako narzędzie do kontroli i redukcji przestojów**
 
-Wdrożenie systemu MES zapewnia pełną widoczność procesów produkcyjnych. W praktyce oznacza to:
+Wdrożenie [systemu MES](/pl/system-mes) zapewnia pełną widoczność procesów produkcyjnych. W praktyce oznacza to:
 
 - monitoring stanu maszyn w czasie rzeczywistym – operatorzy i kierownicy natychmiast widzą, kiedy urządzenie pracuje nieefektywnie,
 - automatyczną rejestrację zdarzeń – każde zatrzymanie maszyny, nawet krótkie, zostaje odnotowane,

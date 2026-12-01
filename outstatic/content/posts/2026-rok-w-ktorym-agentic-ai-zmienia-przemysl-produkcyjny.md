@@ -145,7 +145,7 @@ Chodzi przede wszystkim o połączenie:
 
 - maszyn produkcyjnych,
 
-- systemów MES,
+- [systemów MES](/pl/system-mes),
 
 - systemów ERP,
 

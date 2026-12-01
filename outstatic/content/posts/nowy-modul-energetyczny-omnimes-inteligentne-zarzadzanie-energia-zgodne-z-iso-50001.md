@@ -12,7 +12,7 @@ tags: [{"value":"omniEnergy","label":"OmniEnergy"},{"value":"odnawialneZrodlaEne
 publishedAt: '2025-11-03T09:00:52.000Z'
 ---
 
-W czasach, gdy koszty energii elektrycznej rosną szybciej niż marże produkcyjne, firmy coraz częściej poszukują sposobów na trwałe obniżenie zużycia mediów. Odpowiedzią na te potrzeby jest nowy **moduł energetyczny w systemie OmniMES**, który pełni funkcję **systemu EMS (Energy Management System)**. Dzięki niemu przedsiębiorstwa mogą monitorować, analizować i optymalizować zużycie energii w całym zakładzie — w oparciu o dane, które już są wykorzystywane w systemie MES.
+W czasach, gdy koszty energii elektrycznej rosną szybciej niż marże produkcyjne, firmy coraz częściej poszukują sposobów na trwałe obniżenie zużycia mediów. Odpowiedzią na te potrzeby jest nowy **moduł energetyczny w systemie OmniMES**, który pełni funkcję **systemu EMS (Energy Management System)**. Dzięki niemu przedsiębiorstwa mogą monitorować, analizować i optymalizować zużycie energii w całym zakładzie — w oparciu o dane, które już są wykorzystywane w [systemie MES](/pl/system-mes).
 
 To oznacza, że **nie trzeba podłączać czujników ani urządzeń pomiarowych dwukrotnie** — te same dane mogą pracować jednocześnie na potrzeby MES i EMS, co znacząco skraca czas wdrożenia i obniża jego koszt.
 

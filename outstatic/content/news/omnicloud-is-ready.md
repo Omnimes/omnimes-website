@@ -43,6 +43,6 @@ i przekonaj się, jak łatwo technologia chmurowa może usprawnić zarządzanie 
 W dniach **4–6 listopada** zapraszamy do odwiedzenia naszego stoiska **Multiprojekt (F2.34)** podczas **Warsaw Industry Week** w **Ptak Warsaw Expo**.\
 To doskonała okazja do wymiany doświadczeń i uzyskania **specjalnego kodu rabatowego na system OmniMES**, ważnego do końca roku.
 
-**OmniCloud – system MES w chmurze, który uruchomisz w zaledwie 10 minut.**
+**OmniCloud – [system MES](/pl/system-mes) w chmurze, który uruchomisz w zaledwie 10 minut.**
 
 Masz pytania? [Skontaktuj się z nami](https://www.omnimes.com/pl/kontakt) – nasi eksperci przeprowadzą Cię przez cały proces wdrożenia.

@@ -88,7 +88,7 @@ MongoDB to nierelacyjna baza danych dokumentowych, która przechowuje dane w for
 
 - **Przechowywanie danych o maszynach:** Informacje o typach maszyn, konfiguracjach, historii napraw.
 - **Przechowywanie danych z IoT:** MongoDB może przechowywać dane z urządzeń IoT, takich jak sensory lub kontrolery.
-- **Systemy MES:** MongoDB jest wykorzystywana jako centralna baza danych w systemach zarządzania produkcją.
+- **[Systemy MES](/pl/system-mes):** MongoDB jest wykorzystywana jako centralna baza danych w systemach zarządzania produkcją.
 
 ---
 
