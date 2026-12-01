@@ -51,6 +51,15 @@ export const WhatIsOmnimes = () => {
               {t("systemMesLink")}
             </Link>
           </div>
+          {/* BO-1568: link do strony pod frazę „system zarządzania produkcją” */}
+          <p className="mt-4 text-center">
+            <Link
+              href="/system-zarzadzania-produkcja"
+              className="font-medium text-[#1769e8] underline decoration-[#1769e8]/40 underline-offset-2 hover:decoration-[#1769e8] dark:text-[#7cb8ff]"
+            >
+              {t("productionMgmtLink")}
+            </Link>
+          </p>
         </div>
 
         {/* Prawa kolumna – 4 kafelki w układzie 2×2 */}

@@ -1,8 +1,8 @@
 {
   "Metadata": {
     "title": "OmniMES – system MES: monitoring maszyn, OEE i energia",
-    "description": "System MES z modułem energii: OEE i przestoje na żywo, zlecenia z ERP, utrzymanie ruchu, identyfikowalność partii, kWh na sztukę i asystent AI. W chmurze lub na Twoim serwerze.",
-    "keywords": "system MES, system realizacji produkcji, OmniMES, monitoring maszyn, OEE, ISO 22400, przestoje maszyn, mikroprzestoje, integracja ERP, harmonogram produkcji, utrzymanie ruchu, MTBF, MTTR, identyfikowalność partii, genealogia partii, wycofanie produktu, kWh na sztukę, zarządzanie energią, ISO 50001, ISO 50006, ślad węglowy, ESRS, asystent AI, MCP, Przemysł 4.0, cyfryzacja produkcji",
+    "description": "System MES do zarządzania produkcją, z modułem energii: OEE i przestoje na żywo, zlecenia z ERP, utrzymanie ruchu, partie, kWh na sztukę i asystent AI. W chmurze lub na serwerze.",
+    "keywords": "system MES, MES, MES system, system realizacji produkcji, system zarządzania produkcją, oprogramowanie MES, OmniMES, monitoring maszyn, OEE, ISO 22400, przestoje maszyn, mikroprzestoje, integracja ERP, harmonogram produkcji, utrzymanie ruchu, MTBF, MTTR, identyfikowalność partii, genealogia partii, wycofanie produktu, kWh na sztukę, zarządzanie energią, ISO 50001, ISO 50006, ślad węglowy, ESRS, asystent AI, MCP, Przemysł 4.0, cyfryzacja produkcji",
     "postNotFound": "Artykułu nie znaleziono",
     "blog_title": "Blog – system MES i Przemysł 4.0 w praktyce | OmniMES",
     "blog_desc": "Odkryj świat OmniMES i Przemysłu 4.0 na naszym blogu! Eksploruj innowacyjne treści, zgłębiaj tajniki efektywności produkcyjnej i nowoczesnych technologii.",
@@ -647,6 +647,7 @@
     "implementation": "Realizacje",
     "courses": "Kursy",
     "system-mes-sub": "OmniMES",
+    "system-zarzadzania-produkcja": "Zarządzanie produkcją",
     "energy": "System EMS",
     "energySub": "OmniEnergy",
     "energyTitle": "System zarządzania energią (EMS) – OmniEnergy",
@@ -755,7 +756,7 @@
   "HeroSection": {
     "SubTitle3": "Zobacz jak działa Omnicloud",
     "playAria": "Odtwórz wideo prezentacyjne platformy Omnicloud",
-    "heroKicker": "OmniMES – system MES",
+    "heroKicker": "OmniMES – system MES do zarządzania produkcją",
     "heroTitle": "Zobacz, co zatrzymuje produkcję",
     "heroTitleHighlight": "i ile energii zużywa każda sztuka",
     "heroSubtitle": "OmniMES to system realizacji produkcji (MES), który zbiera dane bezpośrednio z maszyn i liczników energii, a o wyniki zapytasz swojego asystenta AI.",
@@ -1011,7 +1012,8 @@
     "title4": "Dział IT",
     "descriptionCard4": "Chmura albo własny serwer, aktualizacja z automatycznym wycofaniem, szyfrowane kopie, dziennik zdarzeń i uprawnienia przygotowane pod CRA.",
     "gateways": "Poznaj nasze bramki komunikacyjne",
-    "systemMesLink": "Zobacz, jak działa system MES"
+    "systemMesLink": "Zobacz, jak działa system MES",
+    "productionMgmtLink": "ERP, MES czy APS? Jak działa system zarządzania produkcją"
   },
   "EnergyInfo": {
     "smallSubtitle": "OmniEnergy w OmniMES",

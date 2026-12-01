@@ -58,6 +58,11 @@ export const pathnames = {
     en: "/mes-system",
     pl: "/system-mes",
   },
+  // BO-1568: fraza „system zarządzania produkcją” (ERP, MRP, APS, MES — prowadzi do /system-mes)
+  "/system-zarzadzania-produkcja": {
+    en: "/production-management-system",
+    pl: "/system-zarzadzania-produkcja",
+  },
   // BO-1559: polski adres listy realizacji; wpisy zostają pod /pl/implementation/<slug>
   "/implementation": {
     en: "/implementation",

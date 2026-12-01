@@ -101,9 +101,9 @@ const pl: MesContent = {
   meta: {
     title: "System MES – system realizacji produkcji | OmniMES",
     description:
-      "System MES (Manufacturing Execution System) – co to jest, jakie ma funkcje, czym różni się od ERP i SCADA, jak przebiega wdrożenie i ile kosztuje. Zobacz OmniMES.",
+      "System MES (Manufacturing Execution System) – system realizacji i zarządzania produkcją na hali: funkcje, różnice wobec ERP i SCADA, wdrożenie i koszt. Zobacz OmniMES.",
     keywords:
-      "system MES, MES, MES system, systemy MES, system realizacji produkcji, Manufacturing Execution System, system klasy MES, co to jest system MES, wdrożenie systemu MES, oprogramowanie MES, MES a ERP, OEE, ISA-95, monitoring produkcji, OmniMES",
+      "system MES, MES, MES system, systemy MES, system realizacji produkcji, system zarządzania produkcją, Manufacturing Execution System, system klasy MES, co to jest system MES, wdrożenie systemu MES, oprogramowanie MES, MES a ERP, OEE, ISA-95, monitoring produkcji, OmniMES",
   },
   breadcrumbHome: "Strona główna",
   breadcrumb: "System MES",
@@ -233,6 +233,10 @@ const pl: MesContent = {
         {
           type: "p",
           text: "W praktyce MES pobiera zlecenia z ERP, a po ich wykonaniu odsyła meldunki, przyjęcia wyrobu i zużycia materiału. OmniMES ma gotowe ustawienia dla SAP Business One, enova365, Comarch Optima i XL, Symfonii i Subiekta oraz bezpośrednie połączenia z Business Central, SAP S/4HANA i Odoo.",
+        },
+        {
+          type: "p",
+          text: "Razem ERP i MES tworzą pełny [system zarządzania produkcją](/system-zarzadzania-produkcja): ERP planuje, a MES prowadzi i rozlicza wykonanie. Gdzie w tym podziale są jeszcze MRP i APS, opisaliśmy osobno.",
         },
       ],
     },
@@ -613,6 +617,10 @@ const pl: MesContent = {
       a: "Tak, jeśli zaczyna się od zakresu, który szybko się zwraca: automatycznego monitoringu najważniejszych maszyn i OEE w modelu chmurowym. Nie trzeba wtedy kupować serwera ani zatrudniać administratora, a kolejne moduły dodaje się, gdy pierwsze przynoszą wynik.",
     },
     {
+      q: "Czy system MES to system zarządzania produkcją?",
+      a: "Tak – to ta część systemu zarządzania produkcją, która odpowiada za wykonanie. ERP planuje zamówienia i materiały, a MES zarządza produkcją na hali: przekazuje zlecenia na maszyny, zbiera dane, liczy OEE i odsyła wyniki do ERP. Dlatego system MES bywa nazywany systemem zarządzania produkcją albo systemem realizacji produkcji.",
+    },
+    {
       q: "Czy do MES podłączę stare maszyny?",
       a: "Tak. Sterownika nie trzeba wymieniać ani przeprogramowywać. Starsze maszyny podłącza się przez bramki komunikacyjne, które obsługują ponad 300 protokołów (m.in. S7, Modbus, OPC UA) i wysyłają dane do systemu MES przez MQTT.",
     },
@@ -804,6 +812,10 @@ const en: MesContent = {
         {
           type: "p",
           text: "In practice the MES pulls orders from ERP and, once they are done, sends back completion reports, goods receipts and material consumption. OmniMES has ready-made settings for SAP Business One and popular Polish ERPs, and direct connections to Business Central, SAP S/4HANA and Odoo.",
+        },
+        {
+          type: "p",
+          text: "Together, ERP and MES make up a complete [production management system](/system-zarzadzania-produkcja): ERP plans, MES runs and accounts for execution. Where MRP and APS fit into this split is described separately.",
         },
       ],
     },
@@ -1182,6 +1194,10 @@ const en: MesContent = {
     {
       q: "Is an MES worth it for a small manufacturer?",
       a: "Yes, if you start with the scope that pays back fastest: automatic monitoring of key machines and OEE in the cloud. You need no server or administrator, and you add modules once the first ones deliver results.",
+    },
+    {
+      q: "Is an MES a production management system?",
+      a: "Yes – it is the part of a production management system responsible for execution. ERP plans orders and materials, while the MES manages production on the shop floor: it sends orders to machines, collects data, calculates OEE and reports results back to ERP.",
     },
     {
       q: "Can I connect old machines to an MES?",
