@@ -4,7 +4,7 @@
 import { productionManagementContent } from "@/data/systemZarzadzaniaProdukcja"
 import { setRequestLocale } from "next-intl/server"
 
-import { PillarPage, pillarMetadata } from "../system-mes/PillarPage"
+import { pillarMetadata, PillarPage } from "../system-mes/PillarPage"
 
 const PATH = "/system-zarzadzania-produkcja"
 

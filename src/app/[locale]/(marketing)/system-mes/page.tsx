@@ -4,7 +4,7 @@
 import { systemMesContent } from "@/data/systemMes"
 import { setRequestLocale } from "next-intl/server"
 
-import { PillarPage, pillarMetadata } from "./PillarPage"
+import { pillarMetadata, PillarPage } from "./PillarPage"
 
 const PATH = "/system-mes"
 
