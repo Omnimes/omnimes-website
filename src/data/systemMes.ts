@@ -245,10 +245,30 @@ const pl: MesContent = {
           type: "table",
           head: ["System", "Czym zarządza", "Skala czasu", "Typowy użytkownik"],
           rows: [
-            ["ERP", "zamówienia, magazyn, zakupy, koszty i finanse firmy", "tygodnie, miesiące", "zarząd, sprzedaż, finanse"],
-            ["MRP / MRP II", "zapotrzebowanie na materiały i zdolności produkcyjne", "dni, tygodnie", "planista, zaopatrzenie"],
-            ["APS", "szczegółowy harmonogram z ograniczeniami maszyn i ludzi", "godziny, dni", "planista produkcji"],
-            ["MES", "wykonanie zleceń na hali: maszyny, operatorzy, przestoje, jakość, partie", "minuty, zmiany", "kierownik produkcji, mistrz, operator, utrzymanie ruchu"],
+            [
+              "ERP",
+              "zamówienia, magazyn, zakupy, koszty i finanse firmy",
+              "tygodnie, miesiące",
+              "zarząd, sprzedaż, finanse",
+            ],
+            [
+              "MRP / MRP II",
+              "zapotrzebowanie na materiały i zdolności produkcyjne",
+              "dni, tygodnie",
+              "planista, zaopatrzenie",
+            ],
+            [
+              "APS",
+              "szczegółowy harmonogram z ograniczeniami maszyn i ludzi",
+              "godziny, dni",
+              "planista produkcji",
+            ],
+            [
+              "MES",
+              "wykonanie zleceń na hali: maszyny, operatorzy, przestoje, jakość, partie",
+              "minuty, zmiany",
+              "kierownik produkcji, mistrz, operator, utrzymanie ruchu",
+            ],
           ],
         },
         {
@@ -850,10 +870,30 @@ const en: MesContent = {
           type: "table",
           head: ["System", "What it manages", "Time scale", "Typical user"],
           rows: [
-            ["ERP", "orders, inventory, purchasing, costs and company finance", "weeks, months", "management, sales, finance"],
-            ["MRP / MRP II", "material requirements and production capacity", "days, weeks", "planner, purchasing"],
-            ["APS", "detailed schedule with machine and staff constraints", "hours, days", "production planner"],
-            ["MES", "order execution on the shop floor: machines, operators, downtime, quality, batches", "minutes, shifts", "production manager, supervisor, operator, maintenance"],
+            [
+              "ERP",
+              "orders, inventory, purchasing, costs and company finance",
+              "weeks, months",
+              "management, sales, finance",
+            ],
+            [
+              "MRP / MRP II",
+              "material requirements and production capacity",
+              "days, weeks",
+              "planner, purchasing",
+            ],
+            [
+              "APS",
+              "detailed schedule with machine and staff constraints",
+              "hours, days",
+              "production planner",
+            ],
+            [
+              "MES",
+              "order execution on the shop floor: machines, operators, downtime, quality, batches",
+              "minutes, shifts",
+              "production manager, supervisor, operator, maintenance",
+            ],
           ],
         },
         {

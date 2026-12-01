@@ -17,13 +17,7 @@ export const Footer = () => {
   const locale = useLocale()
   const tl = useTranslations("HeaderLinks")
   // BO-1558: kolumny Produkt / Firma / Kontakt z danymi firmy
-  const product = [
-    "system-mes",
-    "omnienergy",
-    "implementation",
-    "offer",
-    "changelog",
-  ]
+  const product = ["system-mes", "omnienergy", "implementation", "offer", "changelog"]
   const company = ["about", "news", "blog", "faq", "security", "contact"]
   const legal = ["privacy-policy", "terms", "tags"]
   const linkClass =
