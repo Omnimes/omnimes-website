@@ -99,7 +99,7 @@ export type MesContent = {
 
 const pl: MesContent = {
   meta: {
-    title: "System MES – system realizacji i zarządzania produkcją | OmniMES",
+    title: "System MES – system realizacji produkcji | OmniMES",
     description:
       "System MES (Manufacturing Execution System) – system realizacji i zarządzania produkcją na hali: funkcje, różnice wobec ERP i SCADA, wdrożenie i koszt. Zobacz OmniMES.",
     keywords:
