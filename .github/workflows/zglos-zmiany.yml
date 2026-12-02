@@ -1,0 +1,55 @@
+# BO-1576: po udanym wdrożeniu produkcyjnym na Vercelu zgłoś wyszukiwarkom nowe, zmienione
+# i usunięte strony (IndexNow; Google Search Console — ponowne przesłanie mapy witryny).
+# Opis i mapowanie plików na adresy: scripts/zglos-zmiany.mjs.
+name: Zgłoś zmiany do wyszukiwarek
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      od:
+        description: "Commit poprzedniego wdrożenia (puste = znajdź sam)"
+        required: false
+      proba:
+        description: "Tylko wypisz adresy, nic nie wysyłaj"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  deployments: read
+
+concurrency:
+  group: zglos-zmiany
+  cancel-in-progress: false
+
+jobs:
+  zglos:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Zgłoś zmienione adresy
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEPLOYMENT_ID: ${{ github.event.deployment.id }}
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          OD: ${{ inputs.od }}
+          PROBA: ${{ inputs.proba }}
+        run: |
+          args=()
+          [ -n "$OD" ] && args+=(--od "$OD")
+          [ "$PROBA" = "true" ] && args+=(--proba)
+          node scripts/zglos-zmiany.mjs "${args[@]}"
