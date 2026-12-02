@@ -1,4 +1,5 @@
 import { Metadata } from "next"
+import { notFound } from "next/navigation"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import ListLayout from "@/layouts/ListLayoutWithTags"
 import { slug } from "github-slugger"
@@ -32,6 +33,10 @@ export async function generateMetadata({
   }
   return genPageMetadata(obj)
 }
+
+// BO-1582: tylko tagi z buildu. Tag bez wpisów w danym języku (np. /en/tags/<tag PL>) renderował się
+// na żądanie — na Vercelu 500, a wcześniej 200 z napisem „nie znaleziono” (pozorny 404 w GSC).
+export const dynamicParams = false
 
 export async function generateStaticParams({
   params,
@@ -108,11 +113,10 @@ export default async function TagPage({
 }) {
   const { locale, tag } = await params
   setRequestLocale(locale)
-  const t = await getTranslations("Tag")
   const tags = (await getDataTags(locale)) as { value: string; label: string; count: number }[]
-  if (tags?.length == 0 || !tags) return <p className="mt-10 text-center">{t("notFound")}</p>
+  if (tags?.length == 0 || !tags) notFound()
   const posts = await getData(locale, tag)
-  if (posts?.length == 0 || !posts) return <p className="mt-10 text-center">{t("notFound")}</p>
+  if (posts?.length == 0 || !posts) notFound()
 
   return <ListLayout posts={posts} tags={tags} tag={tag} />
 }
