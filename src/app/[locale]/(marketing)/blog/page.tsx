@@ -13,7 +13,10 @@ export type ExtendedOstDocument = OstDocument & {
   /** BO-1559: realizacje — wdrożenie w liczbach, części oddzielone „ · ” */
   facts?: string
 }
-export const revalidate = 3600
+// BO-1589: jak /pl/aktualnosci — świeży render listy na Vercelu (ISR + load() z Outstatic) dawał 500
+// zaraz po wdrożeniu. Treść zmienia się tylko commitem = nowym wdrożeniem, więc lista jest statyczna.
+export const dynamic = "force-static"
+export const revalidate = false
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const resolvedParams = await params
