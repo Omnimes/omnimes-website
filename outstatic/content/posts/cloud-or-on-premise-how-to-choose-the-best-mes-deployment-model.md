@@ -75,7 +75,7 @@ Companies looking to start digitalization quickly and cost-effectively can choos
 ### Choose the Model That Grows With Your Production
 
 Digital transformation in manufacturing is not only about implementing an [MES system](/en/mes-system) but also about choosing the right operational model for the whole production management system.\
-Whether your company values **speed and simplicity** (cloud) or **security and control** (on-premise), **OmniMES** gives you both — within one unified and proven platform.
+Whether your company values **speed and simplicity** (cloud) or **security and control** (on-premise), **OmniMES** gives you both — within one unified and proven platform. The deployment model is just one selection criterion — the others are in the checklist [How to choose an MES system?](/en/mes-system#how-to-choose-mes).
 
 Discover which deployment model best suits your factory — book a presentation of [**OmniMES**](/en/contact), or try our cloud version yourself:\
 [**OmniCloud**](https://cloud.omnimes.com/) **– easy production management**.

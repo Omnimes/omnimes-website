@@ -218,6 +218,8 @@ Badania przeprowadzone przez Boston Consulting Group w 2024 roku na grupie 500 p
 
 ## Wybór odpowiedniego systemu MES
 
+Gotową listę kontrolną z dziewięcioma kryteriami i pytaniami do dostawcy znajdziesz w części [Jak wybrać system MES?](/pl/system-mes#jak-wybrac-system-mes) na stronie o systemie MES.
+
 ### Kryteria selekcji
 
 **Funkcjonalność techniczna:**

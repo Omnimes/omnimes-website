@@ -65,6 +65,6 @@ Dzięki temu każdy zakład może wybrać rozwiązanie dopasowane do swojego poz
 
 ## **Wybierz model, który rozwija Twoją produkcję**
 
-Cyfryzacja produkcji to nie tylko wdrożenie [systemu MES](/pl/system-mes), ale też decyzja, gdzie ten system zarządzania produkcją będzie działał: w chmurze czy na serwerze w zakładzie. Niezależnie od tego, czy Twoja firma stawia na szybkość i prostotę chmury, czy na bezpieczeństwo i kontrolę środowiska lokalnego, **OmniMES** daje Ci obie możliwości w ramach jednej, sprawdzonej platformy.
+Cyfryzacja produkcji to nie tylko wdrożenie [systemu MES](/pl/system-mes), ale też decyzja, gdzie ten system zarządzania produkcją będzie działał: w chmurze czy na serwerze w zakładzie. Niezależnie od tego, czy Twoja firma stawia na szybkość i prostotę chmury, czy na bezpieczeństwo i kontrolę środowiska lokalnego, **OmniMES** daje Ci obie możliwości w ramach jednej, sprawdzonej platformy. Model wdrożenia to jedno z kryteriów wyboru — pozostałe zebraliśmy w liście kontrolnej [Jak wybrać system MES?](/pl/system-mes#jak-wybrac-system-mes).
 
 **Dowiedz się, który model wdrożenia będzie najlepszy dla Twojej firmy – umów prezentację [OmniMES](/pl/kontakt) lub sam sprawdź naszą chmurę –[OmniCloud (](https://cloud.omnimes.com/)[OmniCloud - easy production management](https://cloud.omnimes.com/)[)](https://cloud.omnimes.com/)**

@@ -275,6 +275,8 @@ Implementing an MES with real-time analytics in the engine plant delivered:
 
 ## Choosing the Right MES
 
+For a ready checklist with nine criteria and questions to ask the vendor, see [How to choose an MES system?](/en/mes-system#how-to-choose-mes) on our MES system page.
+
 ### Selection criteria
 
 **Technical functionality:**
