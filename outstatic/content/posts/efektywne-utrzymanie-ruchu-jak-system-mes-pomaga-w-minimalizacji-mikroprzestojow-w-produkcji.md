@@ -16,6 +16,8 @@ publishedAt: '2025-10-01T06:49:45.914Z'
 
 W nowoczesnych zakładach produkcyjnych każda sekunda pracy maszyn ma znaczenie. Nawet krótkie, pozornie nieistotne przerwy – tzw. mikroprzestoje – w skali całej linii mogą generować znaczne straty. Badania (Aberdeen Research) wskazują, że nieplanowane przestoje mogą kosztować firmy produkcyjne od kilkuset do nawet kilku tysięcy dolarów na minutę. To jeden z powodów, dla których coraz więcej przedsiębiorstw wdraża systemy klasy MES (Manufacturing Execution System). Wspierają one utrzymanie ruchu, umożliwiają analizę pracy maszyn w czasie rzeczywistym i pozwalają zminimalizować negatywny wpływ mikroprzestojów.
 
+W tym wpisie skupiamy się na jednym zastosowaniu: wykrywaniu i ograniczaniu mikroprzestojów w utrzymaniu ruchu. Czym jest system MES, jak działa i jak go wybrać, opisujemy na stronie [System MES – system realizacji produkcji](/pl/system-mes).
+
 ## **Mikroprzestoje – niewidoczny problem dużej skali**
 
 Mikroprzestoje to krótkie, powtarzające się zakłócenia w pracy maszyn. Zdarzają się np. wtedy, gdy materiał zacina się w podajniku, operator czeka na restart urządzenia albo czujnik sygnalizuje błąd, który szybko znika. Pojedyncze zdarzenie trwa tylko kilka sekund i z pozoru wydaje się nieistotne. Jednak w skali miesiąca czy roku mogą odpowiadać nawet za **kilkanaście procent utraconej wydajności**. To realna strata finansowa, której firmy często nie dostrzegają.
