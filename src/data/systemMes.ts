@@ -672,28 +672,8 @@ const pl: MesContent = {
           text: "OmniMES to system realizacji produkcji rozwijany w Polsce przez firmę Multiprojekt. Zbiera dane bezpośrednio z maszyn i liczników energii, prowadzi zlecenia od ERP do meldunku, a stany maszyn, przestoje, OEE, jakość i koszt energii na sztukę pokazuje na żywo. Działa w chmurze albo na Twoim serwerze.",
         },
         {
-          type: "cards",
-          items: [
-            {
-              title: "Otwarte standardy",
-              icon: "blocks",
-              body: "MQTT z pełnym Sparkplug B, PostgreSQL z TimescaleDB, API z opisem OpenAPI. Twoje dane nie są zamknięte w jednym formacie.",
-              href: "/blog/omnimes-i-architektura-mikrouslug-fundament-elastycznego-systemu-klasy-mes",
-              linkLabel: "Architektura OmniMES",
-            },
-            {
-              title: "Bezpieczeństwo i zgodność",
-              icon: "shield",
-              body: "Uprawnienia sprawdzane przez serwer, niezmienialny dziennik zdarzeń, szyfrowane kopie i proces wydań przygotowany pod Cyber Resilience Act.",
-              href: "/security",
-              linkLabel: "Bezpieczeństwo OmniMES",
-            },
-            {
-              title: "Asystent AI pod kontrolą",
-              icon: "bot",
-              body: "Asystent odpowiada na pytania o produkcję i przygotowuje plany, a zmiany czekają na zatwierdzenie człowieka. Model do wyboru, także lokalny.",
-            },
-          ],
+          type: "p",
+          text: "Niżej: co OmniMES daje zarządowi i jak każdą z tych korzyści sprawdzi dział IT. Budowę systemu szczegółowo opisuje artykuł [OmniMES i architektura mikrousług](/blog/omnimes-i-architektura-mikrouslug-fundament-elastycznego-systemu-klasy-mes).",
         },
       ],
     },
@@ -1363,28 +1343,8 @@ const en: MesContent = {
           text: "OmniMES is a manufacturing execution system developed in Poland by Multiprojekt. It collects data directly from machines and energy meters, runs orders from ERP to completion report and shows machine states, downtime, OEE, quality and energy cost per unit live. It runs in the cloud or on your own server.",
         },
         {
-          type: "cards",
-          items: [
-            {
-              title: "Open standards",
-              icon: "blocks",
-              body: "MQTT with full Sparkplug B, PostgreSQL with TimescaleDB and an API described in OpenAPI. Your data is not locked into one format.",
-              href: "/blog/omnimes-and-microservice-architecture-the-foundation-of-a-flexible-mes-system",
-              linkLabel: "OmniMES architecture",
-            },
-            {
-              title: "Security and compliance",
-              icon: "shield",
-              body: "Server-side permissions, a tamper-proof audit log, encrypted backups and a release process prepared for the Cyber Resilience Act.",
-              href: "/security",
-              linkLabel: "OmniMES security",
-            },
-            {
-              title: "AI assistant under control",
-              icon: "bot",
-              body: "The assistant answers production questions and prepares plans, while changes wait for human approval. Choose your model, including a local one.",
-            },
-          ],
+          type: "p",
+          text: "Below: what OmniMES gives management and how IT can verify each of those benefits. The system design is described in detail in [OmniMES and microservice architecture](/blog/omnimes-and-microservice-architecture-the-foundation-of-a-flexible-mes-system).",
         },
       ],
     },

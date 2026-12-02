@@ -85,8 +85,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           BO-1557: strona krótsza o ok. 30% — zdjęte sekcje z treścią na podstronach: lista modułów
           (Feature → /system-mes), energia szczegółowo (InfoEnergyData → /omnienergy), „Co nowego”
           (WhatsNew — przywrócone w BO-1566) i druga sekcja o chmurze (InfoOmniCloud; zostaje „Chmura czy
-          własny serwer” z kartą OmniCloud) oraz sekcja dla IT (TechTrust — do przeniesienia na
-          /system-mes). Komponenty zostają w repo. */}
+          własny serwer” z kartą OmniCloud) oraz sekcja dla IT (TechTrust — od BO-1562 na /system-mes).
+          Komponenty zostają w repo. */}
       <div className="home-section px-3 sm:px-0">
         <WhatIsOmnimes />
       </div>

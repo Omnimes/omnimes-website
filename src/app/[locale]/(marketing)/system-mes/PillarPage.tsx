@@ -39,6 +39,7 @@ import {
 
 import { localizeHref } from "@/lib/localizeHref"
 import Link from "@/components/LocaleLink"
+import { TechTrust } from "@/components/TechTrust"
 import { genPageMetadata } from "@/app/seo"
 
 import ZoomableImage from "../omnienergy/ZoomableImage"
@@ -72,8 +73,10 @@ const ICONS: Record<MesIcon, IconType> = {
 
 // Kolory OmniMES (odpowiednik zieleni na stronie OmniEnergy).
 const ACCENT_TEXT = "text-[#1769e8] dark:text-[#7cb8ff]"
-const BAND =
-  "mx-4 my-8 rounded-3xl bg-gradient-to-br from-blue-50/70 to-indigo-50/60 py-20 dark:from-blue-950/30 dark:to-indigo-950/20"
+// Tło pasa bez odstępu pionowego — dla sekcji, które mają własny (TechTrust).
+const BAND_BG =
+  "mx-4 my-8 rounded-3xl bg-gradient-to-br from-blue-50/70 to-indigo-50/60 dark:from-blue-950/30 dark:to-indigo-950/20"
+const BAND = `${BAND_BG} py-20`
 const SOFT_CARD =
   "rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50 to-indigo-50 dark:border-blue-800/60 dark:from-blue-950/40 dark:to-indigo-950/30"
 const WHITE_CARD =
@@ -744,8 +747,16 @@ export function PillarPage({
         <ContentSection key={s.id} s={s} band={i % 2 === 0} locale={locale} />
       ))}
 
+      {/* BO-1562: sekcja „Biznes widzi wynik, IT widzi solidną technologię” (zdjęta ze strony głównej
+          w BO-1557) — po sekcji o OmniMES, przed FAQ. Pas tła na przemian z sekcjami treści. */}
+      <div className={`scroll-mt-24 ${c.sections.length % 2 === 0 ? BAND_BG : ""}`}>
+        <div className="container mx-auto px-4">
+          <TechTrust />
+        </div>
+      </div>
+
       {/* FAQ */}
-      <section id="faq" className={`scroll-mt-24 ${c.sections.length % 2 === 0 ? BAND : "py-20"}`}>
+      <section id="faq" className={`scroll-mt-24 ${c.sections.length % 2 === 1 ? BAND : "py-20"}`}>
         <div className="container mx-auto px-4">
           <SectionHead title={c.faqTitle} />
           <div className="mx-auto max-w-4xl space-y-4">
