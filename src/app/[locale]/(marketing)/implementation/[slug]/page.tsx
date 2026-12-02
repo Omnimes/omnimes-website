@@ -1,7 +1,7 @@
 import "highlight.js/styles/github-dark.css"
 
 import { Metadata } from "next"
-import { notFound } from "next/navigation"
+import { notFound, permanentRedirect } from "next/navigation"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { siteMetadata } from "@/data/siteMetadata"
 import ImplementationLayout from "@/layouts/ImplementationLayout"
@@ -11,7 +11,7 @@ import { getDocumentSlugs, load } from "outstatic/server"
 import { localizeHref } from "@/lib/localizeHref"
 import MDXServer from "@/lib/mdxServer"
 import { articleLanguages, metaDescription } from "@/lib/seo"
-import { getArticleLanguages } from "@/lib/translationsServer"
+import { findArticleRedirect, getArticleLanguages } from "@/lib/translationsServer"
 
 // typ z listy kursów
 import { ExtendedOstDocument } from "../page"
@@ -123,6 +123,16 @@ export default async function CoursePage({
   setRequestLocale(resolvedParams.locale)
 
   const course = await getData({ params: resolvedParams })
+
+  if (!course) {
+    // BO-1582: /en/implementation/<slug PL> dawał 404 — przekieruj do tłumaczenia albo oryginału
+    const target = await findArticleRedirect(
+      "implementation",
+      resolvedParams.slug,
+      resolvedParams.locale
+    )
+    if (target) permanentRedirect(`/${target.locale}/implementation/${target.slug}`)
+  }
 
   // BO-1553: nieistniejący wpis = prawdziwe 404 (GSC zgłaszał „pozorny błąd 404”)
   if (!course) notFound()

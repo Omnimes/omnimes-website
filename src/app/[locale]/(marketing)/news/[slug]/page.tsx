@@ -12,7 +12,7 @@ import { getDocumentSlugs, load } from "outstatic/server"
 import { localizeHref } from "@/lib/localizeHref"
 import MDXServer from "@/lib/mdxServer"
 import { articleLanguages, metaDescription } from "@/lib/seo"
-import { findTranslatedSlugIn, getArticleLanguages } from "@/lib/translationsServer"
+import { findArticleRedirect, getArticleLanguages } from "@/lib/translationsServer"
 
 // BO-1553: adresy spoza listy z buildu = 404 bez renderowania w funkcji (Vercel dawał 500)
 export const dynamicParams = false
@@ -47,10 +47,6 @@ async function getData(locale: string, slug: string) {
     ...news,
     content,
   }
-}
-
-async function findTranslatedNewsSlug(slug: string, targetLocale: string): Promise<string | null> {
-  return findTranslatedSlugIn("news", slug, targetLocale)
 }
 
 export async function generateMetadata({
@@ -137,10 +133,9 @@ export default async function NewsPost({
   const t = await getTranslations("NewsData")
 
   if (!news) {
-    const translatedSlug = await findTranslatedNewsSlug(slug, locale)
-    if (translatedSlug) {
-      permanentRedirect(`/${locale}/news/${translatedSlug}`)
-    }
+    // BO-1582: tłumaczenie, oryginał w jego języku albo odpowiednik starego wpisu DE
+    const target = await findArticleRedirect("news", slug, locale)
+    if (target) permanentRedirect(`/${target.locale}/news/${target.slug}`)
   }
 
   // BO-1553: nieistniejący wpis = prawdziwe 404 (GSC zgłaszał „pozorny błąd 404”)

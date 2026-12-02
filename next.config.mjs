@@ -169,9 +169,14 @@ const nextConfig = {
       },
 
       // Deleted German content with no measurable traffic → redirect to EN listing
-      { source: "/de/blog/:slug*", destination: "/en/blog", permanent: true },
-      { source: "/de/nachrichten/:slug*", destination: "/en/news", permanent: true },
-      { source: "/de/implementation/:slug*", destination: "/en/implementation", permanent: true },
+      // BO-1582: wpis DE -> ten sam slug pod /en; strona wpisu przekierowuje do odpowiednika PL/EN
+      // (wcześniej lista wpisów = „pozorny błąd 404” w GSC)
+      { source: "/de/blog", destination: "/en/blog", permanent: true },
+      { source: "/de/blog/:slug", destination: "/en/blog/:slug", permanent: true },
+      { source: "/de/nachrichten", destination: "/en/news", permanent: true },
+      { source: "/de/nachrichten/:slug", destination: "/en/news/:slug", permanent: true },
+      { source: "/de/implementation", destination: "/en/implementation", permanent: true },
+      { source: "/de/implementation/:slug", destination: "/en/implementation/:slug", permanent: true },
 
       // German-translated static slugs → EN equivalents
       { source: "/de/dokumentation", destination: "/en/documentation", permanent: true },

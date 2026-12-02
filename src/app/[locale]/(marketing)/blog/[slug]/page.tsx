@@ -11,7 +11,7 @@ import { getDocumentSlugs, load } from "outstatic/server"
 import { localizeHref } from "@/lib/localizeHref"
 import MDXServer from "@/lib/mdxServer"
 import { articleLanguages, metaDescription } from "@/lib/seo"
-import { findTranslatedSlugIn, getArticleLanguages } from "@/lib/translationsServer"
+import { findArticleRedirect, getArticleLanguages } from "@/lib/translationsServer"
 
 import { ExtendedOstDocument } from "../page"
 
@@ -48,10 +48,6 @@ async function getData({ params }: { params: { slug: string; locale: string } })
     ...post,
     content,
   }
-}
-
-async function findTranslatedSlug(slug: string, targetLocale: string): Promise<string | null> {
-  return findTranslatedSlugIn("posts", slug, targetLocale)
 }
 
 export async function generateMetadata({
@@ -133,10 +129,9 @@ export default async function BlogPost({
   const post = await getData({ params: resolvedParams })
 
   if (!post) {
-    const translatedSlug = await findTranslatedSlug(resolvedParams.slug, resolvedParams.locale)
-    if (translatedSlug) {
-      permanentRedirect(`/${resolvedParams.locale}/blog/${translatedSlug}`)
-    }
+    // BO-1582: tłumaczenie, oryginał w jego języku albo odpowiednik starego wpisu DE
+    const target = await findArticleRedirect("posts", resolvedParams.slug, resolvedParams.locale)
+    if (target) permanentRedirect(`/${target.locale}/blog/${target.slug}`)
   }
 
   // BO-1553: nieistniejący wpis = prawdziwe 404 (GSC zgłaszał „pozorny błąd 404”)
