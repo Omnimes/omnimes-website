@@ -7,6 +7,5 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
     },
     sitemap: `${process.env.SITE_URL}sitemap.xml`,
-    host: process.env.SITE_URL,
   }
 }

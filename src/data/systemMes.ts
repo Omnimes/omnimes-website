@@ -535,6 +535,68 @@ const pl: MesContent = {
       ],
     },
     {
+      id: "jak-wybrac-system-mes",
+      title: "Jak wybrać system MES? Lista kontrolna",
+      lead: "Zanim porównasz oferty, sprawdź dziewięć rzeczy, które decydują o tym, czy system MES zadziała na Twojej hali i czy za kilka lat nie stanie się przeszkodą.",
+      blocks: [
+        {
+          type: "table",
+          head: ["Kryterium", "Na co zwrócić uwagę", "Pytanie do dostawcy"],
+          rows: [
+            [
+              "Podłączenie maszyn",
+              "Obsługa sterowników różnych producentów, starszych maszyn bez sterownika (czujniki, liczniki impulsów) i otwartych protokołów, np. OPC UA i MQTT.",
+              "Jak podłączycie nasze najstarsze maszyny i ile to potrwa?",
+            ],
+            [
+              "Integracja z ERP",
+              "Pobieranie zleceń i odsyłanie meldunków bez ręcznego przepisywania – gotowe połączenia albo otwarte API.",
+              "Z jakimi systemami ERP już się integrowaliście i jak wygląda wymiana danych?",
+            ],
+            [
+              "Zakres funkcji",
+              "Czy system obejmuje to, czego potrzebujesz teraz (monitoring, OEE, przestoje), i czy później dodasz jakość, utrzymanie ruchu, genealogię partii albo energię.",
+              "Które moduły możemy włączyć później bez ponownego wdrożenia?",
+            ],
+            [
+              "Szybki start",
+              "Czy można zacząć od pilotażu na kilku maszynach i po jakim czasie widać pierwsze dane.",
+              "Jak wygląda pilotaż i kiedy zobaczymy pierwsze przestoje i OEE?",
+            ],
+            [
+              "Model uruchomienia",
+              "Chmura albo własny serwer, wymagania sprzętowe, kopie zapasowe i to, kto odpowiada za aktualizacje.",
+              "Czy możemy zacząć w chmurze i przenieść system na własny serwer?",
+            ],
+            [
+              "Praca ludzi",
+              "Proste ekrany dla operatorów, widoki na telefonie i tablicach hali, język polski i szkolenie zespołu.",
+              "Jak przeszkolicie operatorów i utrzymanie ruchu?",
+            ],
+            [
+              "Bezpieczeństwo",
+              "Role i uprawnienia, dziennik zmian, regularne poprawki bezpieczeństwa oraz przygotowanie do wymagań NIS2 i CRA.",
+              "Jak często wydajecie poprawki bezpieczeństwa i jak je instalujemy?",
+            ],
+            [
+              "Koszt całkowity",
+              "Nie tylko licencja: także wdrożenie, podłączenie maszyn, utrzymanie i rozbudowa o kolejne linie.",
+              "Ile będzie nas kosztował system po trzech latach, razem z rozbudową?",
+            ],
+            [
+              "Dostawca",
+              "Wdrożenia w podobnych firmach, wsparcie po polsku, czas reakcji serwisu i rozwój produktu.",
+              "Czy możemy porozmawiać z Waszym klientem z podobnej branży?",
+            ],
+          ],
+        },
+        {
+          type: "p",
+          text: "Najpewniej ocenisz system MES na pilotażu, na danych z własnych maszyn – po kilku dniach widać, czy dane są wiarygodne, a ekrany zrozumiałe dla zespołu. Wybór między chmurą a własnym serwerem opisujemy w przewodniku [Chmura czy on-premise – jak wybrać model wdrożenia systemu MES](/blog/chmura-czy-on-premise-jak-wybrac-najlepszy-model-wdrozenia-systemu-mes), a działanie OmniMES możesz sprawdzić na [wersji demo](/demo).",
+        },
+      ],
+    },
+    {
       id: "wdrozenie-systemu-mes",
       title: "Jak przebiega wdrożenie systemu MES?",
       lead: "Najlepiej działa wdrożenie etapami: najpierw pilotaż na kilku maszynach, potem kolejne linie i moduły.",
@@ -657,6 +719,10 @@ const pl: MesContent = {
     {
       q: "Ile trwa wdrożenie systemu MES?",
       a: "Pilotaż na kilku maszynach zwykle trwa kilka tygodni, a pierwsze dane o stanach maszyn widać po kilku dniach od podłączenia. Pełne wdrożenie na cały zakład, z integracją z ERP, jakością i utrzymaniem ruchu, prowadzi się etapami przez kilka miesięcy.",
+    },
+    {
+      q: "Jak wybrać system MES?",
+      a: "Sprawdź przede wszystkim, czy system podłączy Twoje maszyny (także starsze), zintegruje się z ERP i pozwoli zacząć od pilotażu na kilku maszynach. Porównaj model uruchomienia (chmura albo własny serwer), bezpieczeństwo i aktualizacje oraz całkowity koszt po kilku latach. Najpewniej ocenisz system na pilotażu, na danych z własnej hali.",
     },
     {
       q: "Czy system MES opłaca się w małej firmie?",
@@ -1160,6 +1226,68 @@ const en: MesContent = {
       ],
     },
     {
+      id: "how-to-choose-mes",
+      title: "How to choose an MES system? A checklist",
+      lead: "Before you compare offers, check nine things that decide whether an MES will work on your shop floor and will not become an obstacle a few years from now.",
+      blocks: [
+        {
+          type: "table",
+          head: ["Criterion", "What to look for", "Question for the vendor"],
+          rows: [
+            [
+              "Machine connectivity",
+              "Support for PLCs from different makers, older machines without a PLC (sensors, pulse counters) and open protocols such as OPC UA and MQTT.",
+              "How will you connect our oldest machines and how long will it take?",
+            ],
+            [
+              "ERP integration",
+              "Orders in and production confirmations back without retyping – ready-made connectors or an open API.",
+              "Which ERP systems have you integrated with and how is data exchanged?",
+            ],
+            [
+              "Scope of functions",
+              "Whether the system covers what you need now (monitoring, OEE, downtime) and lets you add quality, maintenance, batch genealogy or energy later.",
+              "Which modules can we enable later without a new implementation?",
+            ],
+            [
+              "Quick start",
+              "Whether you can start with a pilot on a few machines and how soon the first data appears.",
+              "What does the pilot look like and when will we see the first downtime and OEE figures?",
+            ],
+            [
+              "Deployment model",
+              "Cloud or your own server, hardware requirements, backups and who is responsible for updates.",
+              "Can we start in the cloud and move the system to our own server later?",
+            ],
+            [
+              "People",
+              "Simple operator screens, views on phones and shop-floor boards, local language and team training.",
+              "How will you train our operators and maintenance team?",
+            ],
+            [
+              "Security",
+              "Roles and permissions, an audit log, regular security patches and readiness for NIS2 and the CRA.",
+              "How often do you release security patches and how do we install them?",
+            ],
+            [
+              "Total cost",
+              "Not just the licence: implementation, machine connections, maintenance and expansion to more lines.",
+              "What will the system cost us after three years, including expansion?",
+            ],
+            [
+              "Vendor",
+              "Implementations at similar companies, support in your language, service response time and product development.",
+              "Can we talk to one of your customers from a similar industry?",
+            ],
+          ],
+        },
+        {
+          type: "p",
+          text: "The most reliable way to assess an MES is a pilot on data from your own machines – within a few days you can see whether the data is trustworthy and the screens make sense to your team. We compare cloud and on-premises deployment in the guide [Cloud or on-premise – how to choose the best MES deployment model](/blog/cloud-or-on-premise-how-to-choose-the-best-mes-deployment-model), and you can try OmniMES in the [demo](/demo).",
+        },
+      ],
+    },
+    {
       id: "mes-implementation",
       title: "How does an MES implementation work?",
       lead: "A phased approach works best: start with a pilot on a few machines, then add lines and modules.",
@@ -1282,6 +1410,10 @@ const en: MesContent = {
     {
       q: "How long does an MES implementation take?",
       a: "A pilot on a few machines usually takes a few weeks, and the first machine-state data appears within days of connection. A full plant roll-out with ERP integration, quality and maintenance is done in phases over several months.",
+    },
+    {
+      q: "How do you choose an MES system?",
+      a: "First check whether the system can connect your machines (including older ones), integrate with your ERP and start with a pilot on a few machines. Then compare the deployment model (cloud or your own server), security and updates, and the total cost over several years. A pilot on data from your own shop floor is the most reliable test.",
     },
     {
       q: "Is an MES worth it for a small manufacturer?",
