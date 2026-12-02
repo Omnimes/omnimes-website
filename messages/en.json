@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "OmniMES – machine monitoring, OEE and energy in production",
-    "description": "OmniMES shows live machine states, OEE and downtime, runs orders from ERP, maintenance and batch traceability, calculates kWh per piece and lets your AI assistant answer questions. In the cloud or on your server.",
+    "description": "Live machine states, OEE and downtime, orders from ERP, maintenance, kWh per piece and an AI assistant. OmniMES runs in the cloud or on your own server.",
     "keywords": "OmniMES, machine monitoring, OEE, ISO 22400, machine downtime, micro-stops, ERP integration, production scheduling, maintenance, MTBF, MTTR, batch traceability, batch genealogy, product recall, kWh per piece, energy management, ISO 50001, ISO 50006, carbon footprint, ESRS, AI assistant, MCP, Industry 4.0, digital manufacturing",
     "postNotFound": "Post Not Found",
     "blog_title": "Blog – MES and Industry 4.0 in practice | OmniMES",
