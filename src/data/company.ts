@@ -14,6 +14,8 @@ export const COMPANY = {
   mapQuery: "Siwka 11, 31-588 Kraków",
   x: "https://x.com/OmnimesOfficial",
   youtube: "https://www.youtube.com/@omni-mes",
+  // BO-1562: strona LinkedIn „OmniMES | Smart MES System” (showcase)
+  linkedin: "https://www.linkedin.com/showcase/omnimes-smart-mes-system/",
 }
 
 export const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
