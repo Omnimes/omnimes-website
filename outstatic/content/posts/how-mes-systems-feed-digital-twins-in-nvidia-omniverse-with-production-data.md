@@ -56,7 +56,7 @@ This is the area where MES operates.
 
 ## The Role of OmniMES as a Source of Operational Truth
 
-An MES system, such as OmniMES, serves as a logical layer between automation and the visual-analytical layer.
+An [MES system](/en/mes-system), such as OmniMES, serves as a logical layer between automation and the visual-analytical layer.
 
 OmniMES:
 

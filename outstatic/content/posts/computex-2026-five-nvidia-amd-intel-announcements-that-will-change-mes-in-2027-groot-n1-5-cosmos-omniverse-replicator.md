@@ -14,7 +14,7 @@ publishedAt: '2026-06-08T08:00:00.000Z'
 
 **2 June 2026, Taipei.** Jensen Huang opened Computex 2026 with a three-hour keynote in which, for the first time in the conference's history, the majority of his time went to industrial topics — robotics, AI factories, [digital twins](/en/blog/how-mes-systems-feed-digital-twins-in-nvidia-omniverse-with-production-data). Consumer GPUs got ten minutes at the end. AMD fired its own press conference four hours later, Intel the next morning. Three keynotes, more than a dozen announcements, one clear conclusion: edge AI on the factory floor is leaving the pilot phase.
 
-From an MES perspective — five items in this wave actually move the 2027 technology map. Not everything in the keynote matters to a manufacturing plant, most was demo, but the five below have a concrete production pipeline in a 12-month horizon.
+From an [MES](/en/mes-system) perspective — five items in this wave actually move the 2027 technology map. Not everything in the keynote matters to a manufacturing plant, most was demo, but the five below have a concrete production pipeline in a 12-month horizon.
 
 ## 1. GR00T N1.5 — robot foundation model goes production-grade
 

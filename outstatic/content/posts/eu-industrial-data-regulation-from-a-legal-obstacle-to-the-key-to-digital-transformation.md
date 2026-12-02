@@ -17,7 +17,7 @@ publishedAt: '2026-01-19T10:09:24.480Z'
 
 ### The problem that blocked transformation
 
-Manufacturers of MES (Manufacturing Execution System) software know this scenario all too well: a company buys a machine worth millions, yet cannot freely retrieve data from it. The equipment manufacturer either technically blocks access to protect its know-how, or enforces additional fees, and often imposes its own MES system.
+Manufacturers of MES (Manufacturing Execution System) software know this scenario all too well: a company buys a machine worth millions, yet cannot freely retrieve data from it. The equipment manufacturer either technically blocks access to protect its know-how, or enforces additional fees, and often imposes its own [MES system](/en/mes-system).
 
 This is not merely a technical issue. The lack of standardization of communication protocols is one thing, but legal barriers to accessing data from machines a company already owns are a completely different matter. For companies developing AI-based solutions, this problem is fundamental — without data there are no algorithms, and without algorithms there are no intelligent factories.
 

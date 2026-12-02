@@ -42,7 +42,7 @@ Global manufacturing value-added reached a record USD 8.6 trillion in 2024, unde
 
 **Enabling Technologies for Batch Management**
 
-- **MES as the Core of Digital Transformation** (ISA-95, MESA-11 model): resource allocation, detailed operations planning, dispatching, execution, and real-time data collection.
+- **[MES](/en/mes-system) as the Core of Digital Transformation** (ISA-95, MESA-11 model): resource allocation, detailed operations planning, dispatching, execution, and real-time data collection.
 
 - **IoT and Predictive Analytics**: predictive maintenance (-50% downtime, -40% maintenance costs), real-time monitoring, automation with robotics (+25% productivity).
 

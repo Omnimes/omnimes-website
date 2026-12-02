@@ -61,7 +61,7 @@ Waste resulting from rework or scrapping defective products. Every defect means 
 
 Identifying and reducing *Muda* requires full process transparency and real-time data. A **MES (Manufacturing Execution System)** bridges planning and production, enabling precise monitoring of operations.
 
-MES systems automatically collect data from machines and workstations, track production progress, analyze downtime, and identify bottlenecks. They also generate detailed **OEE (Overall Equipment Effectiveness)** reports, helping you understand how each type of waste affects overall plant performance.
+[MES systems](/en/mes-system) automatically collect data from machines and workstations, track production progress, analyze downtime, and identify bottlenecks. They also generate detailed **OEE (Overall Equipment Effectiveness)** reports, helping you understand how each type of waste affects overall plant performance.
 
 By implementing a MES, a company gains real-time control and data-driven decision-making — a practical application of Lean philosophy in digital form.
 

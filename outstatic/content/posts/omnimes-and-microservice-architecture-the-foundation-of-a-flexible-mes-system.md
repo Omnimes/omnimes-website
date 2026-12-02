@@ -13,7 +13,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"docker","label":"docker"}
 publishedAt: '2025-10-06T20:24:44.323Z'
 ---
 
-**OmniMES** is a modern **Manufacturing Execution System (MES)** designed on a **microservice architecture**.\
+**OmniMES** is a modern **[Manufacturing Execution System](/en/mes-system) (MES)** designed on a **microservice architecture**.\
 This model ensures scalability, flexibility, and independent development of individual modules — from machine communication to data analytics and production management.
 
 ---

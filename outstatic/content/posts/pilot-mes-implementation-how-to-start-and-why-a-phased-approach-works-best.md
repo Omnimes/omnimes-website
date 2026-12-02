@@ -13,7 +13,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"mesSystem","label":"MES S
 publishedAt: '2026-03-09T09:38:58.000Z'
 ---
 
-Implementing a Manufacturing Execution System (MES) rarely begins with a full-scale rollout across the entire production environment. In practice, the most effective approach is incremental—starting with a pilot implementation on a selected production line or area. This allows companies to validate the system in real operating conditions, collect data, and fine-tune the configuration before scaling across the entire machine park.
+Implementing a [Manufacturing Execution System](/en/mes-system) (MES) rarely begins with a full-scale rollout across the entire production environment. In practice, the most effective approach is incremental—starting with a pilot implementation on a selected production line or area. This allows companies to validate the system in real operating conditions, collect data, and fine-tune the configuration before scaling across the entire machine park.
 
 More and more organizations choose a pilot not only for technical reasons but also for organizational ones. MES impacts the daily work of operators, production managers, maintenance teams, and planners. Therefore, implementation should be a controlled process rather than a one-time deployment.
 

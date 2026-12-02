@@ -17,7 +17,7 @@ Multiprojekt, a leader in the field of industrial automation, had the honor of g
 
 ## Lecture on Artificial Intelligence and Big Data in MES
 
-MES (Manufacturing Execution System) are key components of modern manufacturing plants, enabling real-time monitoring and control of production processes. During the lecture, specialists from Multiprojekt demonstrated how artificial intelligence (AI) and big data can be integrated with MES to significantly increase the efficiency and precision of production operations.
+[MES](/en/mes-system) (Manufacturing Execution System) are key components of modern manufacturing plants, enabling real-time monitoring and control of production processes. During the lecture, specialists from Multiprojekt demonstrated how artificial intelligence (AI) and big data can be integrated with MES to significantly increase the efficiency and precision of production operations.
 
 ## Main Topics Covered During the Lecture
 

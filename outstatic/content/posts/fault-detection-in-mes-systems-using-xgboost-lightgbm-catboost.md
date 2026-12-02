@@ -38,7 +38,7 @@ Modern MES (Manufacturing Execution Systems) are crucial in ensuring seamless pr
 XGBoost (Extreme Gradient Boosting) is known for its speed and performance in structured data tasks. It leverages gradient boosting techniques for scalable and accurate predictions.
 
 #### 2. **LightGBM**
-LightGBM is optimized for speed and efficiency, especially with large datasets. It is well-suited for classification tasks in MES systems due to its leaf-wise tree growth approach.
+LightGBM is optimized for speed and efficiency, especially with large datasets. It is well-suited for classification tasks in [MES systems](/en/mes-system) due to its leaf-wise tree growth approach.
 
 #### 3. **CatBoost**
 CatBoost is ideal for categorical data and does not require extensive preprocessing. This makes it highly applicable in diverse manufacturing environments.

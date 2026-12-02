@@ -35,7 +35,7 @@ If a factory lacks a data collection system, implementing an MES (Manufacturing 
 
 #### **What is OMNIMES?**
 
-- **OMNIMES** is an advanced MES system that facilitates data collection, analysis, and visualization from industrial machines.
+- **OMNIMES** is an advanced [MES system](/en/mes-system) that facilitates data collection, analysis, and visualization from industrial machines.
 - It enables monitoring of production parameters, such as cycle times, number of units produced, and machine failure statuses.
 - OMNIMES data can be used to build predictive models, such as:
   - Predicting machine failures.

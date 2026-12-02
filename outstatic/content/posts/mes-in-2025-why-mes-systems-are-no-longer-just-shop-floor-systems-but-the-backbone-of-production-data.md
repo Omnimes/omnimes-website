@@ -12,7 +12,7 @@ tags: [{"value":"mes","label":"MES"},{"value":"mesSystem","label":"MES System"},
 publishedAt: '2025-12-13T22:40:37.321Z'
 ---
 
-If someone in 2025 still thinks of an MES system as "terminals at workstations and reports from the department," it's about as current as a fax machine in OT-IT integration. **The Manufacturing Execution System has ceased being a shop floor application. MES has become the operational layer of truth** between the world of automation (OT) and the business world (IT).
+If someone in 2025 still thinks of an [MES system](/en/mes-system) as "terminals at workstations and reports from the department," it's about as current as a fax machine in OT-IT integration. **The Manufacturing Execution System has ceased being a shop floor application. MES has become the operational layer of truth** between the world of automation (OT) and the business world (IT).
 
 MES systems in 2025 are operational platforms that determine whether a company thrives on availability, quality, lead time, and energy efficiency. The MES system has stopped being a cost—it has become a mechanism for steering competitiveness.
 

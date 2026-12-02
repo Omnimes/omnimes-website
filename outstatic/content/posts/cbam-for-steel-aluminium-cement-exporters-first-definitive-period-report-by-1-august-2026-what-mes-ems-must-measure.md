@@ -16,7 +16,7 @@ publishedAt: '2026-06-22T08:00:00.000Z'
 
 A myth worth dispelling first: **CBAM is not only about EU importers**. A Polish steel producer exporting to the UK (where [the UK CBAM begins on 1 January 2027](https://www.gov.uk/government/consultations/factsheet-the-uks-carbon-border-adjustment-mechanism)), a German OEM asking for a PCF from a Polish aluminium-component supplier, a Dutch cement customer requiring embedded emissions for [Battery Regulation DPP](/en/blog/digital-product-passport-dpp-enters-the-factory-espr-and-battery-regulation-2027-what-mes-must-deliver-by-february) — all need the same numbers. Scale: in automotive, according to [VDA's Sustainability Initiative](https://www.vda.de/en/topics/environment-and-climate/sustainability), 70% of European OEMs already require PCF data from suppliers for 2027.
 
-Below: who is in scope, what data MES + EMS must produce, how to compute it, what it costs and what to do in the six weeks remaining.
+Below: who is in scope, what data [MES](/en/mes-system) + EMS must produce, how to compute it, what it costs and what to do in the six weeks remaining.
 
 ## What CBAM is in short
 

@@ -49,7 +49,7 @@ Thanks to such solutions, even legacy machines can be integrated into an Industr
 
 ## MES as a Single Source of Truth
 
-The most critical component of the entire architecture is the MES system, which collects data from all machines, devices, and systems in one place. This is where data is structured, analyzed, and presented in a production context.
+The most critical component of the entire architecture is the [MES system](/en/mes-system), which collects data from all machines, devices, and systems in one place. This is where data is structured, analyzed, and presented in a production context.
 
 An MES system does more than store data—it links it to:
 

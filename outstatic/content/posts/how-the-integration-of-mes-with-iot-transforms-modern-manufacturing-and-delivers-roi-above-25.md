@@ -39,7 +39,7 @@ Industry 5.0 is not merely a chronological continuation of Industry 4.0 but an e
 
 ### The Role of MES in the Industry 5.0 Ecosystem
 
-Manufacturing Execution Systems (MES) are the backbone of Industry 5.0, enabling real human-machine collaboration. Manufacturers are increasingly deploying smart sensors, robotics, and MES to optimize production and reduce downtime.
+[Manufacturing Execution Systems](/en/mes-system) (MES) are the backbone of Industry 5.0, enabling real human-machine collaboration. Manufacturers are increasingly deploying smart sensors, robotics, and MES to optimize production and reduce downtime.
 
 #### Example: OmniMES as an Industry 5.0 Pioneer
 

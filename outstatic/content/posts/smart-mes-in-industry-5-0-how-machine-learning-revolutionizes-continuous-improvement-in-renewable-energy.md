@@ -30,7 +30,7 @@ publishedAt: '2025-06-26T09:00:00.000Z'
 ## **ROI: up to 15% efficiency gains and 10–20% better energy storage performance – this is the real power of AI in modern energy.**
 
 In the era of **Industry 5.0**, where technology merges with a human-centric approach, the renewable energy sector is growing at an unprecedented pace – with **18.6 GW** of additional solar capacity installed in the first nine months of 2024.\
-**Manufacturing Execution Systems (MES)** enhanced with **machine learning** are becoming a cornerstone of this transformation, delivering both business and technical benefits.
+**[Manufacturing Execution Systems](/en/mes-system) (MES)** enhanced with **machine learning** are becoming a cornerstone of this transformation, delivering both business and technical benefits.
 
 ### MES Market – The Numbers
 

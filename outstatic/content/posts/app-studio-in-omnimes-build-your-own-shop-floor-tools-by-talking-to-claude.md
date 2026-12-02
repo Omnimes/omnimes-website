@@ -24,7 +24,7 @@ Below we explain why we built it, what building an app looks like, what two apps
 
 ## Every plant has questions no vendor anticipated
 
-An MES is built around what plants have in common: machine states, OEE, orders, shift reports. Yet the questions a production manager asks every day are often specific to one plant:
+An [MES](/en/mes-system) is built around what plants have in common: machine states, OEE, orders, shift reports. Yet the questions a production manager asks every day are often specific to one plant:
 
 - what does an hour of downtime on this particular shear cost us, at our own rate?
 - which order is going to miss its deadline, and how many pieces per hour would it take to make it?

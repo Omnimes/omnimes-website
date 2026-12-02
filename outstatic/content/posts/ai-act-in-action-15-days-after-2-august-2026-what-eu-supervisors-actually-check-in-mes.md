@@ -42,7 +42,7 @@ The Article 5 prohibitions have applied since 2 February 2025 ([LEX](https://www
 
 The Commission's guidelines on prohibited practices, released on 4 February 2025, draw the lines ([Lewis Silkin](https://www.lewissilkin.com/insights/2025/02/17/understanding-the-eu-ai-acts-prohibited-practices-key-workplace-and-advertising-102k011)). Physical states such as fatigue or pain are not emotions, so inferring a driver's or pilot's fatigue to prevent accidents is outside the ban. The safety exception is narrow and does not cover general wellbeing: detecting stress or burnout remains prohibited. Banned examples include inferring emotions from facial expressions, posture, movements or typing patterns.
 
-For an MES this means reviewing workstation cameras, voice analytics and any module that scores operator "engagement". If one of them infers how a worker feels, rather than a safety-relevant physical state, the problem exists today, Omnibus or not.
+For an [MES](/en/mes-system) this means reviewing workstation cameras, voice analytics and any module that scores operator "engagement". If one of them infers how a worker feels, rather than a safety-relevant physical state, the problem exists today, Omnibus or not.
 
 ### Transparency duties (Article 50)
 

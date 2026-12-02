@@ -62,7 +62,7 @@ Traditional analysis: 2-4 weeks Climate-ROI Copilot: 15-30 minutes Analyst time 
 
 ## BigQuery AI in MES/MOM Systems
 
-A particularly interesting application of BigQuery AI is its integration with MES (Manufacturing Execution System) and MOM (Manufacturing Operations Management) systems, such as **OmniMES** ([www.omnimes.com](http://www.omnimes.com)). This integration transforms traditional data collection systems into intelligent platforms generating concrete business insights.
+A particularly interesting application of BigQuery AI is its integration with [MES](/en/mes-system) (Manufacturing Execution System) and MOM (Manufacturing Operations Management) systems, such as **OmniMES** ([www.omnimes.com](http://www.omnimes.com)). This integration transforms traditional data collection systems into intelligent platforms generating concrete business insights.
 
 ### Transforming Data into Knowledge
 

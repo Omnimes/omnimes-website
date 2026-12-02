@@ -22,7 +22,7 @@ The MES market is growing at a rate of 14.1% annually, reaching USD 41.78 billio
 
 ### Introduction: The Era of Industry 5.0 in Manufacturing
 
-While industry is still implementing Industry 4.0 solutions, Industry 5.0 introduces a new paradigm based on three pillars: sustainability, resilience, and a human-centric approach. In this context, the integration of Manufacturing Execution Systems (MES) with the Internet of Things (IoT) becomes a cornerstone of digital transformation—not only automating processes but also making them more human and environmentally friendly.
+While industry is still implementing Industry 4.0 solutions, Industry 5.0 introduces a new paradigm based on three pillars: sustainability, resilience, and a human-centric approach. In this context, the integration of [Manufacturing Execution Systems](/en/mes-system) (MES) with the Internet of Things (IoT) becomes a cornerstone of digital transformation—not only automating processes but also making them more human and environmentally friendly.
 
 The global MES market will grow from USD 16.57 billion in 2025 to USD 41.78 billion in 2032, driven by the increasing demand for integrated IoT and AI solutions in manufacturing.
 

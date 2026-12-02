@@ -14,7 +14,7 @@ publishedAt: '2026-04-27T08:00:00.000Z'
 
 In November 2024, Anthropic released **Model Context Protocol (MCP)** — an open protocol for connecting large language model applications with external data sources and tools. For the first four months it was treated as "yet another interesting Anthropic project." On 26 March 2025 that changed: **OpenAI announced official MCP support in the Agents SDK, Responses API and ChatGPT Desktop**. Google DeepMind followed in April, Microsoft in May (Windows 11 and Copilot Studio). Monthly SDK downloads jumped from 8 million in March to **97 million in November 2025** ([Anthropic, anniversary post](https://blog.modelcontextprotocol.io/posts/2025-11-25-first-mcp-anniversary/)). In December 2025 Anthropic donated MCP to the **Linux Foundation** (Agentic AI Foundation, co-founded with Block and OpenAI), ending the "single-vendor protocol" phase.
 
-For industrial software — MES operators, integrators, SCADA and CMMS vendors — this is not just hype. It is an architectural shift you cannot afford to ignore. This article explains what MCP is, why it matters for MES-class systems, how to expose plant data to LLM agents, where the real security pitfalls lie, and when you should **not** deploy MCP.
+For industrial software — [MES](/en/mes-system) operators, integrators, SCADA and CMMS vendors — this is not just hype. It is an architectural shift you cannot afford to ignore. This article explains what MCP is, why it matters for MES-class systems, how to expose plant data to LLM agents, where the real security pitfalls lie, and when you should **not** deploy MCP.
 
 ## The problem MCP solves: M × N integrations
 

@@ -47,7 +47,7 @@ That means:
 - Architectures must be resilient.
 
 Generic IT platforms were never designed for this reality.\
-This is why **MES, IIoT, and Industrial AI platforms built for manufacturing context** are winning.
+This is why **[MES](/en/mes-system), IIoT, and Industrial AI platforms built for manufacturing context** are winning.
 
 ---
 

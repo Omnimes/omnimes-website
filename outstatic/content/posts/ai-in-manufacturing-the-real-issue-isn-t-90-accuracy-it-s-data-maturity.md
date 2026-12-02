@@ -38,7 +38,7 @@ In such an environment, asking whether AI achieves 90% or 95% accuracy becomes s
 
 ![](/images/image-IzNj.png)
 
-A Manufacturing Execution System is not just another IT deployment. It is the infrastructure layer that enables:
+A [Manufacturing Execution System](/en/mes-system) is not just another IT deployment. It is the infrastructure layer that enables:
 
 - real-time production and energy measurement,
 

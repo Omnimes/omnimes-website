@@ -75,4 +75,4 @@ Every widget created this way is automatically **wired to the dashboard's global
 
 ## Summary
 
-The new OmniMES feature introduces a **democratization of manufacturing analytics** — any user with access to the system can build a meaningful chart from real data, using the AI assistant as a translator between business language and the language of SQL and visualizations. It is another step toward an **MES that thinks together with the user** — not just one that collects data.
+The new OmniMES feature introduces a **democratization of manufacturing analytics** — any user with access to the system can build a meaningful chart from real data, using the AI assistant as a translator between business language and the language of SQL and visualizations. It is another step toward an **[MES](/en/mes-system) that thinks together with the user** — not just one that collects data.

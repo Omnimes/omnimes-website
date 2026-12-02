@@ -14,7 +14,7 @@ publishedAt: '2026-05-11T08:00:00.000Z'
 
 In January 2025 Microsoft released [Phi-4](https://huggingface.co/microsoft/phi-4) under an MIT licence — a 14-billion-parameter model that beats GPT-4o-mini on math and code benchmarks and, quantized to 4 bits, fits in 8 GB of memory. Earlier, in July 2024, [Alex Garcia published sqlite-vec](https://github.com/asg017/sqlite-vec), a SQLite extension that delivers vector similarity search in a single file, with no server, no Docker and no notion of a "cluster". A few months later NVIDIA refreshed the [Jetson Orin Nano Super](https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit) and dropped the developer kit price from USD 499 to **USD 249**, putting 67 TOPS for generative AI in reach of any maintenance-team budget.
 
-Taken together these three events shift the 2026 conversation about "RAG for MES — cloud or on-prem?" away from where it sat two years ago. The local stack works, costs hundreds rather than thousands of euros per month, and does not require the parameters of your process, the names of your operators and your quality history to travel to US-EAST-1.
+Taken together these three events shift the 2026 conversation about "RAG for [MES](/en/mes-system) — cloud or on-prem?" away from where it sat two years ago. The local stack works, costs hundreds rather than thousands of euros per month, and does not require the parameters of your process, the names of your operators and your quality history to travel to US-EAST-1.
 
 This article walks through a concrete architecture for such a stack in an MES environment, shows measured tokens-per-second and RAM numbers, identifies where it makes sense to deploy and — honestly — where this approach simply does not work.
 

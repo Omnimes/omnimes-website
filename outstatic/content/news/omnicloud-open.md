@@ -35,6 +35,6 @@ We invite you to test the system in practice. Take advantage of our free demo ve
 
 From November 4th to 6th, we invite you to visit our Multiprojekt booth (F2.34) at the Warsaw Industry Week held at Ptak Warsaw Expo. It will be a great opportunity to exchange experiences and receive a special discount code for the OmniMES system, valid until the end of the year.
 
-**OmniCloud – the cloud-based MES system you can launch in just 10 minutes.**
+**OmniCloud – the cloud-based [MES system](/en/mes-system) you can launch in just 10 minutes.**
 
 Do you have any questions? [Contact us](https://www.omnimes.com/en/contact) and our experts will guide you through the entire implementation process.

@@ -88,7 +88,7 @@ MongoDB is a non-relational document database that stores data in JSON or BSON f
 
 - **Storing Machine Data:** Information about machine types, configurations, and repair history.
 - **Storing IoT Data:** MongoDB can store data from IoT devices like sensors or controllers.
-- **MES Systems:** MongoDB is used as a central database in manufacturing execution systems.
+- **[MES Systems](/en/mes-system):** MongoDB is used as a central database in manufacturing execution systems.
 
 ---
 

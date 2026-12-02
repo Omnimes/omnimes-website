@@ -14,7 +14,7 @@ publishedAt: '2026-08-24T08:00:00.000Z'
 
 *This article was corrected on 6 October 2026. The first version contained false information about conference presentations, vulnerabilities and software packages.*
 
-Black Hat USA 2026 ran from 1 to 6 August at Mandalay Bay in Las Vegas, with the Briefings on 5 and 6 August. DEF CON 34 followed from 6 to 9 August at the Las Vegas Convention Center. We picked three threads that bear directly on OT networks and the systems around an MES: the 29 December 2025 attack on Poland's energy sector and a manufacturing company, weaknesses in industrial protocols and engineering software, and the security of AI models running at the network edge.
+Black Hat USA 2026 ran from 1 to 6 August at Mandalay Bay in Las Vegas, with the Briefings on 5 and 6 August. DEF CON 34 followed from 6 to 9 August at the Las Vegas Convention Center. We picked three threads that bear directly on OT networks and the systems around an [MES](/en/mes-system): the 29 December 2025 attack on Poland's energy sector and a manufacturing company, weaknesses in industrial protocols and engineering software, and the security of AI models running at the network edge.
 
 A Black Hat panel on critical infrastructure set the tone. Matthew Rogers, who leads OT cybersecurity at CISA, said: "Out of all the activity we've seen over the past couple of months, none of it is using a single CVE in OT." He added: "Nobody's using TLS. All of this is unencrypted and unsigned" (Cybersecurity Dive, 6 August 2026). The first two threads bear him out: attackers got in through default passwords, exposed admin interfaces and poorly separated networks. The third concerns a newer layer, AI models deployed inside the plant.
 

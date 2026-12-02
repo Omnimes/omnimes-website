@@ -13,7 +13,7 @@ publishedAt: '2025-11-24T08:20:42.913Z'
 
 We’re launching the official OmniMES training channel – a dedicated space for manufacturing engineers, automation specialists, system integrators, and companies implementing Industry 4.0 / 5.0 solutions.
 
-**OmniMES is an advanced MES platform combining production, energy management, and automation in one ecosystem.**\
+**OmniMES is an advanced [MES](/en/mes-system) platform combining production, energy management, and automation in one ecosystem.**\
 The channel delivers short lessons, case studies, and practical guides for users and administrators.
 
 ---

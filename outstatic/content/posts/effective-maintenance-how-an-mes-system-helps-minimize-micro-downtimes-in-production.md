@@ -60,7 +60,7 @@ Micro-downtimes increase the risk of errors – a machine restart may cause qual
 
 ## Conclusion
 
-Micro-downtimes are a silent but costly issue in production. They can reduce efficiency by more than ten percent annually, generating substantial financial losses. MES systems effectively limit these losses – thanks to real-time monitoring, root cause analysis, and proactive diagnostics.
+Micro-downtimes are a silent but costly issue in production. They can reduce efficiency by more than ten percent annually, generating substantial financial losses. [MES systems](/en/mes-system) effectively limit these losses – thanks to real-time monitoring, root cause analysis, and proactive diagnostics.
 
 Solutions such as **OmniMES** show that minimizing micro-downtimes is not only a matter of technology but also of production management strategy. It is an investment that pays off quickly – financially, in quality, and organizationally.
 

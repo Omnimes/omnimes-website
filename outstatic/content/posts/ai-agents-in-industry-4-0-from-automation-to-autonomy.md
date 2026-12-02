@@ -17,7 +17,7 @@ publishedAt: '2026-03-23T10:42:38.000Z'
 
 Agentic AI is redefining the trajectory of Industry 4.0. Traditional systems have largely been reactive—analyzing data and supporting human decision-making. Today, a new paradigm is emerging: [autonomous agents](/en/blog/agentic-ai-in-manufacturing-how-autonomous-agents-take-over-the-factory-in-2026) that independently make decisions, optimize processes, and adapt to changes in real time.
 
-In modern smart factories, these systems integrate with MES, IIoT, and ERP platforms to create **self-optimizing environments**. Machines no longer wait for instructions—they identify issues, anticipate disruptions, and act before production is affected.
+In modern smart factories, these systems integrate with [MES](/en/mes-system), IIoT, and ERP platforms to create **self-optimizing environments**. Machines no longer wait for instructions—they identify issues, anticipate disruptions, and act before production is affected.
 
 ---
 
