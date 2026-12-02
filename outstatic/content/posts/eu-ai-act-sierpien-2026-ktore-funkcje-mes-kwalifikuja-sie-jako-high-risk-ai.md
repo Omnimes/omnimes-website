@@ -14,7 +14,7 @@ publishedAt: '2026-05-05T08:00:00.000Z'
 
 **2 sierpnia 2026** to data, której większość zakładów produkcyjnych w Polsce jeszcze nie ma w kalendarzu compliance. Tego dnia w UE zaczynają w pełni obowiązywać przepisy [AI Act](https://artificialintelligenceact.eu/) dotyczące systemów wysokiego ryzyka (Annex III) oraz uprawnienia Komisji Europejskiej do egzekwowania zasad wobec dostawców GPAI ([DLA Piper, sierpień 2025](https://www.dlapiper.com/en-us/insights/publications/2025/08/latest-wave-of-obligations-under-the-eu-ai-act-take-effect)). Kary za naruszenia w obszarze high-risk sięgają **15 mln EUR lub 3% globalnego obrotu** (zob. Art. 99 AI Act). Za praktyki zakazane — **35 mln EUR lub 7%** ([artificialintelligenceact.eu/article/99](https://artificialintelligenceact.eu/article/99/)).
 
-Dla świata MES, SCADA i CMMS to nie jest abstrakcyjna regulacja dla „dużego AI". Część funkcji, które już dziś działają na polskich halach — predykcja awarii sprzężona z systemem bezpieczeństwa maszyny, monitoring wydajności operatora wpływający na premie, AI klasyfikujące braki w kontroli jakości produktów medycznych — może podlegać klasyfikacji jako AI wysokiego ryzyka. Niżej rozbieram to bez wody: co dokładnie jest regulowane, co nie, i co trzeba zrobić w pozostałych miesiącach.
+Dla świata [systemów MES](/pl/system-mes), SCADA i CMMS to nie jest abstrakcyjna regulacja dla „dużego AI". Część funkcji, które już dziś działają na polskich halach — predykcja awarii sprzężona z systemem bezpieczeństwa maszyny, monitoring wydajności operatora wpływający na premie, AI klasyfikujące braki w kontroli jakości produktów medycznych — może podlegać klasyfikacji jako AI wysokiego ryzyka. Niżej rozbieram to bez wody: co dokładnie jest regulowane, co nie, i co trzeba zrobić w pozostałych miesiącach.
 
 ## Dwie ścieżki klasyfikacji — Annex I vs Annex III
 
@@ -50,7 +50,7 @@ To **najczęściej pomijany** obszar. Polski kierownik produkcji często nie zda
 Tu dla równowagi — bo panika kosztuje równie dużo co zaniedbanie:
 
 - **Raporty zmianowe generowane przez LLM** (np. ChatGPT/Claude streszcza dane z OEE i przyczyn przestojów). To narzędzie analityczne, nie podejmuje autonomicznych decyzji wpływających na zdrowie/prawa.
-- **Chatbot dokumentacji technicznej** (jak nasz [LangChain + Outline w OmniMES](https://omnimes.com/pl/blog/jak-polaczylismy-langchain-z-outline-tworzac-inteligentnego-asystenta-dokumentacji-w-omnimes-nowoczesny-chatbot)) — informacja, nie decyzja.
+- **Chatbot dokumentacji technicznej** (jak nasz [LangChain + Outline w OmniMES](/pl/blog/jak-polaczylismy-langchain-z-outline-tworzac-inteligentnego-asystenta-dokumentacji-w-omnimes-nowoczesny-chatbot)) — informacja, nie decyzja.
 - **Predykcja zużycia surowca pod planowanie zamówień** — funkcja biznesowa, nie safety, nie HR.
 - **AI sugerujące optymalny harmonogram konserwacji prewencyjnej** — pod warunkiem, że człowiek zatwierdza wykonanie, a nie jest to sprzężone z auto-shutdownem maszyny.
 - **Analiza energii w ramach EMS dla raportowania ESG/ISO 50001** — to zgodność z inną regulacją, nie AI Act.

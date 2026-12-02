@@ -300,4 +300,4 @@ Industry 5.0 stawia dobrostan pracownika w centrum procesu produkcyjnego i wykor
 
 *Industry 5.0 to nie przyszłość - to teraźniejszość. Firmy, które już dziś inwestują w integrację MES z IoT w human-centric approach, budują przewagę konkurencyjną na dekady. Czas na działanie jest teraz.*
 
-**Chcesz dowiedzieć się więcej o implementacji MES Industry 5.0 w Twojej firmie? Odwiedź [www.omnimes.com](https://www.omnimes.com) i rozpocznij transformację cyfrową już dziś.**
+**Chcesz dowiedzieć się więcej o implementacji MES Industry 5.0 w Twojej firmie? Odwiedź [www.omnimes.com](/pl) i rozpocznij transformację cyfrową już dziś.**

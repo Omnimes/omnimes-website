@@ -12,7 +12,7 @@ tags: [{"value":"omnimes","label":"Omnimes"},{"value":"omniEnergy","label":"Omni
 publishedAt: '2026-09-10T09:00:00.000Z'
 ---
 
-W 2026 roku **Multiprojekt Automatyka** — producent systemu **OmniMES** — rozpoczyna strategiczną współpracę z **Relpol S.A.**, jednym z najstarszych polskich producentów przekaźników i mierników elektrycznych. Wspólna oferta łączy dwie warstwy, które dotąd polska fabryka musiała składać z osobnych zakupów: **sprzęt pomiarowy** (liczniki energii Relpol RMM montowane na szynie DIN) oraz **oprogramowanie zarządzające** (OmniMES z modułem OmniEnergy — zgodnym z normą ISO 50001).
+W 2026 roku **Multiprojekt Automatyka** — producent systemu **OmniMES** — rozpoczyna strategiczną współpracę z **Relpol S.A.**, jednym z najstarszych polskich producentów przekaźników i mierników elektrycznych. Wspólna oferta łączy dwie warstwy, które dotąd polska fabryka musiała składać z osobnych zakupów: **sprzęt pomiarowy** (liczniki energii Relpol RMM montowane na szynie DIN) oraz **oprogramowanie zarządzające** (OmniMES — [system MES](/pl/system-mes) z modułem OmniEnergy zgodnym z normą ISO 50001).
 
 ![Partnerstwo Multiprojekt oraz Relpol — podpisanie współpracy](/images/relpol/relpol-multiprojekt-handshake.jpg)
 
@@ -65,7 +65,7 @@ Partnerstwo Multiprojekt oraz Relpol powstało po to, żeby polskie fabryki śre
 
 ## Zainteresowany
 
-- **Demo OmniMES z modułem OmniEnergy** — [wersja demo systemu produkcji](https://www.omnimes.com/pl/demo) do przetestowania online
-- **Kontakt handlowy** — [formularz kontaktowy](/contact) lub bezpośrednio przez [Multiprojekt Automatyka](https://multiprojekt.pl)
+- **Demo OmniMES z modułem OmniEnergy** — [wersja demo systemu produkcji](/pl/demo) do przetestowania online
+- **Kontakt handlowy** — [formularz kontaktowy](/pl/kontakt) lub bezpośrednio przez [Multiprojekt Automatyka](https://multiprojekt.pl)
 - **Więcej o Relpol RMM** — [oferta liczników Relpol](https://relpol.com.pl)
 - **Historia zmian OmniMES** — [wszystkie wydania oraz roadmap](/pl/lista-zmian)

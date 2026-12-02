@@ -16,7 +16,7 @@ In January 2025 Microsoft released [Phi-4](https://huggingface.co/microsoft/phi-
 
 Taken together these three events shift the 2026 conversation about "RAG for [MES](/en/mes-system) — cloud or on-prem?" away from where it sat two years ago. The local stack works, costs hundreds rather than thousands of euros per month, and does not require the parameters of your process, the names of your operators and your quality history to travel to US-EAST-1.
 
-This article walks through a concrete architecture for such a stack in an MES environment, shows measured tokens-per-second and RAM numbers, identifies where it makes sense to deploy and — honestly — where this approach simply does not work.
+This article walks through a concrete architecture for such a stack running alongside a manufacturing execution system, shows measured tokens-per-second and RAM numbers, identifies where it makes sense to deploy and — honestly — where this approach simply does not work.
 
 ## Why RAG, not just an LLM
 

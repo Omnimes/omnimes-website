@@ -62,7 +62,7 @@ Takie szczegółowe dane pozwalają planować produkcję bardziej świadomie i p
 
 ## Jak OmniMES wspiera monitorowanie OEE?
 
-OmniMES został stworzony z myślą o automatycznym i precyzyjnym monitorowaniu OEE bez konieczności ręcznego raportowania. Dzięki integracji z maszynami, licznikami cykli, czujnikami i systemami zarządzania produkcją, OmniMES sam zbiera wszystkie dane potrzebne do wyliczenia OEE.
+OmniMES to [system MES](/pl/system-mes) stworzony z myślą o automatycznym i precyzyjnym monitorowaniu OEE bez konieczności ręcznego raportowania. Dzięki integracji z maszynami, licznikami cykli, czujnikami i systemami zarządzania produkcją, OmniMES sam zbiera wszystkie dane potrzebne do wyliczenia OEE.
 
 System w czasie rzeczywistym oblicza dostępność, wydajność i jakość, a następnie prezentuje je na przejrzystych dashboardach. Użytkownicy widzą dokładnie, gdzie powstają straty, jaka jest ich skala oraz jakie zdarzenia mają największy wpływ na wynik końcowy.
 
@@ -74,4 +74,4 @@ System pozwala nie tylko monitorować przeszłość, ale również reagować na 
 
 Wskaźnik OEE jest jednym z najważniejszych narzędzi w nowoczesnym zarządzaniu produkcją, ale jego wartość ujawnia się dopiero wtedy, gdy jest mierzony automatycznie i interpretowany w czasie rzeczywistym. OmniMES umożliwia to w sposób intuicyjny, dokładny i niezawodny, pozwalając firmom osiągać wyższe moce przerobowe bez dodatkowych inwestycji w sprzęt.
 
-[**Chcesz sprawdzić, jak OmniMES może pomóc Twojej firmie w monitorowaniu OEE? Wypełnij formularz kontaktowy i porozmawiaj z naszym ekspertem.**](https://www.omnimes.com/pl/kontakt)
+[**Chcesz sprawdzić, jak OmniMES może pomóc Twojej firmie w monitorowaniu OEE? Wypełnij formularz kontaktowy i porozmawiaj z naszym ekspertem.**](/pl/kontakt)

@@ -40,7 +40,7 @@ Each stage does not negate the previous one but expands on it, responding to new
 
 - **Big Data and predictive analytics:** sensor data helps predict failures and optimize production.
 
-- **System integration:** from the shop floor to ERP and [MES systems](/en/mes-system), everything is digitally connected.
+- **System integration:** from the shop floor to ERP and [MES systems](/en/mes-system) (manufacturing execution systems), everything is digitally connected.
 
 - **Smart Factory:** the factory becomes an autonomous organism capable of independent, data-driven decisions.
 
@@ -90,4 +90,4 @@ For business, the difference is fundamental: from a *“cost factory”* to a *�
 
 Companies aiming to implement Industry 4.0 and 5.0 concepts need systems that not only collect data but also support decision-making and ensure full process integration.
 
-One such solution is **OmniMES** – a proprietary MES-class system that combines production digitalization with modern Industry 5.0 trends. More information can be found here: [www.omnimes.com](https://www.omnimes.com)
+One such solution is **OmniMES** – a proprietary MES-class system that combines production digitalization with modern Industry 5.0 trends. More information can be found here: [www.omnimes.com](/en)

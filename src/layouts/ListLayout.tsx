@@ -3,13 +3,13 @@
 import { useState } from "react"
 import { tagLabel } from "@/data/tagLabels"
 import { usePathname } from "@/navigation"
-import { slug as slugify } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
 import { LuCalendar, LuSearch } from "react-icons/lu"
 
 import getFormattedDate from "@/lib/getFormattedDate"
 import { CustomLink } from "@/components/Link"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
+import { tagSlug } from "@/lib/tagSlug"
 
 interface PaginationProps {
   totalPages: number
@@ -131,7 +131,7 @@ export default function ListLayout({
               {tagList.map((tag, i) => (
                 <CustomLink
                   key={`${slug}-${tag.value}-${i}`}
-                  href={`/tags/${slugify(tag.label)}`}
+                  href={`/tags/${tagSlug(tag.label)}`}
                   className="ol-card-tag"
                 >
                   {tagLabel(tag.label, lang)}

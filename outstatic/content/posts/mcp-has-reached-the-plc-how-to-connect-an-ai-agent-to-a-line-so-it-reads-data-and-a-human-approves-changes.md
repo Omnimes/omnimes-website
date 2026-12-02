@@ -44,7 +44,7 @@ That gives three rules, and the example follows all of them:
 
 ![Architecture: PLC and gateway in the OT zone push data over MQTT Sparkplug B to a broker and TimescaleDB in the MES zone, the MCP server reads that copy, and a setpoint change returns to the PLC through a proposal queue and an operator](/images/post-mcp-sterownik/mcp-architektura-en.png)
 
-In production, the MCP server should not talk to the controller at all. Line data travels through a gateway and MQTT Sparkplug B to a broker and a time-series database outside the OT network, and the agent reads that copy. OmniMES is built this way: the system never connects to controllers, telemetry arrives over MQTT Sparkplug B and lands in TimescaleDB, and that is the data the MCP server uses. A setpoint change goes back into OT by one route only, through a person.
+In production, the MCP server should not talk to the controller at all. Line data travels through a gateway and MQTT Sparkplug B to a broker and a time-series database outside the OT network, and the agent reads that copy. OmniMES, our [MES system](/en/mes-system), is built this way: the manufacturing execution system never connects to controllers, telemetry arrives over MQTT Sparkplug B and lands in TimescaleDB, and that is the data the MCP server uses. A setpoint change goes back into OT by one route only, through a person.
 
 The example below connects to OPC UA directly because that is the quickest thing to run on a test bench. The rules stay the same; only the read source changes.
 

@@ -16,7 +16,7 @@ For 50 years an industrial robot learned one task through **teach-pendant trajec
 
 In 2024 and 2025 three projects rewired that reality. **[Pi-Zero](https://www.physicalintelligence.company/blog/pi0)** (Physical Intelligence, November 2024) — the first open foundation model for robotic manipulation, trained on 10,000 hours of demonstrations across many robot platforms. **[OpenVLA](https://openvla.github.io/)** (Stanford, June 2024) — a 7-billion-parameter Vision-Language-Action model that fuses an LLM with a motor policy. **[GR00T N1.5](https://developer.nvidia.com/project-gr00t)** (NVIDIA, Computex 2026) — the first production-grade NVIDIA foundation model for humanoid and manipulator robots. All three with open weights.
 
-In practice, the integration model for robots on a production line changes. The operator shows the robot in VR what to do (teleoperation, 5–10 demonstrations), the model translates it into a real-time trajectory, the [MES](/en/mes-system) stores the task as a prompt plus few-shot demonstrations. A new product variant on the line? The robot pulls the prompt from MES and generates motion with no programmer intervention.
+In practice, the integration model for robots on a production line changes. The operator shows the robot in VR what to do (teleoperation, 5–10 demonstrations), the model translates it into a real-time trajectory, the [manufacturing execution system (MES)](/en/mes-system) stores the task as a prompt plus few-shot demonstrations. A new product variant on the line? The robot pulls the prompt from MES and generates motion with no programmer intervention.
 
 Below: each of the three models, where it works today, where it does not, and what it means for European MES integrators.
 

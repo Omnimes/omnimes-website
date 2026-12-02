@@ -12,7 +12,7 @@ tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"va
 publishedAt: '2026-11-23T08:00:00.000Z'
 ---
 
-An AI assistant connected to a [MES](/en/mes-system) over MCP answers in text. Ask "what does OEE on the cutting line look like this week?" and you get a paragraph of numbers or a Markdown table. That is fine for a quick answer. It stops being fine when you need to compare five plan variants, scan a control chart with 200 points, or pick a machine from a list and see its trend straight away.
+An AI assistant connected to a [manufacturing execution system (MES)](/en/mes-system) over MCP answers in text. Ask "what does OEE on the cutting line look like this week?" and you get a paragraph of numbers or a Markdown table. That is fine for a quick answer. It stops being fine when you need to compare five plan variants, scan a control chart with 200 points, or pick a machine from a list and see its trend straight away.
 
 MCP Apps closes that gap. An MCP server returns not just data but an interface: an HTML document that the client, for example Claude Desktop, renders in a frame inside the conversation. In OmniMES 5.0, released yesterday, every App Studio app and every app shipped with the system has its own MCP Apps resource and its own tool. This article explains how that works at the protocol level and what we did so that an app in the frame cannot see more than it should.
 

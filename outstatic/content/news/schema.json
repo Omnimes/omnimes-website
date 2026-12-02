@@ -8,6 +8,13 @@
       "fieldType": "String",
       "dataType": "string",
       "title": "lang"
+    },
+    "translation": {
+      "required": false,
+      "description": "Slug tego samego artykułu w drugim języku (dla wpisu PL: slug wersji EN, dla EN: slug wersji PL). Łączy wersje językowe (hreflang) — BO-1589.",
+      "fieldType": "String",
+      "dataType": "string",
+      "title": "translation"
     }
   }
 }

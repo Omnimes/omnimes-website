@@ -15,7 +15,7 @@ publishedAt: '2025-12-01T09:58:28.000Z'
 
 Rola kierownika produkcji staje się z roku na rok coraz bardziej złożona. Współczesne zakłady wymagają nie tylko utrzymania płynności pracy i terminowej realizacji planów, ale też optymalizacji kosztów, szybkiego reagowania na odchylenia oraz budowania kultury ciągłego doskonalenia. W takim środowisku tradycyjne arkusze w Excelu, ręczne raporty czy intuicyjne decyzje przestają wystarczać.
 
-To właśnie w tym miejscu swoją wartość pokazuje **OmniMES** — system, który dostarcza kierownikowi produkcji narzędzi do podejmowania świadomych, szybkich i trafnych decyzji.
+To właśnie w tym miejscu swoją wartość pokazuje **OmniMES** — [system MES](/pl/system-mes), który dostarcza kierownikowi produkcji narzędzi do podejmowania świadomych, szybkich i trafnych decyzji.
 
 ## Jedno źródło prawdy — dane w czasie rzeczywistym
 
@@ -61,4 +61,4 @@ Zarządzanie produkcją w dzisiejszych czasach wymaga narzędzi, które są szyb
 
 Jeśli chcesz wprowadzić rozwiązanie, które ułatwi zarządzanie produkcją i pomoże zwiększyć jej efektywność, OmniMES to naturalny wybór.
 
-[**Wypełnij formularz kontaktowy i dowiedz się, jak OmniMES może usprawnić pracę Twojego działu produkcji.**](https://www.omnimes.com/pl/kontakt)
+[**Wypełnij formularz kontaktowy i dowiedz się, jak OmniMES może usprawnić pracę Twojego działu produkcji.**](/pl/kontakt)

@@ -13,7 +13,7 @@ publishedAt: '2025-10-06T19:45:59.559Z'
 ---
 
 \
-OmniMES to nowoczesny system klasy **MES (Manufacturing Execution System)** zaprojektowany w oparciu o **architekturę mikrousługową**. Taki model zapewnia skalowalność, elastyczność oraz możliwość niezależnego rozwoju i wdrażania poszczególnych modułów systemu – od komunikacji z maszynami po analitykę danych i zarządzanie produkcją.
+OmniMES to nowoczesny [system MES](/pl/system-mes) (**Manufacturing Execution System**, czyli system realizacji produkcji) zaprojektowany w oparciu o **architekturę mikrousługową**. Taki model zapewnia skalowalność, elastyczność oraz możliwość niezależnego rozwoju i wdrażania poszczególnych modułów systemu – od komunikacji z maszynami po analitykę danych i zarządzanie produkcją.
 
 ---
 

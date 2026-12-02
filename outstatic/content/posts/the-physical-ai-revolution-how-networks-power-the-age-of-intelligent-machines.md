@@ -28,7 +28,7 @@ Digital twins support these models in two ways: as simulation environments for t
 
 ### From Design Tool to Autonomous Partner
 
-For years, digital twins served primarily as design and simulation tools. Engineers tested jet engines before manufacturing them, modeled factory floors to identify inefficiencies. Physical AI fundamentally changes their role.
+For years, digital twins served primarily as design and simulation tools. Engineers tested jet engines before manufacturing them, modeled factory floors to identify inefficiencies. Physical AI fundamentally changes their role. In a factory, a twin is only as current as the data behind it, and that data usually comes from the [MES system](/en/mes-system) tracking machine states, orders and output.
 
 Today, twins are part of a continuous control loop — constantly updated with sensor data, generating predictions, and sending commands back to physical machines. This entire cycle happens in milli- or even microseconds, which means the underlying infrastructure must move enormous volumes of data at extraordinary speed.
 

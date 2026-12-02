@@ -23,7 +23,7 @@ publishedAt: '2025-09-09T06:56:07.720Z'
 ---
 ### Introduction
 
-Industry 5.0 is no longer just about automation but about **smart use of data**. With IoT and [MES](/en/mes-system), every machine produces endless streams of signals. The challenge is not in collecting them, but in **analyzing and using them in real time**. Vector databases and AI are increasingly at the heart of this process.
+Industry 5.0 is no longer just about automation but about **smart use of data**. With IoT and a [manufacturing execution system (MES)](/en/mes-system), every machine produces endless streams of signals. The challenge is not in collecting them, but in **analyzing and using them in real time**. Vector databases and AI are increasingly at the heart of this process.
 
 ### Why are time series difficult?
 

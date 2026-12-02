@@ -79,7 +79,7 @@ Nowoczesne HMI muszą:
 
 ### Integracja z systemami MES
 
-Skuteczna integracja HMI z MES wymaga:
+Skuteczna integracja HMI z [systemem MES](/pl/system-mes) wymaga:
 
 - Standaryzacji protokołów komunikacyjnych
 - Cyberbezpieczeństwa w sieciach OT/IT

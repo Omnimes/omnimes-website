@@ -5,13 +5,13 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'studio-aplikacji-w-omnimes-aplikacje-budowane-z-claude'
-description: 'OmniMES 4.9.0 wprowadza Studio aplikacji (Beta): opisujesz zwykłym językiem, czego potrzebujesz, a Claude buduje interaktywną aplikację na żywych danych z maszyn, zleceń i pomiarów. Aplikacja trafia do menu, udostępniasz ją wybranym osobom, a każda z nich widzi w niej tylko to, do czego ma uprawnienia. Wszystko w otwartym standardzie MCP Apps.'
+description: 'Wersja 4.9.0 systemu MES OmniMES wprowadza Studio aplikacji (Beta): opisujesz zwykłym językiem, czego potrzebujesz, a Claude buduje interaktywną aplikację na żywych danych z maszyn, zleceń i pomiarów. Aplikacja trafia do menu, udostępniasz ją wybranym osobom, a każda z nich widzi w niej tylko to, do czego ma uprawnienia. Wszystko w otwartym standardzie MCP Apps.'
 coverImage: '/images/news/studio-aplikacji/cover-pl.jpg'
 lang: 'pl'
 publishedAt: '2026-11-15T12:00:00.000Z'
 ---
 
-Każdy zakład ma pytania, na które żaden gotowy ekran nie odpowiada wprost: ile złotych kosztowały wczorajsze przestoje na linii cięcia, które zlecenia nie zdążą na termin, co przekazać następnej zmianie. Zwykle kończy się to arkuszem kalkulacyjnym albo zamówieniem kolejnego raportu. Od wersji **4.9.0** OmniMES ma **Studio aplikacji**: opisujesz w rozmowie z Claude, czego potrzebujesz, a Claude buduje interaktywną aplikację na żywych danych z Twojej produkcji — ze wskaźnikami, wykresami, tabelami, notatkami i formularzami. Gotowa aplikacja trafia do menu OmniMES, obok pozostałych ekranów. Studio opiera się na otwartym standardzie **MCP Apps** i jest oznaczone w menu jako **[Beta]**.
+Każdy zakład ma pytania, na które żaden gotowy ekran nie odpowiada wprost: ile złotych kosztowały wczorajsze przestoje na linii cięcia, które zlecenia nie zdążą na termin, co przekazać następnej zmianie. Zwykle kończy się to arkuszem kalkulacyjnym albo zamówieniem kolejnego raportu. Od wersji **4.9.0** OmniMES, nasz [system MES](/pl/system-mes), ma **Studio aplikacji**: opisujesz w rozmowie z Claude, czego potrzebujesz, a Claude buduje interaktywną aplikację na żywych danych z Twojej produkcji — ze wskaźnikami, wykresami, tabelami, notatkami i formularzami. Gotowa aplikacja trafia do menu OmniMES, obok pozostałych ekranów. Studio opiera się na otwartym standardzie **MCP Apps** i jest oznaczone w menu jako **[Beta]**.
 
 <video controls width="100%" preload="metadata" poster="/videos/omnimes-studio-aplikacji-pl.jpg">
   <source src="/videos/omnimes-studio-aplikacji-pl.mp4" type="video/mp4" />

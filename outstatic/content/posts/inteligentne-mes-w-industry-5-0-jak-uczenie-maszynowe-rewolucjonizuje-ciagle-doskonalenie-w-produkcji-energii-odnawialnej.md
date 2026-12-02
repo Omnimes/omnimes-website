@@ -32,7 +32,7 @@ publishedAt: '2025-06-26T09:00:00.000Z'
 **ROI do 15% wzrostu efektywności przy 10–20% poprawie wydajności magazynowania energii – oto realna moc AI w nowoczesnej energetyce.**
 
 W erze **Industry 5.0**, gdzie technologia łączy się z humanistycznym podejściem do produkcji, sektor energii odnawialnej doświadcza bezprecedensowego wzrostu – z rekordowymi **18.6 GW** dodatkowej mocy solarnej tylko w pierwszych dziewięciu miesiącach 2024 roku.\
-**Manufacturing Execution Systems (MES)** wspomagane uczeniem maszynowym stają się kluczowym elementem tej transformacji, oferując konkretne korzyści biznesowe i techniczne.
+**Manufacturing Execution Systems (MES)**, czyli [systemy realizacji produkcji](/pl/system-mes), wspomagane uczeniem maszynowym stają się kluczowym elementem tej transformacji, oferując konkretne korzyści biznesowe i techniczne.
 
 ---
 

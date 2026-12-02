@@ -26,7 +26,7 @@ Przemysł 4.0 jest definiowany przez **technologie**: IoT, chmura, AI, cyber-phy
 2. **Sustainable** — produkcja jest oceniana nie tylko wskaźnikiem OEE, ale też emisjami CO₂, zużyciem wody, cyrkularnością surowców.
 3. **Resilient** — system produkcyjny przetrwa zakłócenie (pandemia, wojna, wahanie energetyczne) dzięki elastyczności i redundancji, nie przez skrajną optymalizację kosztu jednostkowego.
 
-**To nie jest "cofanie się" od 4.0.** To nadbudowanie nad tymi samymi technologiami warstwy, która odpowiada na pytanie "po co". Infrastruktura 4.0 pozostaje fundamentem — bez MES, IoT i chmury 5.0 nie ma o czym mówić.
+**To nie jest "cofanie się" od 4.0.** To nadbudowanie nad tymi samymi technologiami warstwy, która odpowiada na pytanie "po co". Infrastruktura 4.0 pozostaje fundamentem — bez [systemu MES](/pl/system-mes), IoT i chmury 5.0 nie ma o czym mówić.
 
 ## Nowa rola operatora — operator 4.0, 5.0, augmented
 

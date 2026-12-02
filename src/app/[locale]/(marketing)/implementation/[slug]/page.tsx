@@ -47,7 +47,7 @@ async function getData({ params }: { params: { slug: string; locale: string } })
     return undefined
   }
 
-  const content = await MDXServer(course.content)
+  const content = await MDXServer(course.content, params.locale)
   return {
     ...course,
     content,

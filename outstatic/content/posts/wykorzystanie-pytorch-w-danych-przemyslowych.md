@@ -146,4 +146,4 @@ PyTorch to biblioteka open-source opracowana przez Facebooka, znana ze swojej el
 | **Dane czasowe** | Bardzo dobre | Bardzo dobre | Ograniczone |
 | **Dane tabelaryczne** | Średnie | Średnie | Bardzo dobre |
 
-PyTorch jest idealnym wyborem, gdy analiza danych wymaga dużej elastyczności lub zaawansowanych modeli, takich jak LSTM. Dla danych tabelarycznych, algorytmy boostingowe pozostają najlepszą opcją. TensorFlow i PyTorch są podobne w zastosowaniach, ale PyTorch wyróżnia się w badaniach i prototypowaniu, podczas gdy TensorFlow lepiej sprawdza się w aplikacjach produkcyjnych.
+PyTorch jest idealnym wyborem, gdy analiza danych wymaga dużej elastyczności lub zaawansowanych modeli, takich jak LSTM. Dla danych tabelarycznych, algorytmy boostingowe pozostają najlepszą opcją. TensorFlow i PyTorch są podobne w zastosowaniach, ale PyTorch wyróżnia się w badaniach i prototypowaniu, podczas gdy TensorFlow lepiej sprawdza się w aplikacjach produkcyjnych. Niezależnie od wybranej biblioteki model jest tak dobry jak dane, dlatego szeregi czasowe z maszyn warto pobierać z [systemu MES](/pl/system-mes), który zapisuje je z sygnaturą czasu i kontekstem zlecenia.

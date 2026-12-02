@@ -13,9 +13,9 @@ publishedAt: '2025-11-24T08:16:36.919Z'
 
 Udostępniamy oficjalny kanał szkoleniowy OmniMES – przestrzeń stworzoną dla specjalistów produkcji, automatyki, integratorów oraz firm wdrażających cyfryzację w środowiskach Industry 4.0 / 5.0.
 
-**OmniMES to platforma MES łącząca produkcję, energię i automatyzację w jednym ekosystemie.**
+**OmniMES to [system MES](/pl/system-mes) łączący produkcję, energię i automatyzację w jednym ekosystemie.**
 
-Na kanale publikujemy krótkie lekcje, case study i praktyczne przewodniki dla użytkowników oraz administratorów.
+Na kanale publikujemy krótkie lekcje, case study i praktyczne przewodniki dla użytkowników oraz administratorów. Nowi operatorzy i kierownicy zmian mogą dzięki nim poznać system we własnym tempie, bez odrywania całego działu od pracy na szkolenie stacjonarne.
 
 ### **Co znajdziesz na kanale?**
 
@@ -36,6 +36,6 @@ Na kanale publikujemy krótkie lekcje, case study i praktyczne przewodniki dla u
 
 ---
 
-Materiały wideo będą publikowane zarówno na kanale YouTube, jak i na stronie [Omnimes](https://omnimes.com), tak aby użytkownicy mogli wygodnie korzystać z treści w obu miejscach.
+Materiały wideo będą publikowane zarówno na kanale YouTube, jak i na stronie [Omnimes](/pl), tak aby użytkownicy mogli wygodnie korzystać z treści w obu miejscach.
 
 Zapraszamy do subskrypcji i śledzenia nowych materiałów na naszym kanale: [Oficjalny kanał szkoleniowy systemu OmniMES](https://www.youtube.com/@omni-mes)

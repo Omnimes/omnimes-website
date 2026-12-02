@@ -80,4 +80,4 @@ OmniMES pozwala analizować produkcję w czasie rzeczywistym, obliczać OEE, kon
 
 W świecie Przemysłu 4.0 przewagę zdobywają nie ci, którzy mają najwięcej maszyn, ale ci, którzy najlepiej wykorzystują dane.
 
-**Chcesz sprawdzić, jak [OmniMES](https://www.omnimes.com/pl) może uporządkować dane w Twoim zakładzie? Skontaktuj się z nami i zobacz, jak wygląda nowoczesne zarządzanie produkcją.**
+**Chcesz sprawdzić, jak [OmniMES](/pl) może uporządkować dane w Twoim zakładzie? Skontaktuj się z nami i zobacz, jak wygląda nowoczesne zarządzanie produkcją.**

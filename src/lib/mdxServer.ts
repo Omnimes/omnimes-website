@@ -12,7 +12,9 @@ import remarkGfm from "remark-gfm"
 import remarkMath from "remark-math"
 import { Pluggable } from "unified"
 
-export default async function MDXServer(code: string) {
+import rehypeInternalLinks from "@/lib/rehypeInternalLinks"
+
+export default async function MDXServer(code: string, locale?: string) {
   const result = await bundleMDX({
     source: code,
     mdxOptions(options) {
@@ -33,6 +35,7 @@ export default async function MDXServer(code: string) {
         rehypeHighlight,
         [rehypePrettyCode, { theme: "dracula" }],
         [rehypeAutolinkHeadings, { behavior: "wrap" }],
+        [rehypeInternalLinks, { locale }], // BO-1589
       ] as Pluggable[]
       return options
     },

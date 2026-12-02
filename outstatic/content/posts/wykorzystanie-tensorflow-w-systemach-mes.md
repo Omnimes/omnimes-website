@@ -18,7 +18,7 @@ TensorFlow to biblioteka open-source opracowana przez Google, służąca do budo
 
 ### **Zastosowanie w MES**
 
-TensorFlow umożliwia budowę zaawansowanych modeli opartych na sieciach neuronowych do analizy dużych, złożonych zestawów danych przemysłowych.
+TensorFlow umożliwia budowę zaawansowanych modeli opartych na sieciach neuronowych do analizy dużych, złożonych zestawów danych przemysłowych, które gromadzi [system MES](/pl/system-mes): sygnałów z maszyn, zdarzeń przestojów i wyników kontroli jakości.
 
 #### **Proces implementacji:**
 

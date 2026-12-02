@@ -66,7 +66,7 @@ Sparkplug B to protokół oparty na MQTT, rozwijany przez Arlena Nippera, jedneg
 
 ![XML i JSON - główne różnice w formacie danych](/images/image-AxNT.png)
 
-Główna różnica obu protokołów polega na braku centralizacji w OPC UA, co w przypadku próby zbierania danych może być wyzwaniem.
+Główna różnica obu protokołów polega na braku centralizacji w OPC UA, co przy zbieraniu danych z wielu sterowników do jednego [systemu MES](/pl/system-mes) może być wyzwaniem.
 
 ![Diagram porównujący struktury sieci MQTT/Sparkplug B i OPC UA, przy czym MQTT/Sparkplug B ma węzeł centralny, a OPC UA przedstawia w pełni połączoną sieć.](/images/image-q3ot-U4MD.png)
 

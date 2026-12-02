@@ -36,7 +36,7 @@ The three models differ in architecture and training data:
 
 ## A benchmark on real sensor data
 
-We picked a use case close to a typical MES setup: predicting failures of a screw compressor in a 24-hour horizon, based on six BMS signals (X/Y/Z vibration, casing temperature, discharge pressure, motor current). Data: 18 months of history, 1 Hz sample rate, 14 failures across the period. Test set: the most recent three months, three failures.
+We picked a use case close to what a typical manufacturing execution system already monitors: predicting failures of a screw compressor in a 24-hour horizon, based on six BMS signals (X/Y/Z vibration, casing temperature, discharge pressure, motor current). Data: 18 months of history, 1 Hz sample rate, 14 failures across the period. Test set: the most recent three months, three failures.
 
 Comparison setup:
 

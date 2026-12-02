@@ -14,7 +14,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"dataVisualization","label
 publishedAt: '2026-04-20T08:00:00.000Z'
 ---
 
-Jednym z częściej zadawanych pytań w projektach MES jest: **jak zbudować dashboardy analityczne na danych, które żyją w MongoDB, bez przepisywania backendu do bazy SQL?** W OmniMES używamy do tego **Redash** — z dwóch powodów. Po pierwsze, Redash potrafi konsumować REST API jako źródło danych. Po drugie, ma mechanizm **Query Results**, który pozwala pisać pełny SQL na wyniku dowolnego wcześniejszego zapytania.
+Jednym z częściej zadawanych pytań przy wdrożeniu [systemu MES](/pl/system-mes) jest: **jak zbudować dashboardy analityczne na danych, które żyją w MongoDB, bez przepisywania backendu do bazy SQL?** W OmniMES używamy do tego **Redash** — z dwóch powodów. Po pierwsze, Redash potrafi konsumować REST API jako źródło danych. Po drugie, ma mechanizm **Query Results**, który pozwala pisać pełny SQL na wyniku dowolnego wcześniejszego zapytania.
 
 W praktyce daje to kombinację, która dla wielu wdrożeń MES okazuje się przełomowa: **siła SQL (JOIN, CTE, funkcje okienne) na danych z nierelacyjnej bazy**, bez zmian w warstwie produkcyjnej. Artykuł pokazuje krok po kroku, jak to uruchomić — od konfiguracji Redasha, przez zapytanie do REST API OmniMES, po SQL wyliczający trend wibracji i gotową wizualizację na dashboardzie.
 

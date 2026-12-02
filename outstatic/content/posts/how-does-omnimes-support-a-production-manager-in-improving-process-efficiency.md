@@ -16,7 +16,7 @@ publishedAt: '2025-12-01T18:49:12.000Z'
 
 **The role of a production manager is becoming more complex every year. Modern factories demand not only smooth operations and on-time execution, but also cost optimization, rapid reaction to deviations, and building a culture of continuous improvement. In such an environment, traditional Excel sheets, manual reports, or intuition-based decisions are no longer enough.**
 
-This is where **OmniMES** proves its value — a system that gives the production manager tools to make informed, fast, and accurate decisions.
+This is where **OmniMES** proves its value — an [MES system](/en/mes-system) that gives the production manager tools to make informed, fast, and accurate decisions.
 
 ---
 
@@ -30,7 +30,7 @@ Information that once arrived with delays is now available instantly — on a co
 
 ## **Full control over downtimes and loss causes**
 
-Most production losses come from small, often unnoticed events — micro-stops, speed drops, or quality issues. Without a system, these are difficult to detect and even harder to analyze. OmniMES automatically registers every event and links it to a specific machine, shift, and order.
+Most production losses come from small, often unnoticed events — micro-stops, speed drops, or quality issues. Without a production management system, these are difficult to detect and even harder to analyze. OmniMES automatically registers every event and links it to a specific machine, shift, and order.
 
 A production manager can finally understand *why* efficiency drops instead of only seeing that the result is worse. The system highlights the causes of losses, shows their magnitude, and helps prioritize improvement actions.
 
@@ -74,4 +74,4 @@ Managing production today requires tools that are fast, precise, and reliable. O
 
 If you want a solution that simplifies production management and increases efficiency, OmniMES is the natural choice.
 
-[**Fill out the contact form and learn how OmniMES can improve the performance of your production department.**](https://www.omnimes.com/en/contact)
+[**Fill out the contact form and learn how OmniMES can improve the performance of your production department.**](/en/contact)

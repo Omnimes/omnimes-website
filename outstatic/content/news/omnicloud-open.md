@@ -5,7 +5,7 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'omnicloud-open'
-description: 'OmniCloud is an innovative SaaS (Software as a Service) platform that enables you to launch the OmniMES system - a fully functional tool for digital production management — in just a few minutes. Thanks to automated deployment, there is no need for IT department support or complex configuration. The entire installation process takes as little as 10 minutes.'
+description: 'OmniCloud is an innovative SaaS (Software as a Service) platform that enables you to launch OmniMES - a fully functional production management system (MES) — in just a few minutes. Thanks to automated deployment, there is no need for IT department support or complex configuration. The entire installation process takes as little as 10 minutes.'
 coverImage: '/images/omncloud-E0ND.png'
 lang: 'en'
 publishedAt: '2025-10-16T21:29:44.669Z'
@@ -17,7 +17,7 @@ We are delighted to announce that [OmniCloud](https://cloud.omnimes.com), our ne
 
 ## What is OmniCloud?
 
-[**OmniCloud**](https://cloud.omnimes.com) **is an innovative SaaS (Software as a Service)** platform that enables you to launch the [OmniMES](https://www.omnimes.com/en) system - a fully functional tool for digital production management — in just a few minutes. Thanks to automated deployment, there is no need for IT department support or complex configuration. The entire installation process takes as little as 10 minutes.
+[**OmniCloud**](https://cloud.omnimes.com) **is an innovative SaaS (Software as a Service)** platform that enables you to launch [OmniMES](/en) - a fully functional production management system — in just a few minutes. Thanks to automated deployment, there is no need for IT department support or complex configuration. The entire installation process takes as little as 10 minutes.
 
 **OmniCloud embodies the concept of Industry 5.0**, where humans and technology work together in harmony to create flexible, sustainable, and intelligent production processes. It is a solution that brings your factory’s digital transformation to a whole new level.
 
@@ -29,7 +29,7 @@ OmniCloud is the fastest way to digitize your production facility — without ri
 
 ## Try the system yourself
 
-We invite you to test the system in practice. Take advantage of our free demo version (https://www.omnimes.com/en/demo) and discover how easily cloud technology can enhance production management.
+We invite you to test the system in practice. Take advantage of our [free demo version](/en/demo) and discover how easily cloud technology can enhance production management.
 
 ## Meet us at Warsaw Industry Week!
 
@@ -37,4 +37,4 @@ From November 4th to 6th, we invite you to visit our Multiprojekt booth (F2.34) 
 
 **OmniCloud – the cloud-based [MES system](/en/mes-system) you can launch in just 10 minutes.**
 
-Do you have any questions? [Contact us](https://www.omnimes.com/en/contact) and our experts will guide you through the entire implementation process.
+Do you have any questions? [Contact us](/en/contact) and our experts will guide you through the entire implementation process.

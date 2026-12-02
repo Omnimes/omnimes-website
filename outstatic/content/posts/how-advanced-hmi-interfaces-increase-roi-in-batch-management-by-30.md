@@ -78,7 +78,7 @@ Modern HMIs must:
 
 - Support predictive maintenance
 
-**Integration with [MES](/en/mes-system) requires:**
+**Integration with a [manufacturing execution system (MES)](/en/mes-system) requires:**
 
 - Standardized communication protocols
 

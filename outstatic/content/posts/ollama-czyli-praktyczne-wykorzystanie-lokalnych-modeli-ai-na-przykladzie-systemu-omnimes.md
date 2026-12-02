@@ -116,13 +116,13 @@ Największe znaczenie ma wynik testu **MMLU** gdzie widzimy że **model Llama3 p
 
 **W związku z czym wynik używania tego modelu jako naszej lokalnej AI odzwierciedla pozytywne odczucie w jej używaniu.**
 
-Skoro mamy już opis oprogramowanie **Ollama** oraz modelu **Llama3** z częściowym porównaniem go na tle innych modeli, przystąpmy do przedstawienia jego działania w akcji na przykładzie systemu do realizacji produkcji - **Ominmes**.
+Skoro mamy już opis oprogramowanie **Ollama** oraz modelu **Llama3** z częściowym porównaniem go na tle innych modeli, przystąpmy do przedstawienia jego działania w akcji na przykładzie [systemu realizacji produkcji (MES)](/pl/system-mes) - **Omnimes**.
 
 ## Wykorzystanie Ollama na przykładzie Omnimes
 
 Korzystając z API serwera Ollama zaimplementowaliśmy korzystanie lokalnej AI w systemie Omnimes. Jej działanie opiera się na bardzo prostym ustawianiu danych podobnych jak w przypadku korzystania z API od Open AI o czym pisałem we wcześniejszym poście link poniżej:
 
-[https://www.omnimes.com/pl/blog/praktyczne-zastosowanie-aystenta-ai-integracja-api-gpt-4-z-aplikacja-webowa-do-analizy-danych](https://omnimes.com/pl/blog/praktyczne-zastosowanie-aystenta-ai-integracja-api-gpt-4-z-aplikacja-webowa-do-analizy-danych)
+[Praktyczne zastosowanie asystenta AI. Integracja API GPT od OpenAI z aplikacją webową do analizy danych](/pl/blog/praktyczne-zastosowanie-aystenta-ai-integracja-api-gpt-4-z-aplikacja-webowa-do-analizy-danych)
 
 ![Ustawienia modelu AI w systemie Omimes](/images/image-U0Nj.png)
 
@@ -156,4 +156,4 @@ Jednakże używanie **Ollama** dla potrzeb przedsiębiorstw w tego typu systemac
 \
 Dodatkowo otrzymujemy model AI nieskażony błędnymi informacjami ze świata zewnętrznego - przez to mniej podatny na tzw. halucynacje czyli krótko mówiąc przekłamywaniu lub wymyślaniu.
 
-Jeśli jesteś zainteresowany naszym rozwiązaniem na swoim parku maszynowym lub hali produkcyjnej i usprawnieniu procesu produkcyjnego wykorzystując przy tym nowoczesne metody zbierania danych i ich analizowanie, zapraszam do zapoznania się z oferta systemu [Omnimes](https://omnimes.com/pl/oferta)
+Jeśli jesteś zainteresowany naszym rozwiązaniem na swoim parku maszynowym lub hali produkcyjnej i usprawnieniu procesu produkcyjnego wykorzystując przy tym nowoczesne metody zbierania danych i ich analizowanie, zapraszam do zapoznania się z oferta systemu [Omnimes](/pl/oferta)

@@ -14,7 +14,7 @@ publishedAt: '2026-06-08T08:00:00.000Z'
 
 **2 czerwca 2026, Taipei.** Jensen Huang otworzył Computex 2026 trzygodzinnym keynote, w którym po raz pierwszy w historii konferencji większość czasu poświęcił przemysłowi — robotyce, AI factories, digital twins. Konsumencka grafika dostała dziesięć minut na końcu. AMD odpaliło konferencję cztery godziny później, Intel następnego dnia rano. Trzy keynote'y, kilkanaście ogłoszeń, jeden wyraźny wniosek: edge AI na hali produkcyjnej przestaje być kategorią pilotaży.
 
-Z perspektywy MES — pięć rzeczy w tej fali realnie zmienia mapę technologiczną na 2027. Nie wszystko z keynote ma znaczenie dla zakładu produkcyjnego, większość to demo, ale poniższa piątka ma konkretny pipeline produkcyjny w horyzoncie 12 miesięcy.
+Z perspektywy [systemu MES](/pl/system-mes) — pięć rzeczy w tej fali realnie zmienia mapę technologiczną na 2027. Nie wszystko z keynote ma znaczenie dla zakładu produkcyjnego, większość to demo, ale poniższa piątka ma konkretny pipeline produkcyjny w horyzoncie 12 miesięcy.
 
 ## 1. GR00T N1.5 — robot foundation model w wersji produkcyjnej
 

@@ -16,7 +16,7 @@ publishedAt: '2026-06-29T08:00:00.000Z'
 
 Drugie pytanie: czy queryowalność danych z 2022 musi być taka sama jak z 2026? Operator hali nie potrzebuje wykresu temperatury kompresora sprzed 4 lat w 100 ms. Audytor ds. zgodności ([CBAM 1.08.2026](/pl/blog/cbam-dla-eksporterow-stali-aluminium-cementu-pierwszy-raport-1-sierpnia-2026-co-mes-ems-musi-liczyc), [DPP 2027](/pl/blog/digital-product-passport-dpp-wchodzi-do-fabryki-espr-i-battery-regulation-2027-co-mes-musi-umiec-do-lutego)) potrzebuje, żeby dane były dostępne i niezmienialne — ale 5–30 sekundowa latencja jest akceptowalna.
 
-Architektura **3-warstwowego data lake** dla MES rozwiązuje obie kwestie. **Hot** (1–90 dni) w TimescaleDB. **Warm** (90–730 dni) w Apache Iceberg na object storage. **Cold** (>730 dni) w Iceberg z silną kompresją. Wszystko queryowalne przez jeden SQL endpoint dzięki DuckDB. Niżej rozbieram, jak to dziś działa i czy ma sens dla średniego polskiego zakładu.
+Architektura **3-warstwowego data lake** dla [systemu MES](/pl/system-mes) rozwiązuje obie kwestie. **Hot** (1–90 dni) w TimescaleDB. **Warm** (90–730 dni) w Apache Iceberg na object storage. **Cold** (>730 dni) w Iceberg z silną kompresją. Wszystko queryowalne przez jeden SQL endpoint dzięki DuckDB. Niżej rozbieram, jak to dziś działa i czy ma sens dla średniego polskiego zakładu.
 
 ## Co to Apache Iceberg
 

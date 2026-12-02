@@ -16,7 +16,7 @@ publishedAt: '2026-08-31T08:00:00.000Z'
 
 18 lutego 2027 r. zaczyna obowiązywać pierwszy w UE obowiązkowy cyfrowy paszport produktu. Od tego dnia każda bateria LMT, każda bateria przemysłowa o pojemności powyżej 2 kWh i każda bateria do pojazdu elektrycznego wprowadzana do obrotu lub oddawana do użytku musi mieć elektroniczny zapis — paszport baterii (art. 77 ust. 1 [rozporządzenia (UE) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj)). Od publikacji tego tekstu do tej daty zostaje pięć i pół miesiąca.
 
-Termin jest stały, ale część aktów Komisji wciąż nie jest gotowa. Opisujemy, co jest obowiązkowe od lutego, czego jeszcze się nie wypełnia, co pokazały pilotaże i jakie dane powinien dostarczyć MES.
+Termin jest stały, ale część aktów Komisji wciąż nie jest gotowa. Opisujemy, co jest obowiązkowe od lutego, czego jeszcze się nie wypełnia, co pokazały pilotaże i jakie dane powinien dostarczyć [system MES](/pl/system-mes).
 
 ## Kogo dotyczy obowiązek od 18 lutego 2027
 

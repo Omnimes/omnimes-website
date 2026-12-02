@@ -12,7 +12,7 @@ tags: [{"value":"timeSeriesData","label":"time-series data"},{"value":"timescale
 publishedAt: '2026-06-16T08:00:00.000Z'
 ---
 
-OmniMES uses **TimescaleDB** as its database for industrial sensor time-series. It is a PostgreSQL extension from 2017 that adds three mechanisms a modern [MES](/en/mes-system) needs: **hypertables** (automatic partitioning by time), **native compression** (95% storage reduction) and **continuous aggregates** (pre-computed rollups, no hand-written ETL).
+OmniMES uses **TimescaleDB** as its database for industrial sensor time-series. It is a PostgreSQL extension from 2017 that adds three mechanisms a modern [manufacturing execution system (MES)](/en/mes-system) needs: **hypertables** (automatic partitioning by time), **native compression** (95% storage reduction) and **continuous aggregates** (pre-computed rollups, no hand-written ETL).
 
 In our production deployments this stack handles **200 million readings per day** from roughly 50,000 sensors (PLC, OPC UA, MQTT). A typical 30-day OEE aggregation runs in **200–800 ms**. Storage for 18 months of history: **180 GB** after compression. Real-time chart of 100 sensors: **under 100 ms**.
 

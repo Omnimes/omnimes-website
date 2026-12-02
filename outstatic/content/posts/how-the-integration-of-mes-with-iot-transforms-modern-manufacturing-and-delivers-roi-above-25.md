@@ -135,4 +135,4 @@ MES + IoT integration is no longer optional but a necessity. OmniMES is a cataly
 
 - Foster sustainability culture
 
-*This article is based on current 2025 market data and technology trends. OmniMES is available at [www.omnimes.com](http://www.omnimes.com) as a comprehensive MES solution for Industry 5.0.*
+*This article is based on current 2025 market data and technology trends. OmniMES is available at [www.omnimes.com](/en) as a comprehensive MES solution for Industry 5.0.*

@@ -131,4 +131,4 @@ OmniMES is designed exactly for this approach—from rapid start, through pilot,
 ---
 
 Want to see what a pilot could look like in your company?\
-Try [OmniCloud](https://cloud.omnimes.com/) and test [OmniMES](https://www.omnimes.com/en) in real conditions—without high initial costs.
+Try [OmniCloud](https://cloud.omnimes.com/) and test [OmniMES](/en) in real conditions—without high initial costs.

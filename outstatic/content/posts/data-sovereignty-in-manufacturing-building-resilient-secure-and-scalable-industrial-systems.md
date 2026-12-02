@@ -74,7 +74,7 @@ In practice, it means:
 
 - Cloud providers can be changed without disrupting production
 
-- AI and [MES systems](/en/mes-system) continue operating even if the cloud is unavailable
+- AI and [MES systems](/en/mes-system) continue operating even if the cloud is unavailable, so manufacturing execution never depends on an internet link
 
 Factories should never be dependent on a single external platform to keep production running.
 

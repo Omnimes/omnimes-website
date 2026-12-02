@@ -16,7 +16,7 @@ W styczniu 2025 Microsoft udostępnił [Phi-4](https://huggingface.co/microsoft/
 
 Te trzy zdarzenia razem oznaczają, że dyskusja „RAG dla MES — chmura czy wdrożenie lokalne (on-prem)?" w 2026 roku ma już inną odpowiedź niż dwa lata temu. Lokalny stos działa, kosztuje setki, a nie tysiące euro miesięcznie, i nie wymaga, żeby parametry procesu, lista operatorów i historia jakości wędrowały do US-EAST-1.
 
-W tym artykule pokazuję konkretną architekturę takiego stosu w środowisku MES, mierzone wartości tokenów na sekundę i RAM-u, gdzie sensownie to wdrożyć, a gdzie ten model po prostu się nie sprawdzi.
+W tym artykule pokazuję konkretną architekturę takiego stosu w środowisku [systemu MES](/pl/system-mes), mierzone wartości tokenów na sekundę i RAM-u, gdzie sensownie to wdrożyć, a gdzie ten model po prostu się nie sprawdzi.
 
 ## Po co RAG, a nie sam LLM
 

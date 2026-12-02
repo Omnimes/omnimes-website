@@ -14,7 +14,7 @@ publishedAt: '2026-11-30T08:00:00.000Z'
 
 Poniedziałek, 6:10. Kierownik zakładu otwiera Monitoring: czternaście kafelków, trzy żółte, jeden czerwony. Wie, że wycinarka plazmowa stoi. Nie wie, czy przez nią stoi też śrutownica, która dostaje od niej blachy, ani czy piec do hartowania nadal grzeje pusty. Żeby to sprawdzić, przechodzi przez trzy ekrany albo przez halę.
 
-Hala 3D w OmniMES pokazuje to w jednym widoku. To trójwymiarowy model hali, w którym każda maszyna ma sygnalizator, obrys na posadzce i tabliczkę w kolorze swojego stanu. Nad maszynami są plakietki z OEE od północy, a nad modelem ranking największych odbiorców energii. Dane pochodzą z tego samego MES, który zakład już ma. Nie ma osobnego systemu do utrzymania.
+Hala 3D w OmniMES pokazuje to w jednym widoku. To trójwymiarowy model hali, w którym każda maszyna ma sygnalizator, obrys na posadzce i tabliczkę w kolorze swojego stanu. Nad maszynami są plakietki z OEE od północy, a nad modelem ranking największych odbiorców energii. Dane pochodzą z tego samego [systemu MES](/pl/system-mes), który zakład już ma. Nie ma osobnego systemu do utrzymania.
 
 W tym tekście piszemy, czym taki widok różni się od pełnego cyfrowego bliźniaka, co daje kierownikowi i zarządowi, ile kosztuje i gdzie są jego granice.
 

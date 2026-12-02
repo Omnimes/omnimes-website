@@ -11,17 +11,17 @@ lang: 'pl'
 publishedAt: '2025-10-16T20:32:44.000Z'
 ---
 
-Z radością informujemy, że [**OmniCloud**](https://www.omnicloud.com), nasza nowa platforma chmurowa, jest już oficjalnie dostępna! To przełomowe rozwiązanie otwiera zupełnie nowy rozdział w sposobie wdrażania i zarządzania systemami klasy MES.
+Z radością informujemy, że [**OmniCloud**](https://cloud.omnimes.com), nasza nowa platforma chmurowa, jest już oficjalnie dostępna! To przełomowe rozwiązanie otwiera zupełnie nowy rozdział w sposobie wdrażania i zarządzania systemami klasy MES.
 
 ### Czym jest OmniCloud?
 
-[**OmniCloud**](https://www.omnicloud.com) to innowacyjna platforma typu **SaaS (Software as a Service)**, która umożliwia uruchomienie systemu [**OmniMES**](https://www.omnimes.com) – w pełni funkcjonalnego narzędzia do cyfrowego zarządzania produkcją – w zaledwie kilka minut. Dzięki automatycznemu wdrożeniu nie ma potrzeby angażowania działu IT ani przeprowadzania skomplikowanej konfiguracji. Cały proces instalacji zajmuje jedynie około **10 minut**.
+[**OmniCloud**](https://cloud.omnimes.com) to innowacyjna platforma typu **SaaS (Software as a Service)**, która umożliwia uruchomienie [**OmniMES**](/pl) – w pełni funkcjonalnego systemu zarządzania produkcją – w zaledwie kilka minut. Dzięki automatycznemu wdrożeniu nie ma potrzeby angażowania działu IT ani przeprowadzania skomplikowanej konfiguracji. Cały proces instalacji zajmuje jedynie około **10 minut**.
 
 **OmniCloud** realizuje ideę **Przemysłu 5.0**, w której człowiek i technologia współpracują w harmonii, tworząc elastyczne, zrównoważone i inteligentne procesy produkcyjne. To rozwiązanie, które wynosi cyfrową transformację Twojej fabryki na zupełnie nowy poziom.
 
 ### Korzyści
 
-Łącząc moc chmury z funkcjonalnością systemu [**OmniMES**](https://www.omnimes.com), otrzymujesz kompletne narzędzie do zarządzania, analizy i optymalizacji procesów produkcyjnych.\
+Łącząc moc chmury z funkcjonalnością systemu [**OmniMES**](/pl), otrzymujesz kompletne narzędzie do zarządzania, analizy i optymalizacji procesów produkcyjnych.\
 Najważniejsze zalety to:
 
 - pełna kontrola nad produkcją i bieżący podgląd statusu maszyn,
@@ -35,7 +35,7 @@ Najważniejsze zalety to:
 
 ### Wypróbuj system samodzielnie
 
-Zapraszamy do praktycznego przetestowania systemu. Skorzystaj z darmowej wersji demo [omnimes.com/pl/demo](https://www.omnimes.com/pl/demo)\
+Zapraszamy do praktycznego przetestowania systemu. Skorzystaj z darmowej wersji demo [omnimes.com/pl/demo](/pl/demo)\
 i przekonaj się, jak łatwo technologia chmurowa może usprawnić zarządzanie produkcją.
 
 ### Spotkajmy się na Warsaw Industry Week!
@@ -45,4 +45,4 @@ To doskonała okazja do wymiany doświadczeń i uzyskania **specjalnego kodu rab
 
 **OmniCloud – [system MES](/pl/system-mes) w chmurze, który uruchomisz w zaledwie 10 minut.**
 
-Masz pytania? [Skontaktuj się z nami](https://www.omnimes.com/pl/kontakt) – nasi eksperci przeprowadzą Cię przez cały proces wdrożenia.
+Masz pytania? [Skontaktuj się z nami](/pl/kontakt) – nasi eksperci przeprowadzą Cię przez cały proces wdrożenia.

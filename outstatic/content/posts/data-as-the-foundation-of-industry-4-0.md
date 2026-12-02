@@ -49,7 +49,7 @@ Thanks to such solutions, even legacy machines can be integrated into an Industr
 
 ## MES as a Single Source of Truth
 
-The most critical component of the entire architecture is the [MES system](/en/mes-system), which collects data from all machines, devices, and systems in one place. This is where data is structured, analyzed, and presented in a production context.
+The most critical component of the entire architecture is the [MES system](/en/mes-system) (manufacturing execution system), which collects data from all machines, devices, and systems in one place. This is where data is structured, analyzed, and presented in a production context.
 
 An MES system does more than store data—it links it to:
 
@@ -86,5 +86,5 @@ In the world of Industry 4.0, competitive advantage belongs not to those with th
 
 ---
 
-Want to see how [OmniMES](https://www.omnimes.com/en) can bring structure to your production data?\
+Want to see how [OmniMES](/en) can bring structure to your production data?\
 Contact us and discover what modern production management looks like.

@@ -6,14 +6,14 @@ author:
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'relpol-partnerstwo-inteligentna-siec-pomiarow-energii'
 facts: 'Liczniki Relpol RMM · Modbus RTU i TCP · ISO 50001'
-description: 'Multiprojekt Automatyka (producent OmniMES) rozpoczął partnerstwo z Relpol S.A. — polskim producentem przekaźników i liczników energii serii RMM. Wspólna oferta łączy sprzęt pomiarowy Relpolu z systemem OmniMES i modułem OmniEnergy zgodnym z ISO 50001. Cel: jeden dostawca sprzętu i oprogramowania, jedno wsparcie techniczne, zamiast trzech osobnych projektów integracyjnych.'
+description: 'Multiprojekt Automatyka (producent systemu MES OmniMES) rozpoczął partnerstwo z Relpol S.A. — polskim producentem przekaźników i liczników energii serii RMM. Wspólna oferta łączy sprzęt pomiarowy Relpolu z systemem OmniMES i modułem OmniEnergy zgodnym z ISO 50001. Cel: jeden dostawca sprzętu i oprogramowania, jedno wsparcie techniczne, zamiast trzech osobnych projektów integracyjnych.'
 coverImage: '/images/relpol/relpol-liczniki.jpg'
 lang: 'pl'
 tags: [{"label":"Relpol","value":"relpol"},{"label":"Omnimes","value":"omnimes"},{"label":"OmniEnergy","value":"omniEnergy"},{"label":"Partnerstwo","value":"partnerstwo"},{"label":"ISO 50001","value":"iso50001"}]
 publishedAt: '2026-09-10T09:00:00.000Z'
 ---
 
-W 2026 roku [Multiprojekt Automatyka](https://multiprojekt.pl) — producent systemu **OmniMES** — nawiązał strategiczne partnerstwo z [Relpol S.A.](https://relpol.com.pl), polskim producentem przekaźników i mierników sieciowych. Wspólna oferta łączy dwie warstwy potrzebne do wdrożenia zarządzania energią pod ISO 50001: **certyfikowane liczniki energii Relpol RMM** oraz **system OmniMES z modułem OmniEnergy**.
+W 2026 roku [Multiprojekt Automatyka](https://multiprojekt.pl) — producent [systemu MES](/pl/system-mes) **OmniMES** — nawiązał strategiczne partnerstwo z [Relpol S.A.](https://relpol.com.pl), polskim producentem przekaźników i mierników sieciowych. Wspólna oferta łączy dwie warstwy potrzebne do wdrożenia zarządzania energią pod ISO 50001: **certyfikowane liczniki energii Relpol RMM** oraz **system OmniMES z modułem OmniEnergy**.
 
 Rezultat dla klienta: jeden dostawca sprzętu, jeden dostawca oprogramowania, jedna faktura, jedno wsparcie techniczne — zamiast trzech osobnych projektów integracyjnych. Liczniki RMM (trójfazowe analizatory jakości energii z komunikacją Modbus RTU oraz TCP/IP) mają wspólnie z OmniMES przetestowaną konfigurację, a nowe wersje firmware licznika są walidowane po stronie oprogramowania przed publikacją.
 

@@ -81,7 +81,7 @@ Optymalizacja 2 linii zrobotyzowanego spawania dzięki wdrożonym zmianom wygene
 
 ### Omnimes: Polska innowacja w Industry 5.0
 
-System **Omnimes** firmy Multiprojekt stanowi flagowy przykład polskiego podejścia do [systemów MES](/pl/system-mes) nowej generacji. OmniMES wykorzystuje najnowsze technologie IT, takie jak Big Data, do przetwarzania i analizy ogromnych wolumenów danych produkcyjnych.
+System **Omnimes** firmy Multiprojekt stanowi flagowy przykład polskiego podejścia do [systemów MES](/pl/system-mes) nowej generacji, w których system zarządzania produkcją obejmuje również zużycie energii. OmniMES wykorzystuje najnowsze technologie IT, takie jak Big Data, do przetwarzania i analizy ogromnych wolumenów danych produkcyjnych.
 
 #### Kluczowe funkcjonalności Omnimes:
 
@@ -270,7 +270,7 @@ System **OmniEnergy** firmy Multiprojekt, bazujący na sprawdzonym silniku Omnim
 
 **Źródła i linki:**
 
-- [Omnimes - System MES](https://www.omnimes.com)
+- [Omnimes - System MES](/pl/system-mes)
 - [AVEVA/Wonderware MES](https://www.aveva.com)
 - [SAP Manufacturing Integration](https://www.sap.com/poland/products/technology-platform/manufacturing-integration-intelligence.html)
 - [Dyrektywa UE 2023/1791](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32023L1791)

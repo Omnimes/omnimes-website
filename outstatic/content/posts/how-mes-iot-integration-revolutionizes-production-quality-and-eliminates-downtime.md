@@ -166,4 +166,4 @@ The global smart manufacturing market reached USD 349.81 billion in 2024 and is 
 
 - Plan a 3–5 year digital roadmap
 
-Learn more: [www.omnimes.com](http://www.omnimes.com)
+Learn more: [www.omnimes.com](/en)

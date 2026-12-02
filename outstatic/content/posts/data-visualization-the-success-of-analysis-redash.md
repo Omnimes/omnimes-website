@@ -16,7 +16,7 @@ publishedAt: '2024-06-15T22:02:14.000Z'
 
 ## Introduction
 
-In today's world, the rapid development of technology and increasing market demands make efficient production management crucial for a company's success. Systems like Omnimes offer advanced tools for process optimization, including data visualization, which supports analysis and decision-making.
+In today's world, the rapid development of technology and increasing market demands make efficient production management crucial for a company's success. Production management systems like Omnimes, a [manufacturing execution system (MES)](/en/mes-system), offer advanced tools for process optimization, including data visualization, which supports analysis and decision-making.
 
 Data visualization transforms raw data into valuable information that is easy to interpret at various levels within an organization. With tools like [Redash](/en/blog/redash-in-omnimes-dashboards-on-mongodb-with-sql-and-rest-api), Omnimes users can create interactive dashboards that present key performance indicators (KPIs), monitor production progress, and identify areas for improvement.
 

@@ -28,9 +28,9 @@ These models can be used locally and are trained for various applications.
 
 I will write about deploying local language models (LLMs) and the security of data transmitted to external servers in the next article. For now, I will present a simple way to implement a GPT assistant via the OpenAI API using the Flask framework due to its quick API application development capabilities.
 
-I will also present a practical application of the GPT assistant with a specific example, namely the [Omnimes](https://www.omnimes.com/) system developed by [Multiprojekt](https://www.multiprojekt.pl/).
+I will also present a practical application of the GPT assistant with a specific example, namely the [Omnimes](/en) system developed by [Multiprojekt](https://www.multiprojekt.pl/).
 
-The discussed system is used for monitoring and managing production in factories and manufacturing plants.
+The discussed system is an [MES system](/en/mes-system) used for monitoring and managing production in factories and manufacturing plants.
 
 ## Step 1: Registration and Obtaining API Key
 

@@ -54,4 +54,4 @@ Kluczem do skutecznego zarządzania energią nie jest samo monitorowanie licznik
 
 Jeżeli Twoja firma szuka sposobów na zmniejszenie zużycia energii, poprawę efektywności procesów oraz spełnienie wymagań ISO 50001, OmniMES jest właściwym miejscem, by zacząć.
 
-[**Chcesz zobaczyć, jak OmniMES i OmniEnergy mogą pomóc Twojemu zakładowi obniżyć koszty energii? Skontaktuj się z nami i umów prezentację.**](https://www.omnimes.com/pl/kontakt)
+[**Chcesz zobaczyć, jak OmniMES i OmniEnergy mogą pomóc Twojemu zakładowi obniżyć koszty energii? Skontaktuj się z nami i umów prezentację.**](/pl/kontakt)

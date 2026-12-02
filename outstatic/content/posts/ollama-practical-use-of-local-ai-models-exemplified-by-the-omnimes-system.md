@@ -120,9 +120,9 @@ Now that we have described the Ollama software and the Llama3 model, including a
 
 ## Utilizing Ollama with Omnimes Example
 
-Using the Ollama server API, we have implemented the use of local AI within the Omnimes system. Its operation is based on straightforward data setup similar to using the OpenAI API, as discussed in my earlier post linked below:
+Using the Ollama server API, we have implemented the use of local AI within the Omnimes [MES system](/en/mes-system), so production data can be analysed without leaving the plant network. Its operation is based on straightforward data setup similar to using the OpenAI API, as discussed in my earlier post linked below:
 
-[https://www.omnimes.com/en/blog/practical-application-of-ai-assistant-integration-of-openai-s-gpt-api-with-a-web-application-for-data-analysis](https://www.omnimes.com/en/blog/practical-application-of-ai-assistant-integration-of-openai-s-gpt-api-with-a-web-application-for-data-analysis)
+[https://www.omnimes.com/en/blog/practical-application-of-ai-assistant-integration-of-openai-s-gpt-api-with-a-web-application-for-data-analysis](/en/blog/practical-application-of-ai-assistant-integration-of-openai-s-gpt-api-with-a-web-application-for-data-analysis)
 
 ![Settings for the AI model in the Omnimes system](/images/image-U0Nj.png)
 
@@ -156,6 +156,6 @@ However, utilizing **Ollama** for enterprise needs in systems like **Omnimes**, 
 
 Additionally, we benefit from an AI model that is less susceptible to external world misinformation, thereby reducing the risk of hallucinations or false outputs.
 
-If you are interested in our solution for your machinery park or production floor to enhance production processes using modern data collection and analysis methods, I invite you to explore our system's offerings [Omnimes](https://omnimes.com/en/offer)
+If you are interested in our solution for your machinery park or production floor to enhance production processes using modern data collection and analysis methods, I invite you to explore our system's offerings [Omnimes](/en/offer)
 
  

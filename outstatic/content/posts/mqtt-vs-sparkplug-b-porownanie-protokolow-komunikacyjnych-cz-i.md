@@ -16,7 +16,7 @@ publishedAt: '2024-06-05T07:21:12.000Z'
 
 W świecie przemysłowego Internetu Rzeczy (IIoT), wybór odpowiedniego protokołu komunikacyjnego jest kluczowy.
 
-Dwa popularne protokoły to **MQTT i Sparkplug B**. Oba mają swoje unikalne cechy i zastosowania. W tym artykule omówimy te protokoły, ich powstanie, działanie, jakość usług, retencyjność wiadomości oraz różnice między nimi, jak również na końcu przedstawię zastosowanie SparkPlug B w systemie Omnimes firmy Multiprojekt.
+Dwa popularne protokoły to **MQTT i Sparkplug B**. Oba mają swoje unikalne cechy i zastosowania. W tym artykule omówimy te protokoły, ich powstanie, działanie, jakość usług, retencyjność wiadomości oraz różnice między nimi, jak również na końcu przedstawię zastosowanie SparkPlug B w systemie Omnimes firmy Multiprojekt. Wybór protokołu ma znaczenie szczególnie wtedy, gdy dane z maszyn mają trafiać do [systemu MES](/pl/system-mes), który na ich podstawie liczy przestoje i wydajność linii.
 
 ## **Powstanie MQTT**
 

@@ -30,7 +30,7 @@ Blockchain is a decentralized and immutable database where data is stored. Web3 
 
 ### **Web3 in an industrial context**
 
-In industry, Web3 allows for monitoring and recording operational data such as energy consumption, RES production, and enables automated energy billing.
+In industry, Web3 allows for monitoring and recording operational data such as energy consumption, RES production, and enables automated energy billing. The readings themselves still come from meters and the plant's [MES system](/en/mes-system); the blockchain only seals a record of them.
 
 ---
 

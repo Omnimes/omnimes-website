@@ -47,7 +47,7 @@ That means:
 - Architectures must be resilient.
 
 Generic IT platforms were never designed for this reality.\
-This is why **[MES](/en/mes-system), IIoT, and Industrial AI platforms built for manufacturing context** are winning.
+This is why **[manufacturing execution systems (MES)](/en/mes-system), IIoT, and Industrial AI platforms built for manufacturing context** are winning.
 
 ---
 
@@ -148,7 +148,7 @@ This is why the future belongs to systems that **understand production, not just
 
 ## **Why this is exactly the role of modern MES**
 
-Modern MES platforms like [OmniMES](https://www.omnimes.com) are evolving into:
+Modern MES platforms like [OmniMES](/en) are evolving into:
 
 - the operational data hub
 

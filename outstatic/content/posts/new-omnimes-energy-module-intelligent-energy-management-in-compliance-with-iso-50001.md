@@ -14,7 +14,7 @@ publishedAt: '2025-11-03T09:18:59.000Z'
 ---
 
 As electricity costs continue to rise faster than production margins, companies are increasingly looking for ways to achieve lasting reductions in utility consumption. The answer to these needs is the new **energy module** in the **OmniMES system**, which functions as an **Energy Management System (EMS)**.\
-It enables companies to **monitor, analyze, and optimize energy consumption** across the entire plant — using the same data already utilized by the [MES system](/en/mes-system).
+It enables companies to **monitor, analyze, and optimize energy consumption** across the entire plant — using the same data already utilized by the [MES system](/en/mes-system), the plant's production management system.
 
 This means there’s **no need to install sensors or measuring devices twice** — the same data can serve both MES and EMS purposes, significantly reducing implementation time and cost.
 
@@ -94,4 +94,4 @@ Such synergy between MES and EMS unlocks **new opportunities for production, mai
 With the new **OmniMES Energy Module**, you can not only monitor energy consumption but **actively manage it** — following the **PDCA continuous improvement cycle** and meeting **ISO 50001 standards**.\
 It’s a solution that allows you to **save energy, reduce costs, and prepare more easily for legal requirements** at the same time.
 
-[**Discover how quickly your company can achieve ROI** with the OmniEnergy Management System — **book a presentation today!**](https://www.omnimes.com/en/omnienergy)
+[**Discover how quickly your company can achieve ROI** with the OmniEnergy Management System — **book a presentation today!**](/en/omnienergy)

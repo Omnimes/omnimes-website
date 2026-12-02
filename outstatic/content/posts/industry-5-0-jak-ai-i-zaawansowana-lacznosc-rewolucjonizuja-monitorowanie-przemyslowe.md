@@ -215,7 +215,7 @@ Human-AI collaboration will also help solve the perennial issue of labour shorta
 ### Faza 3: Skalowanie (12-18 miesięcy)
 
 1. **Rozszerzenie na kolejne linie produkcyjne**
-2. **Integracja z istniejącymi systemami ERP/MES**
+2. **Integracja z istniejącym ERP i [systemem MES](/pl/system-mes)**
 3. **Szkolenie zespołów operacyjnych**
 4. **Optymalizacja procesów na podstawie danych**
 

@@ -14,7 +14,7 @@ publishedAt: '2026-04-27T08:00:00.000Z'
 
 In November 2024, Anthropic released **Model Context Protocol (MCP)** — an open protocol for connecting large language model applications with external data sources and tools. For the first four months it was treated as "yet another interesting Anthropic project." On 26 March 2025 that changed: **OpenAI announced official MCP support in the Agents SDK, Responses API and ChatGPT Desktop**. Google DeepMind followed in April, Microsoft in May (Windows 11 and Copilot Studio). Monthly SDK downloads jumped from 8 million in March to **97 million in November 2025** ([Anthropic, anniversary post](https://blog.modelcontextprotocol.io/posts/2025-11-25-first-mcp-anniversary/)). In December 2025 Anthropic donated MCP to the **Linux Foundation** (Agentic AI Foundation, co-founded with Block and OpenAI), ending the "single-vendor protocol" phase.
 
-For industrial software — [MES](/en/mes-system) operators, integrators, SCADA and CMMS vendors — this is not just hype. It is an architectural shift you cannot afford to ignore. This article explains what MCP is, why it matters for MES-class systems, how to expose plant data to LLM agents, where the real security pitfalls lie, and when you should **not** deploy MCP.
+For industrial software — [manufacturing execution system (MES)](/en/mes-system) operators, integrators, SCADA and CMMS vendors — this is not just hype. It is an architectural shift you cannot afford to ignore. This article explains what MCP is, why it matters for MES-class systems, how to expose plant data to LLM agents, where the real security pitfalls lie, and when you should **not** deploy MCP.
 
 ## The problem MCP solves: M × N integrations
 
@@ -62,7 +62,7 @@ At OmniMES we keep a shortlist of MES capabilities that benefit most from MCP ex
 2. **`getDowntimeReasons(line, shift)`** — downtime causes from the last shift, classified against a reason tree. Excellent input for LLM-generated shift reports.
 3. **`getCurrentBatchStatus()`** — status of active batches, progress, process parameters. Ideal for multi-line operators who want to ask "which batch is going to stop on me today."
 4. **`queryAlarms(severity, since)`** — alarms above a severity threshold. Pair this with an agent that classifies alarms into real incidents vs. noise.
-5. **`searchDocs(query)`** — search across technical documentation (we already have this in OmniMES via the LangChain–Outline integration — see the article [How we connected LangChain with Outline](https://omnimes.com/en/blog/how-we-integrated-langchain-with-outline-to-build-smart-documentation-assistant-in-omnimes)). MCP gives this a standard façade.
+5. **`searchDocs(query)`** — search across technical documentation (we already have this in OmniMES via the LangChain–Outline integration — see the article [How we connected LangChain with Outline](/en/blog/how-we-integrated-langchain-with-outline-to-build-smart-documentation-assistant-in-omnimes)). MCP gives this a standard façade.
 
 What you should **not** expose in the first iteration: writes to OPC UA, recipe modifications, production schedule changes, control of critical alarms. These are operations where the cost of an agent error exceeds the value of automation. Get back to them only once you have a strong audit log and RBAC policies.
 

@@ -57,7 +57,7 @@ Systemy EMS dostarczają niezbędnych danych – które w dzisiejszym przemyśle
 
 4. **Lepsze decyzje inwestycyjne**\
    Dane z EMS pozwalają ocenić zwrot z modernizacji (sprężarki, napędy, odzysk ciepła, oświetlenie, sterowanie piecami itp.)\
-   Pozwalają także na szczegółowe oszacowanie TKW (Technicznego Kosztu Wytworzenia).
+   Pozwalają także na szczegółowe oszacowanie TKW (Technicznego Kosztu Wytworzenia), zwłaszcza gdy zużycie mediów zestawia się z liczbą sztuk i przestojami zapisanymi w [systemie MES](/pl/system-mes).
 
 ---
 
@@ -100,7 +100,7 @@ Przykładowo, dla firmy wydającej 1 000 000 zł rocznie na energię, optymaliza
 5. **Przygotowanie do certyfikacji ISO 50001** – formalne zwolnienie z cyklicznych audytów i uporządkowanie dowodów zgodności.\
    Certyfikat ISO 50001 buduje także wizerunek firmy dbającej o zrównoważony rozwój.
 
-Jeżeli nie wiesz, od czego zacząć – [skontaktuj się z nami](https://www.omnimes.com/pl/kontakt), aby uzyskać kompleksowe wsparcie w procesie wdrożenia – od analizy procesów po uruchomienie EMS.
+Jeżeli nie wiesz, od czego zacząć – [skontaktuj się z nami](/pl/kontakt), aby uzyskać kompleksowe wsparcie w procesie wdrożenia – od analizy procesów po uruchomienie EMS.
 
 ---
 

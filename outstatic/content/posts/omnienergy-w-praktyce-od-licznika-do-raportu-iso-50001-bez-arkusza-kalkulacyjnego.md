@@ -16,7 +16,7 @@ Większość zakładów, które mówią „monitorujemy energię", ma liczniki, 
 
 Termin jest konkretny. Dyrektywa (UE) 2023/1791 w sprawie efektywności energetycznej wymaga w art. 11, by przedsiębiorstwa zużywające średnio ponad 10 TJ energii rocznie (ok. 2,8 GWh) przeprowadziły audyt energetyczny do 11 października 2026 r., a te powyżej 85 TJ (ok. 23,6 GWh) miały wdrożony system zarządzania energią do 11 października 2027 r. Dla wielu zakładów to pierwsze spotkanie z audytorem, który ogląda dane, a nie deklaracje.
 
-Poniżej przechodzimy przez moduł OmniEnergy w kolejności, w jakiej robi się to w aplikacji: od licznika do raportu, który trafia do dokumentacji przeglądu ISO 50001. Przy każdym kroku pokazujemy nie tylko, co się konfiguruje, ale też czego system pilnuje i dlaczego.
+OmniEnergy jest modułem [systemu MES](/pl/system-mes) OmniMES, więc odczyty liczników i liczba wyprodukowanych sztuk, potrzebna do wskaźników, pochodzą z jednego miejsca. Poniżej przechodzimy przez moduł OmniEnergy w kolejności, w jakiej robi się to w aplikacji: od licznika do raportu, który trafia do dokumentacji przeglądu ISO 50001. Przy każdym kroku pokazujemy nie tylko, co się konfiguruje, ale też czego system pilnuje i dlaczego.
 
 ## 1. Źródła i punkty pomiarowe: skąd biorą się dane
 
@@ -143,4 +143,4 @@ Pełną listę zmian w OmniEnergy znajdziecie w [historii zmian](/pl/lista-zmian
 - ISO 50001:2018, *Energy management systems — Requirements with guidance for use* — https://www.iso.org/standard/69426.html
 - ISO 50006:2023, *Energy management systems — Evaluating energy performance using energy performance indicators and energy baselines* — https://www.iso.org/standard/79367.html
 - Dyrektywa Parlamentu Europejskiego i Rady (UE) 2023/1791 z 13 września 2023 r. w sprawie efektywności energetycznej, art. 11 — https://eur-lex.europa.eu/eli/dir/2023/1791/oj
-- OmniMES, lista zmian, wersja 4.4.0 — https://www.omnimes.com/pl/lista-zmian
+- OmniMES, lista zmian, wersja 4.4.0 — [www.omnimes.com/pl/lista-zmian](/pl/lista-zmian)

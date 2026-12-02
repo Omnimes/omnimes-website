@@ -71,4 +71,4 @@ Every downtime, every case of overproduction, every data error means real financ
 
 OmniMES stands out with fast installation and intuitive setup, allowing your factory to start working with a modern MES within just a few days.
 
-[**Start producing more efficiently – schedule an OmniMES demo today.**](https://www.omnimes.com/en)
+[**Start producing more efficiently – schedule an OmniMES demo today.**](/en)

@@ -88,7 +88,7 @@ Optimization of two robotic welding lines generated **2,500,000 PLN in profits**
 ### MES Systems in Energy Management: Solution Analysis
 
 **Omnimes: Polish Innovation in Industry 5.0**\
-The **OmniMES** system by Multiprojekt represents a flagship Polish approach to next-gen [MES](/en/mes-system). OmniMES applies **Big Data** to process and analyze massive volumes of production data.
+The **OmniMES** system by Multiprojekt represents a flagship Polish approach to the next-generation [manufacturing execution system (MES)](/en/mes-system). OmniMES applies **Big Data** to process and analyze massive volumes of production data.
 
 Key functionalities:
 

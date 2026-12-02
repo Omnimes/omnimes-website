@@ -14,7 +14,7 @@ publishedAt: '2026-11-30T08:00:00.000Z'
 
 Monday, 6:10 a.m. The plant manager opens Monitoring: fourteen tiles, three amber, one red. The plasma cutter is down, that much is clear. What is not clear is whether the shot blaster it feeds is now idle as well, or whether the hardening furnace is still heating an empty chamber. Finding out means clicking through three screens or walking the floor.
 
-The 3D Hall in OmniMES shows all of it in one view. It is a three-dimensional model of the shop floor where every machine has a signal tower, a floor outline and a label in the colour of its current state. Above each machine sits today's OEE, and above the model a ranking of the biggest energy consumers. The data comes from the [MES](/en/mes-system) the plant already runs, so there is no separate system to maintain.
+The 3D Hall in OmniMES shows all of it in one view. It is a three-dimensional model of the shop floor where every machine has a signal tower, a floor outline and a label in the colour of its current state. Above each machine sits today's OEE, and above the model a ranking of the biggest energy consumers. The data comes from the [manufacturing execution system (MES)](/en/mes-system) the plant already runs, so there is no separate system to maintain.
 
 This article looks at how such a view differs from a full digital twin, what it gives a plant manager and the board, what it costs and where its limits are.
 

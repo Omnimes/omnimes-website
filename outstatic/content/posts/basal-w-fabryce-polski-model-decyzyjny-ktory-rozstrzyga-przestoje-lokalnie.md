@@ -12,7 +12,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"AI","label":"AI"},{"value
 publishedAt: '2026-10-19T08:00:00.000Z'
 ---
 
-We wrześniowym tekście o Jevie opisaliśmy model, który nie pisze odpowiedzi, tylko zwraca decyzję z prawdopodobieństwem. Jev ma jednak cechę, która w wielu zakładach zamyka temat na starcie: działa jako usługa w chmurze producenta. MES pracuje często w sieci zakładowej bez dostępu do chmury, a notatki operatorów i historia awarii mają zostać w zakładzie (basal.si5.pl, Kto używa, 2026).
+We wrześniowym tekście o Jevie opisaliśmy model, który nie pisze odpowiedzi, tylko zwraca decyzję z prawdopodobieństwem. Jev ma jednak cechę, która w wielu zakładach zamyka temat na starcie: działa jako usługa w chmurze producenta. [System MES](/pl/system-mes) pracuje często w sieci zakładowej bez dostępu do chmury, a notatki operatorów i historia awarii mają zostać w zakładzie (basal.si5.pl, Kto używa, 2026).
 
 29 września, sześć dni po tamtej publikacji, Remigiusz Kinas ogłosił basal-1.0 (Kinas, X, 2026). Basal działa na tej samej zasadzie co Jev, ale wagi i silnik są otwarte na licencji Apache-2.0, a tekstowa linia modeli powstała na polskim Bieliku. Poniżej sprawdzamy liczby autora i pokazujemy jedną decyzję przestojową w OmniMES rozstrzygniętą w zakładzie.
 
@@ -246,6 +246,6 @@ Model jest gotowy do testu na własnych danych, nie do zaufania na słowo. Zakł
 - Remek Kinas, wpis na X o basal-1, 29 września 2026 — https://x.com/KinasRemek/status/2104805264528413012
 - Remek Kinas, wpis na X o basal-1.5, 4 października 2026 — https://x.com/KinasRemek/status/2106639959004176440
 - Benchmark Heaven, *JevBench*, październik 2026 — https://benchmarkheaven.com/jev-models
-- OmniMES, *Jev w przemyśle: gdy decyzja kosztuje mniej niż jeden token*, 23 września 2026 — https://www.omnimes.com/pl/blog/jev-w-przemysle-gdy-decyzja-kosztuje-mniej-niz-jeden-token
+- OmniMES, *Jev w przemyśle: gdy decyzja kosztuje mniej niż jeden token*, 23 września 2026 — [omnimes.com/pl/blog/jev-w-przemysle-gdy-decyzja-kosztuje-mniej-niz-jeden-token](/pl/blog/jev-w-przemysle-gdy-decyzja-kosztuje-mniej-niz-jeden-token)
 - DataCamp, *Jev: TypeSafe's System One Model Explained*, 16 września 2026 — https://www.datacamp.com/blog/system-one-models-jev
 - AI Act (rozporządzenie (UE) 2024/1689), art. 12 i art. 14 — https://artificialintelligenceact.eu/article/12/ oraz https://artificialintelligenceact.eu/article/14/

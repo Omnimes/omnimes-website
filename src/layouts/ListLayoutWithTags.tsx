@@ -1,13 +1,13 @@
 "use client"
 
 import { usePathname } from "next/navigation"
-import { slug } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
 
 import getFormattedDate from "@/lib/getFormattedDate"
 import { CustomLink } from "@/components/Link"
 import Tag from "@/components/Tag"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
+import { tagSlug } from "@/lib/tagSlug"
 
 interface PaginationProps {
   totalPages: number
@@ -110,13 +110,13 @@ export default function ListLayoutWithTags({ posts, tags, tag, pagination }: Lis
                 {sortedTags.map((tag) => {
                   return (
                     <li key={tag.value} className="my-3">
-                      {pathname && decodeURI(pathname.split("/tags/")[1]) === slug(tag.label) ? (
+                      {pathname && decodeURI(pathname.split("/tags/")[1]) === tagSlug(tag.label) ? (
                         <h3 className="text-primary-500 inline py-2 text-sm font-bold uppercase">
                           {`${tag.label} (${tag.count})`}
                         </h3>
                       ) : (
                         <CustomLink
-                          href={`/tags/${slug(tag.label)}`}
+                          href={`/tags/${tagSlug(tag.label)}`}
                           className="hover:text-primary-500 dark:hover:text-primary-500 py-2 text-sm font-medium uppercase text-gray-500 dark:text-gray-300"
                           aria-label={t("link", { tag: tag.label })}
                         >

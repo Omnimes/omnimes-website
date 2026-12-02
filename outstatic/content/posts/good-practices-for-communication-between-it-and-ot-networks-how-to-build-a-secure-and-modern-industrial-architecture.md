@@ -27,7 +27,7 @@ Without a well-designed architecture, the two worlds start interfering with each
 \
 Many modern manufacturing plants use a three-tier architecture that links IT and OT through a DMZ zone. This is a practical compromise between the need for data exchange and the need to protect industrial processes.
 
-In practice, it works like this: the OT network — which includes PLC controllers, HMI panels, sensors, and communication gateways — is completely isolated from the office network. Between them sits a DMZ zone: a logically and physically separated network space where intermediary servers and systems requiring access from both sides are located. This is typically where the [MES system](/en/mes-system) operates, bridging machine data with higher-level systems such as ERP or analytical tools.
+In practice, it works like this: the OT network — which includes PLC controllers, HMI panels, sensors, and communication gateways — is completely isolated from the office network. Between them sits a DMZ zone: a logically and physically separated network space where intermediary servers and systems requiring access from both sides are located. This is typically where the [MES system](/en/mes-system), the plant's manufacturing execution layer, operates, bridging machine data with higher-level systems such as ERP or analytical tools.
 
 Communication takes place through two firewalls: the first separates IT from the DMZ, and the second protects the DMZ from the OT side. Thanks to this, OT devices — such as Weintek HMI panels — communicate only with the intermediary layer, not directly with the IT department. This prevents situations where office traffic, updates, or unauthorized actions could affect production processes.
 
@@ -58,4 +58,4 @@ Implementing an MES system that acts as a bridge between IT and OT requires prop
 
 If your company plans to organize its IT–OT communication or is considering implementing a modern, cyber-secure MES system, OmniMES provides stability and protection at every stage.
 
-[Fill out the contact form and learn how to implement a secure IT–OT architecture in your facility.](https://www.omnimes.com/en/contact)
+[Fill out the contact form and learn how to implement a secure IT–OT architecture in your facility.](/en/contact)

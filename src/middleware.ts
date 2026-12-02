@@ -3,6 +3,7 @@ import { withAuth } from "next-auth/middleware"
 import createMiddleware from "next-intl/middleware"
 
 import { localeDetection, localePrefix, locales, pathnames } from "./config"
+import { tagSlug } from "./lib/tagSlug"
 
 const adminPages = ["/admin", "/admin/users"] // dodawać wszystkie admin page
 const LoginAndRegisterPages = ["/login", "/register"]
@@ -54,13 +55,38 @@ export const excludePaths = [
 ]
 export const defaultLocale = "pl" as const
 
-export const intlMiddleware = createMiddleware({
+const nextIntlMiddleware = createMiddleware({
   defaultLocale,
   locales,
   pathnames,
   localeDetection,
   localePrefix,
+  // BO-1589: next-intl wysyłał nagłówek HTTP `Link` z hreflang liczonym z tego samego
+  // slugu (np. /pl/blog/<polski-slug> → en: /en/blog/<polski-slug>, który przekierowuje).
+  // Google dostawał sprzeczne hreflang (nagłówek ≠ HTML) i setki adresów-przekierowań.
+  // Poprawne hreflang są w <head> (generateMetadata) i w sitemap.xml.
+  alternateLinks: false,
 })
+
+// BO-1589: next-intl przekierowuje kodem 307 (tymczasowym), np. /blog/<slug> → /pl/blog/<slug>
+// albo /pl/news → /pl/aktualnosci. Przy 307 Google zostawia w indeksie stary adres i nie
+// przenosi sygnałów. Dlatego przekierowania z next-intl zamieniamy na stałe (308).
+// Wyjątek: strona główna „/” przekierowana do innego języka niż domyślny (przeglądarka po
+// angielsku, cookie NEXT_LOCALE=en) zostaje tymczasowa. Robot Google (bez Accept-Language)
+// dostaje stałe „/” → „/pl”, więc w indeksie jest /pl, a nie sam korzeń z 307 (w GSC /pl był
+// „duplikatem, Google wybrał inną stronę kanoniczną” — kanoniczny był korzeń).
+export function intlMiddleware(req: NextRequest) {
+  const res = nextIntlMiddleware(req)
+  const location = res.headers.get("location")
+  if (res.status === 307 && location) {
+    const target = new URL(location, req.url)
+    const isRoot = req.nextUrl.pathname === "/"
+    if (!isRoot || target.pathname === `/${defaultLocale}`) {
+      return NextResponse.redirect(target, 308)
+    }
+  }
+  return res
+}
 
 // Middleware dla uzytkowników zalogowanych
 const authMiddleware = withAuth(
@@ -157,6 +183,13 @@ export default function middleware(req: NextRequest) {
     const target = req.nextUrl.clone()
     const locale = legacyNews[1].toLowerCase() === "en" ? "en" : "pl"
     target.pathname = `/${locale}/news/${legacyNews[2]}`
+    return NextResponse.redirect(target, 308)
+  }
+  // BO-1589: adresy tagów z polskimi znakami (np. /pl/tagi/przemysł-50) → wersja bez znaków
+  const tagPath = decodedPath.match(/^\/(pl|en)\/(tagi|tags)\/([^/]+)\/?$/i)
+  if (tagPath && /[^\u0000-\u007f]/.test(tagPath[3])) {
+    const target = req.nextUrl.clone()
+    target.pathname = `/${tagPath[1].toLowerCase()}/${tagPath[2].toLowerCase()}/${tagSlug(tagPath[3])}`
     return NextResponse.redirect(target, 308)
   }
   const implementationDetail = req.nextUrl.pathname.match(IMPLEMENTATION_DETAIL)

@@ -18,7 +18,7 @@ publishedAt: '2025-08-19T21:31:34.000Z'
 
 **OmniPlatform launch in November 2025!**
 
-Due to technical reasons and ongoing feature development, the launch of OmniPlatform has been postponed to **November 2025**. OmniPlatform is the first comprehensive cloud platform in Poland for instantly deploying the OmniMES system. It has been designed to accelerate the digital transformation of manufacturing plants in line with the concept of Industry 5.0.
+Due to technical reasons and ongoing feature development, the launch of OmniPlatform has been postponed to **November 2025**. OmniPlatform is the first comprehensive cloud platform in Poland for instantly deploying OmniMES, our [MES system](/en/mes-system). It has been designed to accelerate the digital transformation of manufacturing plants in line with the concept of Industry 5.0.
 
 We appreciate your patience — the additional time will allow us to deliver an even more refined and innovative product.
 
@@ -33,7 +33,7 @@ We appreciate your patience — the additional time will allow us to deliver an 
 The perfect solution for integrators, automation specialists, production directors and people managing traffic in industrial plants.
 
 - Flexible subscription plans – monthly and annual
-- Check out the details at: [www.omnimes.com](https://www.omnimes.com/en)
+- Check out the details at: [www.omnimes.com](/en)
 - Watch the video preview: [cloud.omnimes.com](https://cloud.omnimes.com)
 
 **Be ready for the new standard in production management.**

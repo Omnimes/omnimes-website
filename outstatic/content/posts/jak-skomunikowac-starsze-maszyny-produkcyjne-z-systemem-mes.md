@@ -76,4 +76,4 @@ System **OmniMES** został zaprojektowany tak, aby umożliwiać integrację zar�
 
 OmniMES pozwala zamienić dane z każdej maszyny w konkretne informacje biznesowe, które wspierają poprawę efektywności, redukcję strat i lepsze planowanie produkcji.
 
-[**Skorzystaj z bezpłatnej aplikacji demo OmniMES i zobacz możliwości systemu w swoim zakładzie.**](https://www.omnimes.com/en/demo)
+[**Skorzystaj z bezpłatnej aplikacji demo OmniMES i zobacz możliwości systemu w swoim zakładzie.**](/pl/demo)

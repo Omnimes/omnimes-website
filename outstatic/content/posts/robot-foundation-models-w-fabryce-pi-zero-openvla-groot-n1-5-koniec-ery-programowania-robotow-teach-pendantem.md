@@ -142,7 +142,7 @@ Trzy konkrety:
 
 **Po drugie**, najmocniejsza zmiana to **ekonomia małoseryjnych**. Foundation models robią ekonomicznie opłacalną robotyzację produktów, które do tej pory były ręczne (poniżej 5 tys. sztuk wariantu). Dla polskiego rynku produkcji na zamówienie (motoryzacja niszowa, elektronika konsumencka, opakowania premium) — to fundamentalna zmiana.
 
-**Po trzecie**, MES staje się elementem stosu robotycznego, nie tylko obserwatorem. Nowa rola: magazyn poleceń, biblioteka demonstracji, proces zatwierdzania, monitorowanie wydajności. To wymaga rozszerzenia istniejącego MES lub wymiany na MES gotowy na integrację z AI. Pomocna jest [architektura danych z TimescaleDB](/pl/blog/timescaledb-w-omnimes-jak-hypertables-postgresql-obsluguja-200-mln-pomiarow-dziennie) — telemetria z robotów to klasyczna time-series, którą hypertables obsługują bez modyfikacji.
+**Po trzecie**, MES staje się elementem stosu robotycznego, nie tylko obserwatorem. Nowa rola: magazyn poleceń, biblioteka demonstracji, proces zatwierdzania, monitorowanie wydajności. To wymaga rozszerzenia istniejącego [systemu MES](/pl/system-mes) lub wymiany na MES gotowy na integrację z AI. Pomocna jest [architektura danych z TimescaleDB](/pl/blog/timescaledb-w-omnimes-jak-hypertables-postgresql-obsluguja-200-mln-pomiarow-dziennie) — telemetria z robotów to klasyczna time-series, którą hypertables obsługują bez modyfikacji.
 
 Foundation models nie zastąpią klasycznego programowania robotów w 2026. Ale do 2028 stają się **domyślną opcją integracji** dla większości wdrożeń produkcyjnych. Polski przemysł, który zacznie eksperymentować w 2026, będzie miał 2-letnią przewagę nad konkurencją regionalną.
 

@@ -58,7 +58,7 @@ USA będzie potrzebować 3,8 miliona nowych pracowników produkcyjnych do 2033 r
 
 ## Inteligentne fabryki
 
-Według Deloitte, większość producentów planuje zainwestować co najmniej 20% swoich budżetów na ulepszenia w inicjatywy inteligentnej produkcji, obejmujące sprzęt automatyzacyjny, analitykę danych, czujniki i chmurę obliczeniową . Do 2029 roku przewiduje się, że 30% fabryk będzie używać otwartych, zwirtualizowanych platform automatyzacji definiowanych programowo do centralnego zarządzania systemami sterowania .
+Według Deloitte, większość producentów planuje zainwestować co najmniej 20% swoich budżetów na ulepszenia w inicjatywy inteligentnej produkcji, obejmujące sprzęt automatyzacyjny, analitykę danych, czujniki i chmurę obliczeniową . Do 2029 roku przewiduje się, że 30% fabryk będzie używać otwartych, zwirtualizowanych platform automatyzacji definiowanych programowo do centralnego zarządzania systemami sterowania . Dane z czujników i maszyn najczęściej porządkuje w zakładzie [system MES](/pl/system-mes) i to on staje się źródłem danych dla analityki oraz modeli AI.
 
 ## Predykcyjna optymalizacja łańcucha dostaw
 

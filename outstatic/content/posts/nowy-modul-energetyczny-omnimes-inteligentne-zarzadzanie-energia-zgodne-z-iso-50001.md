@@ -78,4 +78,4 @@ To pozwala łączyć analizę wydajności maszyn z ich zużyciem energii — na 
 
 Dzięki nowemu modułowi energetycznemu OmniMES możesz nie tylko monitorować zużycie energii, ale także aktywnie nim zarządzać – zgodnie z filozofią **ciągłego doskonalenia (PDCA)** i wymaganiami **ISO 50001**. To rozwiązanie, które pozwala jednocześnie oszczędzać energię, obniżać koszty i łatwiej przygotować się do wymogów prawnych.
 
-[**Dowiedz się, jak szybko Twoja firma może uzyskać zwrot z inwestycji w system zarządzania energią – umów prezentację OmniEnergy**](https://www.omnimes.com/pl/omnienergy)
+[**Dowiedz się, jak szybko Twoja firma może uzyskać zwrot z inwestycji w system zarządzania energią – umów prezentację OmniEnergy**](/pl/omnienergy)

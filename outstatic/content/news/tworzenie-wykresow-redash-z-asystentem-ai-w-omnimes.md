@@ -5,7 +5,7 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'tworzenie-wykresow-redash-z-asystentem-ai-w-omnimes'
-description: 'OmniMES dostał nowy moduł, który pozwala użytkownikom budować wykresy analityczne bezpośrednio z poziomu aplikacji — bez ręcznego klikania w Redash i bez znajomości SQL. Asystent AI generuje SQL, dobiera typ wykresu i publikuje widget na dashboardzie jednym kliknięciem.'
+description: 'OmniMES, system realizacji produkcji, dostał nowy moduł, który pozwala użytkownikom budować wykresy analityczne bezpośrednio z poziomu aplikacji — bez ręcznego klikania w Redash i bez znajomości SQL. Asystent AI generuje SQL, dobiera typ wykresu i publikuje widget na dashboardzie jednym kliknięciem.'
 coverImage: '/images/news-redash-ai/cover-pl.png'
 lang: 'pl'
 publishedAt: '2026-05-22T09:00:00.000Z'
@@ -75,4 +75,4 @@ Stworzone widgety automatycznie są **podłączone do globalnego pickera dat das
 
 ## Podsumowanie
 
-Nowa funkcjonalność OmniMES wprowadza **demokratyzację analityki produkcyjnej** — każdy użytkownik z dostępem do systemu może stworzyć wartościowy wykres na podstawie realnych danych, korzystając z asystenta AI jako tłumacza między językiem biznesowym a językiem SQL i wizualizacji. To kolejny krok w kierunku **MES, który myśli razem z użytkownikiem** — a nie tylko zbiera dane.
+Nowa funkcjonalność OmniMES wprowadza **demokratyzację analityki produkcyjnej** — każdy użytkownik z dostępem do systemu może stworzyć wartościowy wykres na podstawie realnych danych, korzystając z asystenta AI jako tłumacza między językiem biznesowym a językiem SQL i wizualizacji. To kolejny krok w kierunku **[systemu MES](/pl/system-mes), który myśli razem z użytkownikiem** — a nie tylko zbiera dane.

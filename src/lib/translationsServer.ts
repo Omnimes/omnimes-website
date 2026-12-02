@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs"
 import path from "node:path"
-import { load } from "outstatic/server"
+import { getDocuments, load } from "outstatic/server"
 
 import { pairTranslations, SEO_LOCALES, TranslatableDoc } from "@/lib/seo"
 
@@ -11,10 +11,11 @@ export async function getArticleLanguages(
   slug: string,
   lang: string
 ): Promise<Record<string, string>> {
-  const db = await load()
-  const docs = await db
-    .find<TranslatableDoc>({ collection, status: "published" }, ["slug", "lang", "publishedAt"])
-    .toArray()
+  // BO-1589: getDocuments czyta frontmatter z plików — load() korzysta z metadata.json,
+  // w którym nie ma pola `translation` (jawne łączenie wersji językowych).
+  const docs = getDocuments(collection, ["slug", "lang", "publishedAt", "status", "translation"]).filter(
+    (d) => d.status === "published"
+  ) as TranslatableDoc[]
   return pairTranslations(docs).get(`${lang}:${slug}`) ?? { [lang]: slug }
 }
 

@@ -147,5 +147,5 @@ Razem tworzą system. Osobno – tylko narzędzia.
 
 **Chcesz więcej odwiedź?**
 
-- [Discover OmniMES capabilities](https://www.omnimes.com)
+- [Discover OmniMES capabilities](/pl)
 - [Explore NVIDIA Omniverse](https://www.nvidia.com/en-us/omniverse/)

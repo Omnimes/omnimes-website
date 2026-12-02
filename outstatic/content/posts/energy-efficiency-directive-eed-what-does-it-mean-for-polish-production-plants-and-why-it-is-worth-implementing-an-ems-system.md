@@ -104,7 +104,7 @@ For a company spending PLN 1,000,000 per year on energy, a 7% reduction equals *
 5. **Prepare for ISO 50001 certification** – ensures formal exemption from audits and organizes compliance evidence.\
    Certification also strengthens your company’s image as a sustainability-oriented organization.
 
-If you’re unsure where to start, [contact us](https://www.omnimes.com/pl/kontakt) for full support – from identifying high-consumption processes to implementing a tailored EMS.
+If you’re unsure where to start, [contact us](/en/contact) for full support – from identifying high-consumption processes to implementing a tailored EMS.
 
 ---
 
@@ -113,7 +113,8 @@ If you’re unsure where to start, [contact us](https://www.omnimes.com/pl/konta
 The new EED shifts responsibility for improving energy efficiency directly onto companies.\
 With rising energy costs, implementing an EMS is not only a path to efficiency but also a **regulatory obligation**.\
 For manufacturing plants, **EMS/ISO 50001** is the safest and most profitable route:\
-legal compliance, freedom from recurring audits, lower energy bills, and a stronger sustainability reputation.
+legal compliance, freedom from recurring audits, lower energy bills, and a stronger sustainability reputation.\
+If the EMS runs on the same data as the plant's [MES system](/en/mes-system), energy can be reported per machine, order and unit of output rather than per meter alone.
 
 ---
 

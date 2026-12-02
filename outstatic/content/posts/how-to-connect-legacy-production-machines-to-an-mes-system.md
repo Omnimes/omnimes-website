@@ -16,7 +16,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"mesSystem","label":"MES S
 publishedAt: '2026-02-16T12:29:53.000Z'
 ---
 
-In many manufacturing plants, modern production lines operate alongside machines that are ten, twenty, or even several decades old. Although these machines are often still mechanically and technologically sound, their biggest limitation is the lack of digital communication. As a result, companies implementing modern [MES systems](/en/mes-system) face a key question: **can older equipment be effectively integrated into a digital production environment?**
+In many manufacturing plants, modern production lines operate alongside machines that are ten, twenty, or even several decades old. Although these machines are often still mechanically and technologically sound, their biggest limitation is the lack of digital communication. As a result, companies implementing modern [manufacturing execution systems (MES)](/en/mes-system) face a key question: **can older equipment be effectively integrated into a digital production environment?**
 
 The answer is **yes** — and there are several proven methods to connect them and obtain the data necessary for performance analysis and process optimization.
 
@@ -80,4 +80,4 @@ The **OmniMES** system is designed to integrate both modern and legacy productio
 
 OmniMES transforms data from any machine into actionable business information that improves efficiency, reduces losses, and enhances production planning.
 
-[Try the free OmniMES demo application and see the system’s capabilities in your own facility.](https://www.omnimes.com/en/demo)
+[Try the free OmniMES demo application and see the system’s capabilities in your own facility.](/en/demo)

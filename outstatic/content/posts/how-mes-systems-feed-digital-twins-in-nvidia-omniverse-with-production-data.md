@@ -56,7 +56,7 @@ This is the area where MES operates.
 
 ## The Role of OmniMES as a Source of Operational Truth
 
-An [MES system](/en/mes-system), such as OmniMES, serves as a logical layer between automation and the visual-analytical layer.
+A [manufacturing execution system (MES)](/en/mes-system), such as OmniMES, serves as a logical layer between automation and the visual-analytical layer.
 
 OmniMES:
 
@@ -148,5 +148,5 @@ Together they create a system. Separately – just tools.
 
 **Want to learn more?**
 
-- [Discover OmniMES capabilities](https://www.omnimes.com)
+- [Discover OmniMES capabilities](/en)
 - [Explore NVIDIA Omniverse](https://www.nvidia.com/en-us/omniverse/)

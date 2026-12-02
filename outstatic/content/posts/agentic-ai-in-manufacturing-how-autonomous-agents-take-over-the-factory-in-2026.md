@@ -23,7 +23,7 @@ An agent is a system that receives a goal — not a step-by-step instruction —
 A classical factory chatbot answers questions and generates text. An agent:
 
 - **Has memory** (contextual and long-term) — remembers what it did five minutes and five days ago.
-- **Uses tools** (*tool use*) — calls the APIs of factory systems, reads databases, queries the [MES](/en/mes-system).
+- **Uses tools** (*tool use*) — calls the APIs of factory systems, reads databases, queries the [manufacturing execution system (MES)](/en/mes-system).
 - **Plans** — decomposes a goal into steps, executes them in order, reacts to errors.
 - **Observes the world** — consumes telemetry, alarms, machine status.
 - **Acts autonomously** — makes decisions without human confirmation, within a defined policy.

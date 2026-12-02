@@ -26,7 +26,7 @@ export async function GET() {
 
   getCollections().forEach((collection) => {
     if (SKIPPED_COLLECTIONS.has(collection)) return
-    const docs = getDocuments(collection, ["slug", "lang", "publishedAt", "status"]).filter(
+    const docs = getDocuments(collection, ["slug", "lang", "publishedAt", "status", "translation"]).filter(
       (entry) =>
         entry.status == "published" &&
         SEO_LOCALES.includes(((entry.lang as string) ?? "pl") as (typeof SEO_LOCALES)[number])

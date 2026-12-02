@@ -47,7 +47,7 @@ If a factory lacks a data collection system, implementing an MES (Manufacturing 
 2. **Performance Analysis:** OMNIMES calculates KPIs such as Overall Equipment Effectiveness (OEE).
 3. **Integration with Existing Systems:** It supports integration with ERP and SCADA.
 
-For more details, visit: [OMNIMES – Multiprojekt](https://www.omnimes.com/pl).
+For more details, visit: [OMNIMES – Multiprojekt](/en).
 
 ---
 

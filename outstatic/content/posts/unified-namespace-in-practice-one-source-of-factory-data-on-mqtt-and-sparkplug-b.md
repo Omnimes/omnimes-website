@@ -12,7 +12,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"uns","label":"UNS"},{"val
 publishedAt: '2026-10-12T08:00:00.000Z'
 ---
 
-Take an example plant with every data path built separately. SCADA polls the PLC over OPC, the historian runs its own collector, the [MES](/en/mes-system) reads the same signals through another driver, energy meters feed a spreadsheet via a Modbus gateway, and the ERP gets a nightly CSV.
+Take an example plant with every data path built separately. SCADA polls the PLC over OPC, the historian runs its own collector, the [manufacturing execution system (MES)](/en/mes-system) reads the same signals through another driver, energy meters feed a spreadsheet via a Modbus gateway, and the ERP gets a nightly CSV.
 
 By simple arithmetic, ten systems wired point to point need up to 45 interfaces; twenty need up to 190. A **Unified Namespace (UNS)** flips that: each system connects once, to a broker, publishes what it knows and subscribes to what it needs. Below: building one on MQTT and Sparkplug B without replacing automation, and its limits.
 

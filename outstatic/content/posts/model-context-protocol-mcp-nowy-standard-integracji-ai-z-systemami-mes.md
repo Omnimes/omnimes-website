@@ -62,7 +62,7 @@ W OmniMES analizujemy, które obszary najbardziej zyskują na ekspozycji przez M
 2. **`getDowntimeReasons(line, shift)`** — przyczyny przestojów z ostatniej zmiany, sklasyfikowane wg drzewa przyczyn. Świetne pod raporty zmianowe generowane przez LLM.
 3. **`getCurrentBatchStatus()`** — status aktywnych partii produkcyjnych, postęp, parametry procesowe. Idealne dla operatorów wieloliniowych, którzy chcą zapytać „która partia mi się dzisiaj zatrzyma".
 4. **`queryAlarms(severity, since)`** — alarmy z określonym poziomem ważności. Można podpiąć do agenta klasyfikującego alarmy na realne incydenty vs. szum.
-5. **`searchDocs(query)`** — przeszukiwanie dokumentacji technicznej (już to mamy zrealizowane w OmniMES przez integrację LangChain z Outline — patrz artykuł [„Jak połączyliśmy LangChain z Outline"](https://omnimes.com/pl/blog/jak-polaczylismy-langchain-z-outline-tworzac-inteligentnego-asystenta-dokumentacji-w-omnimes-nowoczesny-chatbot)). MCP daje temu standardową fasadę.
+5. **`searchDocs(query)`** — przeszukiwanie dokumentacji technicznej (już to mamy zrealizowane w OmniMES przez integrację LangChain z Outline — patrz artykuł [„Jak połączyliśmy LangChain z Outline"](/pl/blog/jak-polaczylismy-langchain-z-outline-tworzac-inteligentnego-asystenta-dokumentacji-w-omnimes-nowoczesny-chatbot)). MCP daje temu standardową fasadę.
 
 Czego **nie** warto wystawiać w pierwszej iteracji: write’y do OPC UA, modyfikacji receptur, zmian planu produkcyjnego, sterowania alarmami krytycznymi. To są operacje, w których cena błędu agenta przewyższa wartość automatyzacji. Wracamy do nich dopiero gdy mamy mocny audit log i polityki RBAC.
 

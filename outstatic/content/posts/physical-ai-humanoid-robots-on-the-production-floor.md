@@ -89,7 +89,7 @@ McKinsey's 2025 analysis shows that in low-labor-cost regions (Central and Easte
 
 ### 5. Integration with MES and ERP
 
-A factory managed by [MES](/en/mes-system) needs a humanoid that reports task status, OEE, anomalies and material consumption. In 2026, the robot–MES integration layer is **custom-coded for each deployment**. There is no OPC UA Companion Specification for humanoids yet.
+A factory managed by a [manufacturing execution system (MES)](/en/mes-system) needs a humanoid that reports task status, OEE, anomalies and material consumption. In 2026, the robot–MES integration layer is **custom-coded for each deployment**. There is no OPC UA Companion Specification for humanoids yet.
 
 ## What this means for your factory — practical takeaways
 

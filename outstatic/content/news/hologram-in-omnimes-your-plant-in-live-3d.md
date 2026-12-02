@@ -5,13 +5,13 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'hologram-in-omnimes-your-plant-in-live-3d'
-description: 'OmniMES 4.6.0 introduces Hologram — a 3D model of the production hall where every machine glows in the colour of its live state, and a simulation mode shows material flow and the bottleneck. The model is built by an AI assistant over MCP: copy a ready prompt and you are done.'
+description: 'Version 4.6.0 of the OmniMES MES system introduces Hologram — a 3D model of the production hall where every machine glows in the colour of its live state, and a simulation mode shows material flow and the bottleneck. The model is built by an AI assistant over MCP: copy a ready prompt and you are done.'
 coverImage: '/images/omnimes-hologram-cover-en.jpg'
 lang: 'en'
 publishedAt: '2026-11-11T21:00:00.000Z'
 ---
 
-A planogram is flat, Monitoring is a wall of tiles, and the shop floor… the shop floor has three dimensions. As of version **4.6.0**, OmniMES has a new screen — **Hologram**: a 3D model of your hall where machines glow in the colour of their state, forklifts drive down the aisles and parts travel from station to station. No VR headset, no 3D designer and no weeks of modelling.
+A planogram is flat, Monitoring is a wall of tiles, and the shop floor… the shop floor has three dimensions. As of version **4.6.0**, OmniMES, our [MES system](/en/mes-system), has a new screen — **Hologram**: a 3D model of your hall where machines glow in the colour of their state, forklifts drive down the aisles and parts travel from station to station. No VR headset, no 3D designer and no weeks of modelling.
 
 <video controls width="100%" preload="metadata" poster="/images/omnimes-hologram-live-en.jpg">
   <source src="/videos/omnimes-hologram-live-en.mp4" type="video/mp4" />

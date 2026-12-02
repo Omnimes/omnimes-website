@@ -55,4 +55,4 @@ Wdrożenie systemu MES, który działa jako most między IT a OT, wymaga właśc
 
 Jeśli Twoja firma planuje uporządkować komunikację IT–OT lub zastanawia się nad wdrożeniem nowoczesnego, cyberbezpiecznego systemu MES, OmniMES jest rozwiązaniem, które zapewnia stabilność i ochronę na każdym etapie.
 
-[**Wypełnij formularz kontaktowy i dowiedz się, jak wdrożyć bezpieczną architekturę IT–OT w Twoim zakładzie.**](https://www.omnimes.com/pl/kontakt)
+[**Wypełnij formularz kontaktowy i dowiedz się, jak wdrożyć bezpieczną architekturę IT–OT w Twoim zakładzie.**](/pl/kontakt)

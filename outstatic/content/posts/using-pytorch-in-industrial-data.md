@@ -21,7 +21,7 @@ PyTorch is an open-source library developed by Facebook, known for its flexibili
 ### **How Does PyTorch Help in Industrial Data Analysis?**
 
 1. **Time Series Data from Industrial Machines**\
-   PyTorch is excellent for analyzing time series data, such as temperature, vibrations, or pressure. It supports models like:
+   PyTorch is excellent for analyzing time series data, such as temperature, vibrations, or pressure, the same signals an [MES system](/en/mes-system) collects from every machine on the line. It supports models like:
 
    - **LSTM (Long Short-Term Memory):** Great for trend analysis and anomaly detection in data streams.
    - **GRU (Gated Recurrent Units):** A less resource-intensive alternative to LSTMs.

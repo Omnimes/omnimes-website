@@ -30,7 +30,7 @@ publishedAt: '2025-05-28T00:00:00.000Z'
 
 In the world of industrial IT, where technical documentation grows faster than peak-season production, finding specific information becomes a challenge. That’s why we decided to combine two powerful tools: **LangChain** and **Outline**, creating a smart documentation assistant that understands user queries and responds based on the current knowledge base.
 
-In this article, we’ll walk you through **step by step** how we implemented this in our **OmniMES** system. You can see the result in action here:\
+In this article, we’ll walk you through **step by step** how we implemented this in our **OmniMES** system, a [manufacturing execution system (MES)](/en/mes-system) whose documentation operators and integrators consult every day. You can see the result in action here:\
 [Chatbot Omnimes](https://cloud.omnimes.com/askme)
 
 ## Tools We Connected

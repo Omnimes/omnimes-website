@@ -80,7 +80,7 @@ Te dane pochodzą z trzech różnych miejsc i to rozkłada projekt na trzy dzia�
 
 - **Z systemu ERP i dokumentacji zakupowej** — dane dostawców, deklaracje materiałowe, certyfikaty. To nie jest praca dla MES.
 - **Z laboratorium i działu jakości** — wyniki badań, deklaracja zgodności.
-- **Z hali, czyli z MES** — i to jest część, której nie da się kupić ani dopisać po fakcie: kiedy powstała dana sztuka, na jakiej maszynie, przy jakich nastawach, z jakiej partii materiału, ile energii zużyto, jakie zdarzenia i przestoje wystąpiły w trakcie.
+- **Z hali, czyli z [systemu MES](/pl/system-mes)** — i to jest część, której nie da się kupić ani dopisać po fakcie: kiedy powstała dana sztuka, na jakiej maszynie, przy jakich nastawach, z jakiej partii materiału, ile energii zużyto, jakie zdarzenia i przestoje wystąpiły w trakcie.
 
 Ten ostatni punkt decyduje o zgodności, bo ślad węglowy na poziomie sztuki liczy się **z rzeczywistego zużycia energii przypisanego do zlecenia**, a nie ze średniej rocznej podzielonej przez liczbę wyrobów. Jeżeli macie opomiarowanie energii na poziomie maszyny i wiecie, które zlecenie na niej wtedy szło — macie z czego liczyć. Jeżeli nie — zostaje szacowanie, które audytor ma prawo zakwestionować.
 

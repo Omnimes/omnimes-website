@@ -80,7 +80,7 @@ Those attributes come from three different places, which splits the project acro
 
 - **From ERP and purchasing records** — supplier data, material declarations, certificates. Not an MES job.
 - **From the lab and quality** — test results, declaration of conformity.
-- **From the shop floor, meaning the [MES](/en/mes-system)** — and this is the part you cannot buy or backfill: when a given unit was made, on which machine, at which settings, from which material lot, how much energy it consumed, what events and stoppages occurred while it was being made.
+- **From the shop floor, meaning the [manufacturing execution system (MES)](/en/mes-system)** — and this is the part you cannot buy or backfill: when a given unit was made, on which machine, at which settings, from which material lot, how much energy it consumed, what events and stoppages occurred while it was being made.
 
 That last point deserves emphasis, because a unit-level carbon footprint is calculated **from actual energy consumption attributed to the production order**, not from an annual average divided by output. If you meter energy per machine and you know which order was running at the time, you have something to calculate from. If you do not, you are left with an estimate that an auditor is entitled to challenge.
 

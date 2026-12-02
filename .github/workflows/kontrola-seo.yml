@@ -1,0 +1,52 @@
+# BO-1589: kontrola indeksowania omnimes.com.
+# - push do main (np. nowy wpis z Outstatic): treści — slug bez polskich znaków, język pl/en,
+#   opis, para PL/EN (hreflang), linki bez https://. Błąd = czerwony przebieg + mail z GitHub.
+# - po wdrożeniu Production na Vercelu: strona na żywo — każdy adres z sitemap.xml zwraca 200,
+#   ma canonical na siebie, brak noindex i nagłówków Link z hreflang, linki wewnętrzne bez 404/5xx.
+# Opis: scripts/sprawdz-seo.mjs. Ręcznie: Actions → „Kontrola SEO” → Run workflow.
+name: Kontrola SEO
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "outstatic/content/**"
+      - "src/**"
+      - "next.config.mjs"
+      - "scripts/sprawdz-seo.mjs"
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tresci:
+    if: github.event_name != 'deployment_status'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Treści Outstatic
+        run: node scripts/sprawdz-seo.mjs
+
+  produkcja:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'deployment_status' &&
+       github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Strona na żywo (www.omnimes.com)
+        run: node scripts/sprawdz-seo.mjs --produkcja

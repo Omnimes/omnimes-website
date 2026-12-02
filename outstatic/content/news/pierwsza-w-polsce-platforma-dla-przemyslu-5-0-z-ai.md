@@ -17,7 +17,7 @@ publishedAt: '2025-08-19T09:53:51.000Z'
 
 **Premiera OmniPlatform w listopadzie 2025!**
 
-Z przyczyn technicznych i związanych z dalszym rozwojem funkcjonalności premiera OmniPlatform została przesunięta na listopad 2025 roku. OmniPlatform to pierwsza w Polsce kompleksowa platforma chmurowa do błyskawicznego uruchamiania systemu OmniMES. Rozwiązanie zostało stworzone z myślą o przyspieszeniu cyfrowej transformacji zakładów produkcyjnych zgodnie z ideą Przemysłu 5.0.
+Z przyczyn technicznych i związanych z dalszym rozwojem funkcjonalności premiera OmniPlatform została przesunięta na listopad 2025 roku. OmniPlatform to pierwsza w Polsce kompleksowa platforma chmurowa do błyskawicznego uruchamiania [systemu MES](/pl/system-mes) OmniMES. Rozwiązanie zostało stworzone z myślą o przyspieszeniu cyfrowej transformacji zakładów produkcyjnych zgodnie z ideą Przemysłu 5.0.
 
 Dziękujemy za cierpliwość – dodatkowy czas pozwoli nam dostarczyć jeszcze bardziej dopracowany i innowacyjny produkt.
 
@@ -33,7 +33,7 @@ Dziękujemy za cierpliwość – dodatkowy czas pozwoli nam dostarczyć jeszcze 
 Idealne rozwiązanie dla integratorów, automatyków, dyrektorów produkcji i osób zarządzających ruchem w zakładach przemysłowych.
 
 - Elastyczne plany subskrypcyjne – miesięczne i roczne
-- Sprawdź szczegóły na: [www.omnimes.com](https://www.omnimes.com)
+- Sprawdź szczegóły na: [www.omnimes.com](/pl)
 - Zobacz zapowiedź wideo: [cloud.omnimes.com](https://cloud.omnimes.com)
 
 **Bądź gotów na nowy standard w zarządzaniu produkcją.**

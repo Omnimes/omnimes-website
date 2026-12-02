@@ -79,4 +79,4 @@ Dobrze przeprowadzony pilot pozwala uniknąć błędów, zwiększa akceptację w
 
 OmniMES został zaprojektowany właśnie z myślą o takim podejściu — od szybkiego startu, przez pilotaż, aż po pełne wdrożenie w całym przedsiębiorstwie.
 
-**Chcesz sprawdzić, jak może wyglądać pilotaż w Twojej firmie? Skorzystaj z [OmniCloud](https://cloud.omnimes.com/) i przetestuj [OmniMES](https://www.omnimes.com/pl) w praktyce, bez dużych kosztów początkowych.**
+**Chcesz sprawdzić, jak może wyglądać pilotaż w Twojej firmie? Skorzystaj z [OmniCloud](https://cloud.omnimes.com/) i przetestuj [OmniMES](/pl) w praktyce, bez dużych kosztów początkowych.**

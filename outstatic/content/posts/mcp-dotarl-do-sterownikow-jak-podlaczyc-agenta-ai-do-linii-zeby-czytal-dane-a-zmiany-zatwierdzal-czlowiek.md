@@ -260,7 +260,7 @@ Proponujemy cztery poziomy. Odczyt z listy tagów to punkt startu dla każdej li
 
 ## MCP w OmniMES
 
-OmniMES ma wbudowany serwer MCP od wersji 4.3.0. Asystent AI łączy się z nim za pomocą tokenu, może konfigurować maszyny i budować dashboardy, a surowa telemetria maszyn pozostaje tylko do odczytu. Jak to wygląda w praktyce, pokazaliśmy w artykule [MCP w OmniMES w praktyce](/pl/blog/mcp-w-omnimes-w-praktyce-dashboard-jednym-poleceniem). O źródle danych, z którego czyta agent, pisaliśmy w tekście [Unified Namespace w praktyce](/pl/blog/unified-namespace-w-praktyce-jedno-zrodlo-danych-fabryki-na-mqtt-i-sparkplug-b).
+Ten sam podział, czyli odczyt dla agenta i zatwierdzanie zmian przez człowieka, stosujemy w naszym [systemie MES](/pl/system-mes). OmniMES ma wbudowany serwer MCP od wersji 4.3.0. Asystent AI łączy się z nim za pomocą tokenu, może konfigurować maszyny i budować dashboardy, a surowa telemetria maszyn pozostaje tylko do odczytu. Jak to wygląda w praktyce, pokazaliśmy w artykule [MCP w OmniMES w praktyce](/pl/blog/mcp-w-omnimes-w-praktyce-dashboard-jednym-poleceniem). O źródle danych, z którego czyta agent, pisaliśmy w tekście [Unified Namespace w praktyce](/pl/blog/unified-namespace-w-praktyce-jedno-zrodlo-danych-fabryki-na-mqtt-i-sparkplug-b).
 
 ## Źródła
 

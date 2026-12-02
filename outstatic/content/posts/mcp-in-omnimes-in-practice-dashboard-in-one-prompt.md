@@ -72,7 +72,7 @@ The assistant writes a dozen SQL queries directly against the **TimescaleDB** da
 
 ## Who it is for
 
-- **SME owners and staff** — a full [MES](/en/mes-system) driven by conversation, without hiring an integrator for every configuration change.
+- **SME owners and staff** — a full [manufacturing execution system (MES)](/en/mes-system) driven by conversation, without hiring an integrator for every configuration change.
 - **Production managers** — ad-hoc analyses and reports on demand, without waiting for IT.
 - **Integrators** — lightning-fast setup of customer deployments: structure, signals and dashboards in a few minutes.
 

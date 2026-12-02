@@ -6,7 +6,7 @@ author:
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'chp-group-monitoring-wypalarek-blach'
 facts: '3 wypalarki blach · prąd i sprężone powietrze · OmniMES + OmniEnergy'
-description: 'W CHP Group wdrożyliśmy OmniMES z modułem OmniEnergy, który monitoruje trzy wypalarki blach: status pracy oraz zużycie energii elektrycznej i sprężonego powietrza. Firma zna rzeczywisty koszt wypalania każdą metodą cięcia i kalkuluje ceny usług na podstawie danych, a nie szacunków.'
+description: 'W CHP Group wdrożyliśmy system MES OmniMES z modułem OmniEnergy, który monitoruje trzy wypalarki blach: status pracy oraz zużycie energii elektrycznej i sprężonego powietrza. Firma zna rzeczywisty koszt wypalania każdą metodą cięcia i kalkuluje ceny usług na podstawie danych, a nie szacunków.'
 coverImage: '/images/chp/chp-group-wypalarki.png'
 lang: 'pl'
 tags: [{"label":"CHP Group","value":"chp-group"},{"label":"Omnimes","value":"omnimes"},{"label":"OmniEnergy","value":"omniEnergy"},{"label":"Wdrożenie","value":"wdrożenie"}]
@@ -21,7 +21,7 @@ Wypalarki zużywają dużo energii elektrycznej i sprężonego powietrza. Bez po
 
 ## Zakres wdrożenia
 
-W CHP Group wdrożyliśmy system **OmniMES** z modułem **OmniEnergy**. System monitoruje wszystkie trzy wypalarki i na bieżąco rejestruje:
+W CHP Group wdrożyliśmy [system MES](/pl/system-mes) **OmniMES** z modułem **OmniEnergy**. System monitoruje wszystkie trzy wypalarki i na bieżąco rejestruje:
 
 - status pracy każdej maszyny, czyli czas pracy i postojów,
 - zużycie energii elektrycznej,

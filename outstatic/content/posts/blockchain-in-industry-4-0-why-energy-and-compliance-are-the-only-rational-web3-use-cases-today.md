@@ -54,7 +54,7 @@ Industry doesn't need another technological revolution, but predictability and m
 
 - Machine data is high-frequency and voluminous
 - On-chain storage is too expensive
-- [MES](/en/mes-system), EMS, SCADA systems already excel at storage
+- [Manufacturing execution systems (MES)](/en/mes-system), EMS and SCADA already excel at storage
 - Blockchain adds value only where single-party trust is insufficient
 
 ### Practical example: Energy tokenization

@@ -183,4 +183,4 @@ Przyszłość należy do firm, które zrozumieją, że interakcja między ludźm
 
 ---
 
-*Artykuł powstał w oparciu o aktualne dane rynkowe i trendy technologiczne na 2025 rok. OmniMES dostępny jest na [www.omnimes.com](http://www.omnimes.com) jako kompleksowe rozwiązanie MES dla Industry 5.0.*
+*Artykuł powstał w oparciu o aktualne dane rynkowe i trendy technologiczne na 2025 rok. OmniMES dostępny jest na [www.omnimes.com](/pl) jako kompleksowe rozwiązanie MES dla Industry 5.0.*

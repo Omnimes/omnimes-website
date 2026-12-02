@@ -29,7 +29,7 @@ The next step is identifying so-called critical points – workstations where st
 ***Obtaining data from machines***\
 Reliable production data is the foundation of effective monitoring. It can come from various sources – PLC controllers, sensors, or edge devices. The key is for the data to be consistent and easily accessible to higher-level systems. Otherwise, MES cannot be treated as a trustworthy source of information.
 
-A good example of a communication protocol ensuring data integrity is [**Sparkplug B**](https://www.omnimes.com/en/blog/utilization-of-smart-manufacturing-and-failure-prediction-in-mes-with-sparkplug-b-protocol). Based on MQTT, it enables real-time data transfer, supports security, and allows easy system scalability.
+A good example of a communication protocol ensuring data integrity is [**Sparkplug B**](/en/blog/utilization-of-smart-manufacturing-and-failure-prediction-in-mes-with-sparkplug-b-protocol). Based on MQTT, it enables real-time data transfer, supports security, and allows easy system scalability.
 
 ## MES as a tool to control and reduce downtime
 
@@ -64,4 +64,4 @@ Micro-downtimes are a silent but costly issue in production. They can reduce eff
 
 Solutions such as **OmniMES** show that minimizing micro-downtimes is not only a matter of technology but also of production management strategy. It is an investment that pays off quickly – financially, in quality, and organizationally.
 
-Want to see how OmniMES can support your company? [Contact us and book a free demo](https://www.omnimes.com/en).
+Want to see how OmniMES can support your company? [Contact us and book a free demo](/en).

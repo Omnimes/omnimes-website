@@ -26,7 +26,7 @@ Industry 4.0 is defined by **technologies**: IoT, cloud, AI, cyber-physical syst
 2. **Sustainable** — production is measured not just by OEE, but also by CO₂ emissions, water consumption and material circularity.
 3. **Resilient** — the production system survives a disruption (pandemic, war, energy volatility) through flexibility and redundancy, not through extreme unit-cost optimization.
 
-**This is not a retreat from 4.0.** It is a layer on top of the same technologies that answers the "why." The 4.0 infrastructure remains the foundation — without [MES](/en/mes-system), IoT and cloud, there is no 5.0 to speak of.
+**This is not a retreat from 4.0.** It is a layer on top of the same technologies that answers the "why." The 4.0 infrastructure remains the foundation — without a [manufacturing execution system (MES)](/en/mes-system), IoT and cloud, there is no 5.0 to speak of.
 
 ## The new operator role — Operator 4.0, 5.0, augmented
 

@@ -5,14 +5,14 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'app-studio-in-omnimes-apps-built-with-claude'
-description: 'OmniMES 4.9.0 introduces App Studio (Beta): describe what you need in plain language and Claude builds an interactive app on live data from your machines, orders and measurements. The app goes into the menu, you share it with chosen people, and each of them sees only what their permissions allow. All on the open MCP Apps standard.'
+description: 'Release 4.9.0 of the OmniMES MES system introduces App Studio (Beta): describe what you need in plain language and Claude builds an interactive app on live data from your machines, orders and measurements. The app goes into the menu, you share it with chosen people, and each of them sees only what their permissions allow. All on the open MCP Apps standard.'
 coverImage: '/images/news/studio-aplikacji/cover-film-en.jpg'
 coverPosition: 'top'
 lang: 'en'
 publishedAt: '2026-11-15T12:00:00.000Z'
 ---
 
-Every plant has questions that no ready-made screen answers directly: how much did yesterday's downtime on the cutting line cost, which orders will miss their deadline, what does the next shift need to know. Usually that ends in a spreadsheet or a request for yet another report. As of version **4.9.0**, OmniMES has **App Studio**: you describe what you need in a chat with Claude, and Claude builds an interactive app on live data from your production — with KPIs, charts, tables, notes and forms. The finished app goes into the OmniMES menu, right next to the other screens. App Studio is built on the open **MCP Apps** standard and is marked **[Beta]** in the menu.
+Every plant has questions that no ready-made screen answers directly: how much did yesterday's downtime on the cutting line cost, which orders will miss their deadline, what does the next shift need to know. Usually that ends in a spreadsheet or a request for yet another report. As of version **4.9.0**, the OmniMES [MES system](/en/mes-system) has **App Studio**: you describe what you need in a chat with Claude, and Claude builds an interactive app on live data from your production — with KPIs, charts, tables, notes and forms. The finished app goes into the OmniMES menu, right next to the other screens. App Studio is built on the open **MCP Apps** standard and is marked **[Beta]** in the menu.
 
 <video controls width="100%" preload="metadata" poster="/videos/omnimes-studio-aplikacji-en.jpg">
   <source src="/videos/omnimes-studio-aplikacji-en.mp4" type="video/mp4" />

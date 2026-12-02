@@ -8,6 +8,7 @@ slug: 'wyklad-na-politechnice-krakowskiej-na-temat-wykorzystania-ai-i-big-data-w
 description: 'Wykład na Politechnice Krakowskiej na temat wykorzystania AI i Big Data w systemach realizacji produkcji'
 coverImage: '/images/22-k0Mj.jpg'
 lang: 'pl'
+translation: 'lecture-at-the-cracow-university-of-technology-on-the-use-of-ai-and-big-data-in-production-execution-systems'
 publishedAt: '2024-06-21T06:10:18.344Z'
 ---
 

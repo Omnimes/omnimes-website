@@ -8,6 +8,7 @@ slug: 'omnimes-from-multiprojekt-can-be-financed-from-european-funds-for-the-yea
 description: 'Omnimes from Multiprojekt can be financed from European Funds for the years 2021-2027'
 coverImage: '/images/en-gxNT.png'
 lang: 'en'
+translation: 'omnimes-firmy-multiprojekt-moze-byc-sfinansowany-z-funduszy-europejskich-na-lata-2021-2027'
 publishedAt: '2024-06-21T07:04:37.000Z'
 ---
 
@@ -21,7 +22,7 @@ In the coming months, several programs focused on digitization, automation, and 
 
 Multiprojekt provides comprehensive assistance in the application process for funding. The company conducts audits to assess the current state of a company's production and proposes improvements eligible for funding. Interested companies can contact Multiprojekt for detailed information on available programs and advice on qualifying for funding.
 
-Implementing the **Omnimes system** with EU funds presents an excellent opportunity to enhance production efficiency, improve process quality, and increase competitiveness in the market. **The Omnimes system**, integrated with Ollama software, offers advanced AI solutions that can significantly streamline production processes.
+Implementing **Omnimes**, an [MES system](/en/mes-system), with EU funds presents an excellent opportunity to enhance production efficiency, improve process quality, and increase competitiveness in the market. **The Omnimes system**, integrated with Ollama software, offers advanced AI solutions that can significantly streamline production processes.
 
 Thanks to financing from European Funds, companies can now more easily implement innovative technologies that will contribute to their development and success in the market. Multiprojekt encourages taking advantage of this unique opportunity and exploring the full range of **Omnimes system** offerings.
 

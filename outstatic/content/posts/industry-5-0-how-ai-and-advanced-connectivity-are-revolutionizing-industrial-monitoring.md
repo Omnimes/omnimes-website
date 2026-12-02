@@ -50,7 +50,7 @@ Recent market research shows that Industry 5.0 solutions deliver spectacular fin
 ### Technologies Driving the Transformation of Monitoring
 
 **AI-Powered Predictive Maintenance**\
-Predictive maintenance is a fundamental pillar of Industry 5.0. According to the **AI-Based Predictive Maintenance Market Report 2025–2030**, the market is projected at **US$1.69 billion**.
+Predictive maintenance is a fundamental pillar of Industry 5.0, and in most plants it starts with machine data already gathered by an [MES system](/en/mes-system). According to the **AI-Based Predictive Maintenance Market Report 2025–2030**, the market is projected at **US$1.69 billion**.
 
 Key benefits include:
 
@@ -131,7 +131,7 @@ Edge computing enables **real-time data analysis close to the source**, reducing
 
 - **Phase 2 (6–9 months):** Pilot project with IoT + AI predictive analysis
 
-- **Phase 3 (12–18 months):** Scaling across production lines, ERP/MES integration
+- **Phase 3 (12–18 months):** Scaling across production lines, integration with ERP and the manufacturing execution system
 
 - **Phase 4 (18+ months):** Organizational transformation with digital twins & agentic AI
 

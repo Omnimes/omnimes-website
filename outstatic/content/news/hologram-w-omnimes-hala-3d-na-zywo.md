@@ -5,13 +5,13 @@ author:
   name: 'OmniMES'
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'hologram-w-omnimes-hala-3d-na-zywo'
-description: 'OmniMES 4.6.0 wprowadza Hologram — model 3D hali produkcyjnej, w którym maszyny świecą kolorem swojego stanu na żywo, a w trybie symulacji widać przepływ materiału i wąskie gardło. Model buduje asystent AI przez MCP: kopiujesz gotowe polecenie i gotowe.'
+description: 'System MES OmniMES w wersji 4.6.0 wprowadza Hologram — model 3D hali produkcyjnej, w którym maszyny świecą kolorem swojego stanu na żywo, a w trybie symulacji widać przepływ materiału i wąskie gardło. Model buduje asystent AI przez MCP: kopiujesz gotowe polecenie i gotowe.'
 coverImage: '/images/omnimes-hologram-cover.jpg'
 lang: 'pl'
 publishedAt: '2026-11-11T21:00:00.000Z'
 ---
 
-Planogram jest płaski, Monitoring to kafelki, a hala… hala ma trzy wymiary. Od wersji **4.6.0** OmniMES ma nowy ekran — **Hologram**: model 3D Twojej hali, w którym maszyny świecą kolorem swojego stanu, wózki widłowe jeżdżą alejkami, a detale płyną od stanowiska do stanowiska. Bez gogli VR, bez projektanta 3D i bez tygodni modelowania.
+Planogram jest płaski, Monitoring to kafelki, a hala… hala ma trzy wymiary. Od wersji **4.6.0** w OmniMES, naszym [systemie MES](/pl/system-mes), jest nowy ekran — **Hologram**: model 3D Twojej hali, w którym maszyny świecą kolorem swojego stanu, wózki widłowe jeżdżą alejkami, a detale płyną od stanowiska do stanowiska. Bez gogli VR, bez projektanta 3D i bez tygodni modelowania.
 
 <video controls width="100%" preload="metadata" poster="/images/omnimes-hologram-live.jpg">
   <source src="/videos/omnimes-hologram-live.mp4" type="video/mp4" />

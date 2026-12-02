@@ -2,13 +2,13 @@ import { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import ListLayout from "@/layouts/ListLayoutWithTags"
-import { slug } from "github-slugger"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { getDocuments, load } from "outstatic/server"
 
 import { genPageMetadata } from "@/app/seo"
 
 import { ExtendedOstDocument } from "../../blog/page"
+import { tagSlug } from "@/lib/tagSlug"
 
 export async function generateMetadata({
   params,
@@ -57,7 +57,7 @@ export async function generateStaticParams({
 
   return tags.map((tag) => ({
     locale,
-    tag: slug(tag.label),
+    tag: tagSlug(tag.label),
   }))
 }
 
@@ -73,7 +73,7 @@ async function getDataTags(locale: string) {
     localePosts.forEach((tagsArray) => {
       if (Array.isArray(tagsArray)) {
         tagsArray.forEach((tagObj) => {
-          const keyword = tagObj.value
+          const keyword = tagSlug(tagObj.label) // BO-1589: klucz = adres strony tagu
           if (tagCounts[keyword]) {
             tagCounts[keyword].count += 1
           } else {
@@ -102,7 +102,7 @@ async function getData(locale: string, tagParams: string) {
 
   if (!posts) return undefined
   return posts.filter((post) =>
-    (post.tags ?? []).some((tag) => slug(tag.label) == slug(decodeURIComponent(tagParams)))
+    (post.tags ?? []).some((tag) => tagSlug(tag.label) == tagSlug(decodeURIComponent(tagParams)))
   )
 }
 

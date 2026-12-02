@@ -12,7 +12,7 @@ tags: [{"value":"omniMES","label":"OmniMES"},{"value":"AI","label":"AI"},{"value
 publishedAt: '2026-10-19T08:00:00.000Z'
 ---
 
-In September we wrote about Jev, a model that returns a decision with a probability instead of text. In many plants one fact ends that conversation: Jev is a hosted service in its maker's cloud, while an [MES](/en/mes-system) often runs on a plant network without cloud access and operator notes must stay on site (basal.si5.pl, Who uses basal, 2026).
+In September we wrote about Jev, a model that returns a decision with a probability instead of text. In many plants one fact ends that conversation: Jev is a hosted service in its maker's cloud, while a [manufacturing execution system (MES)](/en/mes-system) often runs on a plant network without cloud access and operator notes must stay on site (basal.si5.pl, Who uses basal, 2026).
 
 On 29 September, six days after that post, Remigiusz Kinas announced basal-1.0 (Kinas, X, 2026). Basal follows the same idea, but its weights and engine are open under Apache-2.0 and its text models are built on Bielik, a Polish base model. Below we check the author's numbers and walk through one OmniMES downtime decision made on site.
 

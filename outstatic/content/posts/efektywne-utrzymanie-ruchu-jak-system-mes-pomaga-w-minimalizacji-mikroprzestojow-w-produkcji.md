@@ -36,7 +36,7 @@ Kolejnym krokiem jest identyfikacja tzw. punktów krytycznych – stanowisk, w k
 
 Fundamentem skutecznego monitorowania są wiarygodne dane produkcyjne. Mogą one pochodzić z różnych źródeł – sterowników PLC, czujników czy urządzeń brzegowych (edge). Kluczowe jest, aby były spójne i łatwo dostępne dla systemów nadrzędnych. W przeciwnym razie MES nie spełni swojej roli, ponieważ nie będzie mógł być traktowany jako wiarygodne źródło infomacji.
 
-Przykładem protokołu komunikacyjnego, który zapewnia integralność danych, jest [Sparkplug B](https://www.omnimes.com/pl/blog/protokol-sparkplug-b-z-systemami-klasy-mes-nowoczesne-podejscie-do-predykcji-awarii-i-optymalizacji-energetycznej-w-przemysle). Standard ten oparty na MQTT umożliwia przesyłanie danych w czasie rzeczywistym, wspiera bezpieczeństwo i pozwala na łatwe skalowanie systemu.
+Przykładem protokołu komunikacyjnego, który zapewnia integralność danych, jest [Sparkplug B](/pl/blog/protokol-sparkplug-b-z-systemami-klasy-mes-nowoczesne-podejscie-do-predykcji-awarii-i-optymalizacji-energetycznej-w-przemysle). Standard ten oparty na MQTT umożliwia przesyłanie danych w czasie rzeczywistym, wspiera bezpieczeństwo i pozwala na łatwe skalowanie systemu.
 
 ## **MES jako narzędzie do kontroli i redukcji przestojów**
 
@@ -73,4 +73,4 @@ Mikroprzestoje to cichy, lecz kosztowny problem w produkcji. Mogą obniżyć wyd
 
 Rozwiązania takie jak **OmniMES** pokazują, że minimalizacja mikroprzestojów to nie tylko kwestia technologii, ale także strategii zarządzania produkcją. To inwestycja, która zwraca się szybko – w wymiarze finansowym, jakościowym i organizacyjnym.
 
-👉 Chcesz zobaczyć, jak OmniMES może pomóc w Twojej firmie? [Skontaktuj się z nami](https://www.omnimes.com) i umów bezpłatną prezentację systemu.
+👉 Chcesz zobaczyć, jak OmniMES może pomóc w Twojej firmie? [Skontaktuj się z nami](/pl/kontakt) i umów bezpłatną prezentację systemu.

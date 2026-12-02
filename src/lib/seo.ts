@@ -12,6 +12,8 @@ export type TranslatableDoc = {
   slug: string
   lang?: string | null
   publishedAt?: string | null
+  /** BO-1589: slug wersji w drugim języku (pole `translation` we frontmatterze wpisu). */
+  translation?: string | null
 }
 
 /**
@@ -52,7 +54,20 @@ export function pairTranslations(docs: TranslatableDoc[]): Map<string, Record<st
     if (pl.length === 1 && en.length === 1) link([pl[0], en[0]])
   }
 
-  groupBy(usable, (d) => d.publishedAt ?? "").forEach(tryPair)
+  // BO-1589: jawne pole `translation` ma pierwszeństwo przed zgadywaniem po dacie
+  // (zgadywanie zawodziło, gdy jednego dnia powstały dwie pary — 11 aktualności bez hreflang).
+  const bySlug = new Map(usable.map((d) => [keyOf(d), d]))
+  usable.forEach((d) => {
+    if (!d.translation || paired.has(keyOf(d))) return
+    const otherLang = (d.lang ?? "pl") === "pl" ? "en" : "pl"
+    const other = bySlug.get(`${otherLang}:${d.translation}`)
+    if (other && !paired.has(keyOf(other))) link([d, other])
+  })
+
+  groupBy(
+    usable.filter((d) => !paired.has(keyOf(d))),
+    (d) => d.publishedAt ?? ""
+  ).forEach(tryPair)
   groupBy(
     usable.filter((d) => !paired.has(keyOf(d))),
     (d) => (d.publishedAt ?? "").slice(0, 10)

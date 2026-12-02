@@ -8,6 +8,7 @@ slug: 'lecture-at-the-cracow-university-of-technology-on-the-use-of-ai-and-big-d
 description: 'Lecture at the Cracow University of Technology on the Use of AI and Big Data in Production Execution Systems'
 coverImage: '/images/22-k0Mj.jpg'
 lang: 'en'
+translation: 'wyklad-na-politechnice-krakowskiej-na-temat-wykorzystania-ai-i-big-data-w-systemach-realizacji-produkcji'
 publishedAt: '2024-06-21T06:52:47.000Z'
 ---
 

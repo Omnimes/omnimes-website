@@ -24,7 +24,7 @@ TensorFlow enables the development of advanced models based on neural networks f
 
 1. **Data Preparation:**
 
-   - [MES](/en/mes-system) data is organized in time-series streams (e.g., temperature, vibrations, pressure).
+   - Data in a [manufacturing execution system (MES)](/en/mes-system) is organized in time-series streams (e.g., temperature, vibrations, pressure).
    - Data is normalized and missing values are filled in.
 
 2. **Model Architecture:**

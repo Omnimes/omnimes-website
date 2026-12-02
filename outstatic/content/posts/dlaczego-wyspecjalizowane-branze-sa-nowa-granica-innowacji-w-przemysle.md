@@ -47,7 +47,7 @@ To oznacza, że:
 - a architektura musi być odporna na awarie.
 
 Uniwersalne platformy IT nie zostały do tego zaprojektowane.\
-Tu wygrywają rozwiązania **szyte pod konkretny kontekst przemysłowy** – takie jak nowoczesne MES, IIoT i Industrial AI.
+Tu wygrywają rozwiązania **szyte pod konkretny kontekst przemysłowy** – takie jak nowoczesne [systemy MES](/pl/system-mes), IIoT i Industrial AI.
 
 ---
 
@@ -150,7 +150,7 @@ To oznacza, że:
 
 ## **Dlaczego to dokładnie przestrzeń dla nowoczesnych MES**
 
-Systemy klasy MES, takie jak [OmniMES](http://www.omnimes.com), stają się dziś:
+Systemy klasy MES, takie jak [OmniMES](/pl), stają się dziś:
 
 - centrum danych produkcyjnych,
 

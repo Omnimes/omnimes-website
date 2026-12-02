@@ -3,7 +3,6 @@
 import Image from "next/image"
 import { COMPANY } from "@/data/company"
 import { tagLabel } from "@/data/tagLabels"
-import { slug } from "github-slugger"
 import { useLocale, useTranslations } from "next-intl"
 
 import getFormattedDate from "@/lib/getFormattedDate"
@@ -11,6 +10,7 @@ import { CustomLink } from "@/components/Link"
 import MDXComponent from "@/components/mdx/MdxComponent"
 import ScrollTopAndComment from "@/components/ScrollTopAndComment"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
+import { tagSlug } from "@/lib/tagSlug"
 
 interface LayoutProps {
   post: ExtendedOstDocument
@@ -204,7 +204,7 @@ export default function PostLayout({
               <ul className="oe-sb-tags">
                 {tags.map((tag) => (
                   <li key={tag.value}>
-                    <CustomLink href={`/tags/${slug(tag.label)}`}>
+                    <CustomLink href={`/tags/${tagSlug(tag.label)}`}>
                       {tagLabel(tag.label, lang)}
                     </CustomLink>
                   </li>
@@ -255,7 +255,7 @@ export default function PostLayout({
         {Array.isArray(tags) && tags.length > 0 && (
           <div className="oe-footer-tags">
             {tags.map((tag) => (
-              <CustomLink key={tag.value} href={`/tags/${slug(tag.label)}`} className="oe-ftag">
+              <CustomLink key={tag.value} href={`/tags/${tagSlug(tag.label)}`} className="oe-ftag">
                 {tagLabel(tag.label, lang)}
               </CustomLink>
             ))}

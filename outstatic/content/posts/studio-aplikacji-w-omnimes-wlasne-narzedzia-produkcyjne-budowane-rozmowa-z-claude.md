@@ -159,4 +159,4 @@ Studio aplikacji jest dostępne od wersji 4.9.0. Pełną listę zmian znajdzieci
 - Model Context Protocol, *MCP Apps - Bringing UI Capabilities To MCP Clients*, 26.01.2026 — https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/
 - Model Context Protocol, repozytorium specyfikacji MCP Apps — https://github.com/modelcontextprotocol/ext-apps
 - Anthropic, *API credits for Max, Ultra, and Team plans* — https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers
-- OmniMES, lista zmian, wersja 4.9.0 — https://www.omnimes.com/pl/lista-zmian
+- OmniMES, lista zmian, wersja 4.9.0 — [www.omnimes.com/pl/lista-zmian](/pl/lista-zmian)

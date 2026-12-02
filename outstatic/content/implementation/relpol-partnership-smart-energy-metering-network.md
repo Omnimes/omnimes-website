@@ -6,14 +6,14 @@ author:
   picture: 'https://avatars.githubusercontent.com/u/166378457?v=4'
 slug: 'relpol-partnership-smart-energy-metering-network'
 facts: 'Relpol RMM meters · Modbus RTU and TCP · ISO 50001'
-description: 'Multiprojekt Automatyka (the maker of OmniMES) entered a partnership with Relpol S.A. — a Polish manufacturer of relays and RMM-series energy meters. The joint offering combines Relpol''s metering hardware with the OmniMES system and the OmniEnergy module compliant with ISO 50001. Goal: one vendor for hardware and software, one point of support, instead of three separate integration projects.'
+description: 'Multiprojekt Automatyka (the maker of the OmniMES MES system) entered a partnership with Relpol S.A. — a Polish manufacturer of relays and RMM-series energy meters. The joint offering combines Relpol''s metering hardware with the OmniMES system and the OmniEnergy module compliant with ISO 50001. Goal: one vendor for hardware and software, one point of support, instead of three separate integration projects.'
 coverImage: '/images/relpol/relpol-liczniki.jpg'
 lang: 'en'
 tags: [{"label":"Relpol","value":"relpol"},{"label":"Omnimes","value":"omnimes"},{"label":"OmniEnergy","value":"omniEnergy"},{"label":"Partnership","value":"partnership"},{"label":"ISO 50001","value":"iso50001"}]
 publishedAt: '2026-09-10T09:00:00.000Z'
 ---
 
-In 2026 [Multiprojekt Automatyka](https://multiprojekt.pl) — the maker of the **OmniMES** system — entered a strategic partnership with [Relpol S.A.](https://relpol.com.pl), a Polish manufacturer of relays and network meters. The joint offering combines two layers needed to deploy energy management under ISO 50001: **certified Relpol RMM energy meters** and the **OmniMES system with the OmniEnergy module**.
+In 2026 [Multiprojekt Automatyka](https://multiprojekt.pl) — the maker of the **OmniMES** [MES system](/en/mes-system) — entered a strategic partnership with [Relpol S.A.](https://relpol.com.pl), a Polish manufacturer of relays and network meters. The joint offering combines two layers needed to deploy energy management under ISO 50001: **certified Relpol RMM energy meters** and the **OmniMES system with the OmniEnergy module**.
 
 The result for the customer: one hardware vendor, one software vendor, one invoice, one point of technical support — instead of three separate integration projects. The RMM meters (three-phase energy analyzers with Modbus RTU as well as TCP/IP communication) share a jointly tested configuration with OmniMES, and new meter firmware releases are validated on the software side before publication.
 

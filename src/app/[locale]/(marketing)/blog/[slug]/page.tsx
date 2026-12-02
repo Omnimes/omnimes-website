@@ -4,6 +4,7 @@ import { Metadata } from "next"
 import { notFound, permanentRedirect } from "next/navigation"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { siteMetadata } from "@/data/siteMetadata"
+import RelatedArticles from "@/components/RelatedArticles"
 import PostLayout from "@/layouts/PostLayout"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { getDocumentSlugs, load } from "outstatic/server"
@@ -43,7 +44,7 @@ async function getData({ params }: { params: { slug: string; locale: string } })
     return undefined
   }
 
-  const content = await MDXServer(post.content)
+  const content = await MDXServer(post.content, params.locale)
   return {
     ...post,
     content,
@@ -174,6 +175,13 @@ export default async function BlogPost({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <PostLayout post={post} />
+      <RelatedArticles
+        collection="posts"
+        section="blog"
+        locale={resolvedParams.locale}
+        currentSlug={post.slug}
+        tags={post.tags as { value?: string; label?: string }[]}
+      />
     </>
   )
 }

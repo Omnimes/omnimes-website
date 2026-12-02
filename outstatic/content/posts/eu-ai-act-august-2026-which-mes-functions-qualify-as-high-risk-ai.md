@@ -14,7 +14,7 @@ publishedAt: '2026-05-05T08:00:00.000Z'
 
 **2 August 2026** is a date most European manufacturing plants do not yet have on their compliance calendar. On that day, the [EU AI Act](https://artificialintelligenceact.eu/) high-risk rules (Annex III) become fully applicable, and the European Commission gains enforcement powers against general-purpose AI (GPAI) providers ([DLA Piper, August 2025](https://www.dlapiper.com/en-us/insights/publications/2025/08/latest-wave-of-obligations-under-the-eu-ai-act-take-effect)). Penalties for high-risk non-compliance reach **€15 million or 3% of global annual turnover** (Article 99). For prohibited practices — **€35 million or 7%** ([artificialintelligenceact.eu/article/99](https://artificialintelligenceact.eu/article/99/)).
 
-For the [MES](/en/mes-system), SCADA and CMMS world, this is not abstract regulation aimed at "big AI." Several functions already running on European shop floors today — predictive maintenance coupled with a machine safety system, operator performance monitoring tied to bonus pay, AI classifying defects on medical-device production lines — may fall under high-risk classification. Below is the unvarnished version: what is regulated, what is not, and what to do in the months that remain.
+For the [manufacturing execution system (MES)](/en/mes-system), SCADA and CMMS world, this is not abstract regulation aimed at "big AI." Several functions already running on European shop floors today — predictive maintenance coupled with a machine safety system, operator performance monitoring tied to bonus pay, AI classifying defects on medical-device production lines — may fall under high-risk classification. Below is the unvarnished version: what is regulated, what is not, and what to do in the months that remain.
 
 ## Two classification paths — Annex I vs Annex III
 
@@ -50,7 +50,7 @@ This is the **most overlooked** category. A production manager in Poland often d
 For balance — panic costs as much as neglect:
 
 - **LLM-generated shift reports** (e.g. ChatGPT/Claude summarising OEE and downtime causes). An analytical tool, no autonomous decisions affecting health or rights.
-- **Technical documentation chatbots** (like our [LangChain + Outline integration in OmniMES](https://omnimes.com/en/blog/how-we-integrated-langchain-with-outline-to-build-smart-documentation-assistant-in-omnimes)) — information, not decision.
+- **Technical documentation chatbots** (like our [LangChain + Outline integration in OmniMES](/en/blog/how-we-integrated-langchain-with-outline-to-build-smart-documentation-assistant-in-omnimes)) — information, not decision.
 - **Material consumption prediction for procurement planning** — business function, not safety, not HR.
 - **AI suggesting an optimal preventive maintenance schedule** — provided a human approves execution and it is not coupled with auto-shutdown of the machine.
 - **Energy analysis inside an EMS for ESG / ISO 50001 reporting** — that is compliance under different regulation, not the AI Act.

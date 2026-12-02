@@ -4,6 +4,7 @@ import { Metadata } from "next"
 import { notFound, permanentRedirect } from "next/navigation"
 import { getLocalePrimaryDialects } from "@/data/locales"
 import { siteMetadata } from "@/data/siteMetadata"
+import RelatedArticles from "@/components/RelatedArticles"
 import NewsLayout from "@/layouts/NewsLayout"
 import { getTranslations } from "next-intl/server"
 import { OstDocument } from "outstatic"
@@ -42,7 +43,7 @@ async function getData(locale: string, slug: string) {
     return undefined
   }
 
-  const content = await MDXServer(news.content)
+  const content = await MDXServer(news.content, locale)
   return {
     ...news,
     content,
@@ -180,6 +181,13 @@ export default async function NewsPost({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <NewsLayout post={news} />
+      <RelatedArticles
+        collection="news"
+        section="news"
+        locale={locale}
+        currentSlug={news.slug}
+        tags={(news as { tags?: { value?: string; label?: string }[] }).tags}
+      />
     </>
   )
 }

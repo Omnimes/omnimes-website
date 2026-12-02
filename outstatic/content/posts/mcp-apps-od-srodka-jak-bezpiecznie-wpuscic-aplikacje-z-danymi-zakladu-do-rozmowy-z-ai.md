@@ -12,7 +12,7 @@ tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"va
 publishedAt: '2026-11-23T08:00:00.000Z'
 ---
 
-Asystent AI połączony z MES przez MCP odpowiada tekstem. Na pytanie „jak wygląda OEE linii cięcia w tym tygodniu” dostajecie akapit z liczbami albo tabelę w Markdownie. Do szybkiej odpowiedzi to wystarcza. Gorzej, gdy trzeba porównać pięć wariantów planu, przejrzeć kartę kontrolną z 200 punktami albo wybrać maszynę z listy i od razu zobaczyć jej przebieg. Wtedy tekst przestaje wystarczać.
+Asystent AI połączony z [systemem MES](/pl/system-mes) przez MCP odpowiada tekstem. Na pytanie „jak wygląda OEE linii cięcia w tym tygodniu” dostajecie akapit z liczbami albo tabelę w Markdownie. Do szybkiej odpowiedzi to wystarcza. Gorzej, gdy trzeba porównać pięć wariantów planu, przejrzeć kartę kontrolną z 200 punktami albo wybrać maszynę z listy i od razu zobaczyć jej przebieg. Wtedy tekst przestaje wystarczać.
 
 MCP Apps rozwiązuje ten problem. Serwer MCP zwraca nie tylko dane, ale też interfejs: dokument HTML, który klient, np. Claude Desktop, wyświetla w ramce w środku rozmowy. W OmniMES 5.0, wydanym wczoraj, każda aplikacja ze Studia aplikacji i każda aplikacja dostarczana z systemem ma własny zasób MCP Apps i własne narzędzie. Poniżej opisujemy, jak to działa od strony protokołu i co zrobiliśmy, żeby aplikacja w ramce nie widziała więcej, niż powinna.
 

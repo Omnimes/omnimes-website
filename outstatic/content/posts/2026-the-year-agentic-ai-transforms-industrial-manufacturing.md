@@ -144,7 +144,7 @@ This means connecting:
 
 - production machines,
 
-- [MES systems](/en/mes-system),
+- [MES systems](/en/mes-system) that run manufacturing execution on the shop floor,
 
 - ERP systems,
 

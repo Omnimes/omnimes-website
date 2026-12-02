@@ -35,9 +35,9 @@ które już możemy stosować lokalnie i są trenowane pod różne zastosowania.
 
 O wdrażaniu lokalnych modeli językowych (LLM) i bezpieczeństwie przekzywanych danych na zewnętrzne serwery napiszę w kolejnym artykule, a teraz przedstawię prosty sposób na wdrożenie asystenta GPT poprzez API OpenAI, korzystając z frameworka Flask ze względu na szybkie tworzenie w nim API aplikacji.
 
-Przedstawię także praktyczne zastosowanie asystenta GPT na konkretnym przykładzie, mianowicie na systemie [Omnimes](https://www.omnimes.com/) tworzonym przez firmę [Multiprojekt.](https://www.multiprojekt.pl/)
+Przedstawię także praktyczne zastosowanie asystenta GPT na konkretnym przykładzie, mianowicie na systemie [Omnimes](/pl) tworzonym przez firmę [Multiprojekt.](https://www.multiprojekt.pl/)
 
-Omawiany system służy do monitorowania i realizacji produkcji w fabrykach i zakładach produkcyjnych.
+Omawiany system to [system MES](/pl/system-mes), czyli system realizacji produkcji, który służy do monitorowania pracy maszyn w fabrykach i zakładach produkcyjnych.
 
 ## Krok 1: Rejestracja i Uzyskanie Klucza API
 

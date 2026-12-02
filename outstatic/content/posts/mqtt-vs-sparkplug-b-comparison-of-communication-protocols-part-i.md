@@ -14,7 +14,7 @@ publishedAt: '2024-06-05T09:20:51.000Z'
 
 ## **Introduction**
 
-In the world of the Industrial Internet of Things (IIoT), choosing the right communication protocol is crucial.
+In the world of the Industrial Internet of Things (IIoT), choosing the right communication protocol is crucial, especially when data from dozens of machines has to reach a manufacturing execution system reliably.
 
 Two popular protocols are **MQTT and Sparkplug B**. Both have their unique features and applications. In this article, we will discuss these protocols, their origins, operation, quality of service, message retention, and the differences between them. Additionally, we will present the application of Sparkplug B in the Omnimes system by Multiprojekt.
 
@@ -95,7 +95,7 @@ Sparkplug B is a protocol based on MQTT, developed by **Arlen Nipper (founder of
 
 ## **Application of Sparkplug B in the Omnimes System by Multiprojekt**
 
-The implementation of Sparkplug B in the Omnimes system has brought several benefits:
+The implementation of Sparkplug B in the Omnimes [MES system](/en/mes-system) has brought several benefits:
 
 - Creation of a configuration wizard
 - Simplified connection setup

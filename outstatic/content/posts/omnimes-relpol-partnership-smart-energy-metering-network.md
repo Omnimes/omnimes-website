@@ -28,7 +28,7 @@ Critically, these are **meters from a Polish manufacturer, stocked in Poland, wi
 
 ## Why the OmniMES partnership
 
-OmniMES is an MES-class system developed by Multiprojekt Automatyka over the past several years — with an **OmniEnergy** module dedicated to [energy management](/en/blog/new-omnimes-energy-module-intelligent-energy-management-in-compliance-with-iso-50001) under ISO 50001. The system ingests measurements from a communication gateway (typically over MQTT or Sparkplug B), stores them in a PostgreSQL time-series database with the TimescaleDB extension, builds energy performance indicators (EnPI), defines baselines (EnB), significant energy uses (SEU) and generates evidence for auditor reviews.
+OmniMES is a [manufacturing execution system (MES)](/en/mes-system) developed by Multiprojekt Automatyka over the past several years — with an **OmniEnergy** module dedicated to [energy management](/en/blog/new-omnimes-energy-module-intelligent-energy-management-in-compliance-with-iso-50001) under ISO 50001. The system ingests measurements from a communication gateway (typically over MQTT or Sparkplug B), stores them in a PostgreSQL time-series database with the TimescaleDB extension, builds energy performance indicators (EnPI), defines baselines (EnB), significant energy uses (SEU) and generates evidence for auditor reviews.
 
 The recurring pain point for mid-sized Polish factories: **metering hardware comes from one vendor, the software to operate it from another, and the communication gateway from yet another**. Configuring that setup usually takes an integrator two or three weeks, and every meter firmware update can break the register mapping. The Multiprojekt and Relpol partnership removes that architectural debt: RMM meters and OmniMES have a jointly tested configuration, and new meter firmware releases are validated on the software side before publication.
 
@@ -65,7 +65,7 @@ The Multiprojekt and Relpol partnership was formed so that mid-sized Polish fact
 
 ## Interested
 
-- **OmniMES with OmniEnergy demo** — [live demo of the production system](https://www.omnimes.com/en/demo) to try online
-- **Sales contact** — [contact form](/contact) or directly through [Multiprojekt Automatyka](https://multiprojekt.pl)
+- **OmniMES with OmniEnergy demo** — [live demo of the production system](/en/demo) to try online
+- **Sales contact** — [contact form](/en/contact) or directly through [Multiprojekt Automatyka](https://multiprojekt.pl)
 - **More about Relpol RMM** — [Relpol meters offering](https://relpol.com.pl)
 - **OmniMES changelog** — [all releases and roadmap](/en/changelog)

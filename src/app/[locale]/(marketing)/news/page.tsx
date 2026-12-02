@@ -6,7 +6,12 @@ import { load } from "outstatic/server"
 
 import { genPageMetadata } from "@/app/seo"
 
-export const revalidate = 3600
+// BO-1589: /pl/aktualnosci i /pl/realizacje (przepisywane przez next-intl na /pl/news i
+// /pl/implementation) dawały na Vercelu 500 przy renderze na żądanie (ISR + odczyt treści
+// Outstatic w czasie działania). Treść zmienia się tylko commitem, a commit = nowe wdrożenie,
+// więc lista jest w pełni statyczna.
+export const dynamic = "force-static"
+export const revalidate = false
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params

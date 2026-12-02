@@ -16,7 +16,7 @@ publishedAt: '2026-08-31T08:00:00.000Z'
 
 On 18 February 2027 the EU's first mandatory digital product passport takes effect. From then on, every LMT battery, industrial battery above 2 kWh and electric vehicle battery placed on the market or put into service must have an electronic record — the battery passport (Article 77(1) of [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj)). That is five and a half months away.
 
-The date is fixed, but several Commission acts are not ready yet. Below: what is mandatory from February, what is not filled in yet, what the pilots have shown and what your [MES](/en/mes-system) needs to deliver.
+The date is fixed, but several Commission acts are not ready yet. Below: what is mandatory from February, what is not filled in yet, what the pilots have shown and what your [manufacturing execution system (MES)](/en/mes-system) needs to deliver.
 
 ## Who is in scope from 18 February 2027
 

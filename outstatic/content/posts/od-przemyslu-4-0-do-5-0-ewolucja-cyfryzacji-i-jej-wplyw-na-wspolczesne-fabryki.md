@@ -92,4 +92,4 @@ Dla biznesu różnica jest zasadnicza: z „fabryki kosztów” przechodzimy do 
 
 Firmy, które chcą realnie wdrożyć koncepcje Przemysłu 4.0 i 5.0, potrzebują systemów, które nie tylko gromadzą dane, ale również wspierają człowieka w podejmowaniu decyzji i zapewniają pełną integrację procesów.
 
-Jednym z takich rozwiązań jest **OmniMES** – autorski system klasy MES, który łączy cyfryzację produkcji z nowoczesnymi trendami Przemysłu 5.0. Więcej informacji znajdziesz na stronie: [www.omnimes.com](https://www.omnimes.com)
+Jednym z takich rozwiązań jest **OmniMES** – autorski system klasy MES, który łączy cyfryzację produkcji z nowoczesnymi trendami Przemysłu 5.0. Więcej informacji znajdziesz na stronie: [www.omnimes.com](/pl)

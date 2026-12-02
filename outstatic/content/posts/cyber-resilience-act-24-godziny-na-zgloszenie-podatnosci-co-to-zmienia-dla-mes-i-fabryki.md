@@ -14,7 +14,7 @@ publishedAt: '2026-10-05T08:00:00.000Z'
 
 Scenariusz przykładowy: piątek, 17:40. Integrator u klienta zgłasza, że na serwerze MES pojawiło się konto administratora, którego nikt nie zakładał. Po godzinie analizy wiadomo, że ktoś wykorzystał lukę w bibliotece obsługującej logowanie. Jeszcze w sierpniu to, czy i komu dostawca oprogramowania zgłosi takie zdarzenie, zależało głównie od umowy i dobrej woli. Od 11 września 2026 dostawca ma zegar: 24 godziny na wczesne ostrzeżenie do CSIRT i ENISA.
 
-To pierwszy obowiązek z Aktu o cyberodporności (rozporządzenie UE 2024/2847, Cyber Resilience Act, CRA), który działa przed pełnym stosowaniem przepisów w grudniu 2027. Dotyczy każdego producenta oprogramowania udostępnianego na rynku UE, także dostawców MES, i obejmuje wersje zainstalowane u klientów wiele lat temu. Poniżej: co, komu i w jakim czasie trzeba zgłosić oraz co z tego wynika dla zakładu.
+To pierwszy obowiązek z Aktu o cyberodporności (rozporządzenie UE 2024/2847, Cyber Resilience Act, CRA), który działa przed pełnym stosowaniem przepisów w grudniu 2027. Dotyczy każdego producenta oprogramowania udostępnianego na rynku UE, także dostawców [systemów MES](/pl/system-mes), i obejmuje wersje zainstalowane u klientów wiele lat temu. Poniżej: co, komu i w jakim czasie trzeba zgłosić oraz co z tego wynika dla zakładu.
 
 ## Kalendarz CRA
 

@@ -46,7 +46,7 @@ A global shortage of HBM (high-bandwidth memory) has caused prices to more than 
 
 ## Autonomous Production Planning
 
-IDC predicts that by 2026, over 40% of manufacturers with production planning systems will upgrade them with AI-based capabilities and begin incorporating autonomous processes. Agentic AI can make integrated decisions optimizing demand forecasting, inventory management, and equipment utilization, dynamically adjusting production plans in real time.
+IDC predicts that by 2026, over 40% of manufacturers with production planning systems will upgrade them with AI-based capabilities and begin incorporating autonomous processes. Agentic AI can make integrated decisions optimizing demand forecasting, inventory management, and equipment utilization, dynamically adjusting production plans in real time. For that to work, the agent needs live data from the shop floor, which in most plants comes from the [MES system](/en/mes-system) that tracks orders, machine states and output.
 
 ## Digital Twins and Simulation
 

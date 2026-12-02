@@ -46,7 +46,7 @@ publishedAt: '2024-07-15T09:49:23.000Z'
 ---
 ### **Wstęp**
 
-[System MES](/pl/system-mes) (Manufacturing Execution System) gromadzi dane o stanie maszyn i procesów produkcyjnych, które mogą obejmować cztery podstawowe stany:
+[System MES](/pl/system-mes) (Manufacturing Execution System, czyli system realizacji produkcji) gromadzi dane o stanie maszyn i procesów produkcyjnych, które mogą obejmować cztery podstawowe stany:
 
 1. **Produkcja** (1) – maszyna pracuje prawidłowo.
 2. **Awaria** (2) – maszyna jest uszkodzona.

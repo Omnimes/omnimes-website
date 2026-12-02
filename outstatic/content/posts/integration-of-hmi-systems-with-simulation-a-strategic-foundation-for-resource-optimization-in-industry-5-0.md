@@ -84,7 +84,7 @@ Effective integration requires a hierarchical computational model:
 
 #### Implementation Process
 
-- **Phase 1: Data Collection** – HMI delivers real-time data, integrated with [MES](/en/mes-system), ERP, and SCADA.
+- **Phase 1: Data Collection** – HMI delivers real-time data, integrated with the [manufacturing execution system (MES)](/en/mes-system), ERP, and SCADA.
 
 - **Phase 2: Modeling** – Building simulation models and digital twins of production processes.
 

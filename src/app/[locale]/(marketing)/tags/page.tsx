@@ -1,11 +1,11 @@
 import { getLocalePrimaryDialects } from "@/data/locales"
-import { slug } from "github-slugger"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { getDocuments } from "outstatic/server"
 
 import { CustomLink } from "@/components/Link"
 import Tag from "@/components/Tag"
 import { genPageMetadata } from "@/app/seo"
+import { tagSlug } from "@/lib/tagSlug"
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
@@ -72,7 +72,7 @@ export default async function TagsPage({ params }: { params: Promise<{ locale: s
             <div key={tag.value} className="my-2 mr-5">
               <Tag text={tag.label} />
               <CustomLink
-                href={`/tags/${slug(tag.label)}`}
+                href={`/tags/${tagSlug(tag.label)}`}
                 className="-ml-2 text-sm font-semibold uppercase text-gray-600 dark:text-gray-300"
                 aria-label={`View posts tagged ${tag.label}`}
               >
