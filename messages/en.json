@@ -1,8 +1,8 @@
 {
   "Metadata": {
-    "title": "OmniMES – MES software: machine monitoring, OEE, energy",
-    "description": "MES with an energy module: live OEE and downtime, orders from ERP, maintenance, batch traceability, kWh per piece and an AI assistant. In the cloud or on your server.",
-    "keywords": "MES software, MES system, manufacturing execution system, production management system, OmniMES, machine monitoring, OEE, ISO 22400, machine downtime, micro-stops, ERP integration, production scheduling, maintenance, MTBF, MTTR, batch traceability, batch genealogy, product recall, kWh per piece, energy management, ISO 50001, ISO 50006, carbon footprint, ESRS, AI assistant, MCP, Industry 4.0, digital manufacturing",
+    "title": "OmniMES – machine monitoring, OEE and energy in production",
+    "description": "OmniMES shows live machine states, OEE and downtime, runs orders from ERP, maintenance and batch traceability, calculates kWh per piece and lets your AI assistant answer questions. In the cloud or on your server.",
+    "keywords": "OmniMES, machine monitoring, OEE, ISO 22400, machine downtime, micro-stops, ERP integration, production scheduling, maintenance, MTBF, MTTR, batch traceability, batch genealogy, product recall, kWh per piece, energy management, ISO 50001, ISO 50006, carbon footprint, ESRS, AI assistant, MCP, Industry 4.0, digital manufacturing",
     "postNotFound": "Post Not Found",
     "blog_title": "Blog – MES and Industry 4.0 in practice | OmniMES",
     "blog_desc": "Discover the world of OmniMES and Industry 4.0 on our blog! Explore innovative content, learn the secrets of production efficiency and modern technologies.",
@@ -754,10 +754,10 @@
   "HeroSection": {
     "SubTitle3": "See how Omnicloud works",
     "playAria": "Play Omnicloud platform presentation video",
-    "heroKicker": "OmniMES – MES system for production management",
+    "heroKicker": "OmniMES – machine monitoring, OEE and energy in production",
     "heroTitle": "See what stops your production",
     "heroTitleHighlight": "and how much energy each unit uses",
-    "heroSubtitle": "OmniMES is a manufacturing execution system (MES) that collects data directly from machines and energy meters, and your AI assistant can answer questions about the results.",
+    "heroSubtitle": "OmniMES is an <mes>MES system</mes> that collects data directly from machines and energy meters, and your AI assistant can answer questions about the results.",
     "heroFeature1": "Machine status, downtime and OEE live",
     "heroFeature2": "kWh per unit and energy cost broken down by machine state",
     "heroFeature3": "In the cloud in 5–10 minutes, or on your own server",

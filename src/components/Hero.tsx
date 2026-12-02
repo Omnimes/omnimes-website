@@ -96,7 +96,8 @@ export const Hero = () => {
         {/* PRAWA STRONA – TEKST. BO-1557: na telefonie tekst i przyciski przed animacją */}
         <div className="order-first text-left sm:order-none">
           <h1 className="text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl">
-            {/* BO-1553: fraza „system MES” w nagłówku H1 strony głównej */}
+            {/* BO-1563 (decyzja Martina 2.12): H1 strony głównej pod markę — monitoring maszyn, OEE, energia.
+                Na frazę „system MES” celuje tylko /system-mes; tu jest do niej link w podtytule. */}
             <span className="mb-3 block text-sm font-semibold uppercase tracking-widest text-[#c4a7ff] md:text-base">
               {t("heroKicker")}
             </span>{" "}
@@ -106,7 +107,18 @@ export const Hero = () => {
             </span>
           </h1>
 
-          <p className="mt-6 text-xl leading-8 text-gray-200">{t("heroSubtitle")}</p>
+          <p className="mt-6 text-xl leading-8 text-gray-200">
+            {t.rich("heroSubtitle", {
+              mes: (chunks) => (
+                <Link
+                  href="/system-mes"
+                  className="font-semibold text-white underline decoration-[#c4a7ff] underline-offset-4 hover:text-[#c4a7ff]"
+                >
+                  {chunks}
+                </Link>
+              ),
+            })}
+          </p>
 
           {/* BO-1557: na telefonie przyciski pod tekstem (pierwszy ekran), na komputerze pod grafiką */}
           <div className="sm:hidden">{cta("flex-col")}</div>
