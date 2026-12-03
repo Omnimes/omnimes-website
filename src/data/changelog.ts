@@ -28,6 +28,283 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.4.0",
+      name: "OmniMES 5.4",
+      date: "2026-12-03",
+      entries: [
+        {
+          category: "added",
+          scope: "Menu boczne: zwijane moduły",
+          body: "Kliknięcie nagłówka modułu (np. Analiza, Produkcja, OmniEnergy) zwija albo rozwija jego ekrany, a strzałka po prawej pokazuje stan. Kliknięcie zwiniętego modułu rozwija tylko jego i zwija pozostałe, więc w długim menu od razu widać to, nad czym pracujesz; przyciski „Rozwiń wszystkie” i „Zwiń wszystkie” zmieniają wszystkie moduły naraz. Moduł z otwartym ekranem rozwija się sam, po odświeżeniu strony menu jest znów w całości rozwinięte, a Studio aplikacji nie ma już znacznika [Beta].",
+        },
+        {
+          category: "added",
+          scope: "Zdarzenia maszyn: zakładka „Wartości sygnałów”",
+          body: "Nowa diagnostyka sygnałów stanu w wyglądzie osi zdarzeń: odcinki kolejnych wartości w kolorze przypisanego statusu, liczniki wartości ze statusem i bez statusu, wykres z podpisami sygnałów i legendą oraz okres „Do: teraz”. Wartości bez statusu dodasz od razu przyciskiem „Dodaj status” (lista profili stanu maszyny i parku), a dane wczytują się szybko także dla wielu maszyn. Zakładka jest dostępna dla kont z prawem zapisu w Konfiguratorze statusów.",
+        },
+        {
+          category: "added",
+          scope: "Słowniki produkcji: pole „Dotyczy”",
+          body: "Przyczynom pauz i kodom wad przypiszesz parki, linie albo maszyny. Panel operatora w oknach „Pauza” i „Melduj ilość” pokazuje wtedy tylko pozycje dla danego stanowiska, więc operator nie przewija kodów z innych wydziałów. Pozycje bez zakresu obowiązują w całym zakładzie, jak dotąd.",
+        },
+        {
+          category: "added",
+          scope: "Utrzymanie ruchu: „Maszyna sprawna od”",
+          body: "W oknie zakończenia zlecenia i zamknięcia zgłoszenia system podpowiada chwilę, od której maszyna znów pracuje według sygnału stanu; przycisk „Użyj” wpisuje ją do pola.",
+        },
+        {
+          category: "added",
+          scope: "Użytkownicy: konta bez adresu e-mail",
+          body: "E-mail i telefon są opcjonalne. Konto bez adresu loguje się loginem, kodem RFID albo PIN-em — wygodne dla operatorów hali; nie dostaje wtedy konta w Redashu, powiadomień e-mail ani resetu hasła e-mailem, a alarmy pokazują, którym odbiorcom nie wysłano wiadomości.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy: wybór parku w Panelu głównym",
+          body: "Przy kilku parkach pole „Park (zakład)” przełącza raport ZWE i trend WEE na wybrany zakład, a wybór zostaje zapamiętany. Rozkład zużycia po wyborze parku pokazuje drzewo od tego parku i domyślnie zaczyna od podstawowego zużycia energii elektrycznej.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy → Punkty pomiarowe: punkty ręczne i wykluczenia",
+          body: "Punkt dodany albo zmieniony ręcznie jest trwały (znacznik „Ręczny”) — synchronizacja go nie usuwa. Usunięty punkt nie wraca po odświeżeniu ani zapisie maszyny, a lista „Wykluczone” pozwala go przywrócić. „Odśwież punkty” najpierw pokazuje podgląd: co zostanie dodane i co usunięte.",
+        },
+        {
+          category: "added",
+          scope: "Kopie zapasowe: alarm o nieudanej albo zaległej kopii na każdej instalacji",
+          body: "Reguła alarmu „Kopia zapasowa nieudana albo zaległa” powstaje sama przy instalacji i aktualizacji, więc administrator dowie się o problemie z kopią bez ręcznej konfiguracji. `omnimes status` ostrzega, gdy takiej aktywnej reguły brakuje.",
+        },
+        {
+          category: "added",
+          scope: "Narzędzie omnimes: HTTPS jednym poleceniem",
+          body: "`omnimes https wlacz` i `omnimes https wylacz` włączają albo wyłączają wbudowane proxy z certyfikatem. Polecenie najpierw pokazuje plan zmian, a przed zapisem robi kopię pliku `.env`.",
+        },
+        {
+          category: "added",
+          scope: "Narzędzie omnimes: aktualizacja z pobranej paczki",
+          body: "`omnimes update --paczka <katalog>` aktualizuje instalację z rozpakowanej paczki, np. na serwerze bez dostępu do internetu. Narzędzie sprawdza sumy kontrolne, odmawia instalacji starszej paczki, nie rusza `.env`, kopii ani klucza licencji, a zastępowane pliki zachowuje i przywraca przy wycofaniu.",
+        },
+        {
+          category: "added",
+          scope: "Asystent AI (MCP): oznaczenia narzędzi odczytu i zapisu",
+          body: "Każde ze 101 narzędzi MCP ma oznaczenie: tylko odczyt, dopisanie albo zmiana lub usunięcie danych. Claude Desktop odróżnia dzięki temu narzędzia, które tylko czytają, od tych, które zmieniają dane, i może prosić o zgodę tylko przy zapisie.",
+        },
+        {
+          category: "changed",
+          scope: "Pulpity i Panel główny: Redash w trybie ciemnym",
+          body: "Pulpit Redasha w Panelu głównym i w Pulpitach przyjmuje motyw i język OmniMES, a czas odświeżenia jest po polsku („14 minut temu”). Na liście pulpitów jest przycisk „Ustaw jako panel główny”, „Edytuj w Redash” otwiera pulpit albo zapytanie od razu zalogowane, a wybór pulpitu bez publicznego linku kończy się komunikatem, jak go udostępnić, zamiast pustego panelu.",
+        },
+        {
+          category: "changed",
+          scope: "Pulpity → Zapytania: pewniejsze tworzenie wykresów",
+          body: "Przycisk „Zapisz i sprawdź” jasno mówi, że test zapisuje zapytanie. Propozycja wykresu od asystenta AI jest sprawdzana przed „Wykonaj” (kolumny z wyniku, osobne kolumny na osiach), „Podpowiedz SQL” zna rodzaj danych zapytania (zdarzenia czy pomiary), a pole odświeżania ma pozycję „Nigdy”.",
+        },
+        {
+          category: "changed",
+          scope: "Studio aplikacji: aplikacje na pełną szerokość",
+          body: "Aplikacje Studia wypełniają całą szerokość ekranu i leżą na karcie w kolorach motywu — jasnego albo ciemnego. Asystent AI szybciej pobiera przewodnik Studia (w częściach, bez przekraczania limitu odpowiedzi), przy błędnej nazwie narzędzia dostaje podpowiedź właściwej, a Dziennik zdarzeń oznacza zmiany źródłem „Asystent AI (MCP)”.",
+        },
+        {
+          category: "changed",
+          scope: "Monitoring: czytelniejsze kafelki",
+          body: "Kolor napisu i ikony stanu dopasowuje się do jasności tła, gdy kolor z profilu byłby prawie niewidoczny, a wartości widżetów są czytelne w trybie ciemnym. Kafelek pokazuje „Stan od” zamiast „Ostatnio widziany”, domyślne sortowanie to „Własna” (ta sama kolejność linii dla wszystkich kont), a panel Wygląd ma przyklejony, zwijany podgląd kafelka i od razu pobiera dane widżetów po zapisie. Pusty próg we własnym wyglądzie oznacza brak progu.",
+        },
+        {
+          category: "changed",
+          scope: "Konfigurator statusów: trafniejsze wykrywanie sygnałów",
+          body: "Automatyczne wykrywanie traktuje liczbę całkowitą o nazwie licznika jako pomiar, a sygnał z wieloma różnymi wartościami w nasłuchu scala w jeden wiersz pomiaru. W podglądzie sygnałów jest przycisk „Usuń zaznaczone z listy”, a import CSV ma czytelne pole wyboru parku maszynowego.",
+        },
+        {
+          category: "changed",
+          scope: "Planogram: edytor dopasowany do okna",
+          body: "Edytor od razu pokazuje cały plan bez przewijania, ma przycisk „Dopasuj do okna” i przycisk bieżącej skali (kliknięcie = 100%), a Ctrl + kółko powiększa wokół kursora. Kropki do łączenia są poza kaflem i nie zasłaniają nazwy, strzałki idą w kolejności kafelków z Monitoringu, podstatusy nie zasłaniają sąsiednich kafli, a komunikaty i legenda są widoczne także w trybie pełnoekranowym.",
+        },
+        {
+          category: "changed",
+          scope: "Hala 3D: więcej informacji o maszynie",
+          body: "Zamiast „brak danych” hala podaje przyczynę braku OEE i dostępność. „Od” oznacza początek bieżącego stanu, ostrzeżenie o zbyt niskiej wartości pomiaru nie pojawia się w postoju (np. prąd 0 A), a akcje hali mieszczą się w jednym wierszu ikon z podpowiedziami.",
+        },
+        {
+          category: "changed",
+          scope: "Czas pracy i OEE: filtr parku i czytelne wyniki",
+          body: "OEE powyżej 100% ma osobny poziom „powyżej 100% — sprawdź dane” z podpowiedzią o możliwej przyczynie, zamiast zielonego „dobry”. Ekran OEE ma filtr parku, linie o tej samej nazwie pokazują nazwę parku, a zakładka OEE pamięta zakres, linię i zasób jak Czas pracy. Pareto podaje nazwy rodzajów straty, a trend dzienny nie ma nachodzących podpisów.",
+        },
+        {
+          category: "changed",
+          scope: "Uprawnienia dostępu i Dziennik zdarzeń",
+          body: "Macierz uprawnień pokazuje te same ekrany co menu boczne, a nowy wiersz „Aplikacje Studia” mówi, ile aplikacji widzi każda grupa. Wpisy nadania i odebrania uprawnienia w Dzienniku zdarzeń podają ekran, grupę i poziom dostępu zamiast numerów, a eksport CSV Dziennika ma czas w formacie RRRR-MM-DD GG:MM:SS.",
+        },
+        {
+          category: "changed",
+          scope: "Planowanie produkcji: harmonogram i porównanie planów",
+          body: "„Operacje bez planu” są sortowane według priorytetu i terminu, więc lista pokazuje najpilniejsze, a upuszczenie przeciąganej operacji nie otwiera panelu szczegółów. Porównanie planów ma wiersz „Zlecenia po terminie lub bez pełnego planu”, a Kalendarz zasobów pokazuje podsumowanie zakresu wyjątku przed zapisem.",
+        },
+        {
+          category: "changed",
+          scope: "Kartoteka wyrobów, marszruty i Panel operatora",
+          body: "Granice procesu pokazują, czy obowiązuje wartość własna wyrobu, czy z marszruty, z przyciskami „Ustaw własne” i „Przywróć granice marszruty”; marszruta ma przełącznik zużycia materiałów z BOM na etapie. Treść instrukcji stanowiskowych obsługuje listy i tabele parametrów, a „Rozpocznij” w Panelu operatora rozpoczyna sesję pracy operatora zalogowanego kodem.",
+        },
+        {
+          category: "changed",
+          scope: "Integracja ERP: zwolnienie zlecenia i status meldunków",
+          body: "Zwolnienie zlecenia przez planistę albo przez API wysyła do ERP meldunek o zmianie statusu. Meldunki bez webhooka mają w Kolejce meldunków status „do pobrania przez ERP (API)” zamiast „pominięty”.",
+        },
+        {
+          category: "changed",
+          scope: "Sterowanie maszynami: typ danych i wartości",
+          body: "„Wypełnij z sygnału maszyny” ustawia też typ danych z sygnału. Odczyty są zaokrąglone do 3 miejsc z pełną wartością w podpowiedzi, liczby (także tolerancja) mają format języka interfejsu, a przy wyłączonym koncie albo braku reguł plakietka mówi o tym wprost.",
+        },
+        {
+          category: "changed",
+          scope: "Asystent AI: czytelne propozycje zmian",
+          body: "Propozycje w skrzynce „Do zatwierdzenia” mają opis z nazwą obiektu, ekranem OmniMES i etykietami pól zamiast zapisu technicznego, a skrzynka pokazuje liczbę oczekujących. Brak środków na koncie dostawcy AI ma własny komunikat, poziom „Zaawansowany” jest zaleceniem, a nie brakującą konfiguracją, a instrukcja połączenia podaje obecną ścieżkę instalacji rozszerzenia w Claude Desktop. Zużycie energii maszyn asystent liczy jedną drogą, więc to samo pytanie daje ten sam wynik.",
+        },
+        {
+          category: "changed",
+          scope: "Alarmy: odbiorcy, nazwy i e-mail",
+          body: "Reguła bez odbiorców ma ostrzeżenie, nazwa nowej reguły podąża za wybranym typem, a dni wyciszenia są pokazane skrótem (Pn–Pt). Alarmy energii mają w tytule i temacie e-maila „Odchylenie WEE” i „CUSUM WEE”, a e-mail alarmu ma przycisk „Otwórz w OmniMES”.",
+        },
+        {
+          category: "changed",
+          scope: "Raporty: okresy, pliki i e-mail",
+          body: "Okres „do teraz” kończy się w chwili wygenerowania raportu, a „Zaplanuj cyklicznie” pokazuje, jak zmieni się okres (np. Dziś → Poprzedni dzień). Pobrany PDF i CSV mają nazwę raportu i lokalizacji, e-mail raportu ma liczby jak w PDF i wiersz Razem, a Enter nie zapisuje przypadkiem harmonogramu.",
+        },
+        {
+          category: "changed",
+          scope: "Utrzymanie ruchu: czas awarii zgodny z sygnałem",
+          body: "MTBF i MTTR ze zgłoszeń nie liczą jako awarii czasu, w którym sygnał stanu pokazuje pracę maszyny; ekran dopisuje „bez … h pracy wg sygnału”, a raport ma kolumnę z tym czasem. Przeglądy mają interwał „co 2 tygodnie”, a motogodziny i pola historii są czytelniejsze.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: raporty ZWE, migawki i odczyty",
+          body: "Lista ZWE pokazuje TOP N z kolumnami Udział i Skumulowane, raport ZWE ma czytelne daty, nazwy wszystkich linii i porównanie okresów z godzinami. Migawki WEE mają klikaną legendę i jednostkę z definicji wskaźnika, migawka EnLB obejmuje całą ostatnią dobę, a odczyt ręczny jest sprawdzany już w trakcie pisania.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: Nośniki i emisje, audyty i harmonogram automatyzacji",
+          body: "Raporty nośników i audytu pokazują uwagę o parkach bez licznika głównego (pokrycie „niepełne”) i o licznikach zmienionych po zamknięciu miesięcy, z przeliczeniem od nowa po potwierdzeniu. Audyty porównują wynik z linią bazową jako „oczekiwane X, różnica ±Y”, a e-mail harmonogramu automatyzacji ma w temacie typ raportu i okres danych.",
+        },
+        {
+          category: "changed",
+          scope: "Stan systemu i Kopia zapasowa",
+          body: "Stan systemu pokazuje dyski pod nazwami miejsc (jeden pasek na ten sam dysk) i ostatni błąd zadania z doby. Ekran Kopia zapasowa nazywa się zgodnie z zawartością („Eksport konfiguracji”), opisuje zakres eksportu i odsyła do pełnej kopii baz.",
+        },
+        {
+          category: "changed",
+          scope: "Instalacja i aktualizacja: czytelniejsze narzędzie omnimes",
+          body: "`omnimes status` mówi wprost o kontenerach utworzonych, ale nieuruchomionych, `omnimes rollback` pokazuje plan raz i podaje czas faktycznej kopii baz, a preflight nie zgłasza już portów brokera 8083–8084 jako zajętych. Po aktualizacji i wycofaniu baza i usługa kopii działają z bieżącym `.env`, a `omnimes backup --lista` pokazuje czytelne podsumowanie. Aktualizacja do 5.4 zawiera migracje bazy (kopia baz i krótkie zatrzymanie API) i przebudowuje obraz Redasha.",
+        },
+        {
+          category: "changed",
+          scope: "Nowa instalacja: uporządkowane dane startowe",
+          body: "Czysta baza z paczki ma poprawne jednostki (np. °C, szt.) bez powtórzeń, bez testowych aliasów i parametrów, a profil „Postój planowany” ma czytelne niebieskie tło z ikoną pauzy. Dotyczy nowych instalacji.",
+        },
+        {
+          category: "fixed",
+          scope: "OEE: wydajność zmiany bez zawyżeń z meldunków",
+          body: "Ilość z meldunku jest przypisywana do zmian proporcjonalnie do pracy partii, a nie do chwili meldunku. Wcześniej koniec partii zaczętej na poprzedniej zmianie dawał wydajność zmiany nawet 117–150%. Po aktualizacji system sam przelicza w tle dotknięte doby, a Przegląd pokazuje te same liczby co zakładki Zmiany i Wyroby.",
+        },
+        {
+          category: "fixed",
+          scope: "Zlecenia: bez podwójnych partii i przerwanych przeliczeń",
+          body: "Zwolnienie zlecenia w trakcie przeliczania prognozy nie cofa go już do szkicu, więc nie powstają podwójne partie. Usunięcie zlecenia w trakcie przeliczania nie zatrzymuje prognozy pozostałych zleceń, a integracja ERP nie wysyła „Opóźnienie zlecenia” co ok. 10 minut dla zlecenia bez postępu.",
+        },
+        {
+          category: "fixed",
+          scope: "Analiza → Błędy, Awarie, Postoje: prawidłowe liczby",
+          body: "Analizy zdarzeń liczą tylko wartości statusów, a nie wszystkie wartości sygnału, więc liczby nie są już zawyżone. „Powtórzeń” w oknie Podsumowanie zgadza się ze słupkiem, a korekta przyczyny przestoju nie obejmuje sąsiedniego przestoju stykającego się na granicy.",
+        },
+        {
+          category: "fixed",
+          scope: "Struktura: „Widoczność na monitoringu” działa zgodnie z nazwą",
+          body: "Zaznaczone pole oznacza teraz maszynę widoczną na Monitoringu — wcześniej działało odwrotnie. Formularz dodawania maszyny ma to pole, domyślnie zaznaczone.",
+        },
+        {
+          category: "fixed",
+          scope: "Sterowanie maszynami: zatwierdzający widzi wartość z listy",
+          body: "Lista „Do zatwierdzenia”, okno zatwierdzenia i Historia pokazują etykietę wybranej wartości z listy (np. „P2 – …”), a nie sam kod.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: punkty energii i liczniki",
+          body: "Przeniesienie maszyny na inną linię nie tworzy zdublowanego punktu energii, a „Odśwież punkty” radzi sobie z duplikatami. Licznik wirtualny bez nadrzędnego nie podwaja zużycia w Nośnikach i emisjach, a brak odczytów licznika daje ostrzeżenie zamiast cichego zera w rachunkach i raportach.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: usuwanie po potwierdzeniu i dokumenty audytu",
+          body: "Usunięcie konfiguracji ZWE, źródła pomiarów, punktu pomiarowego albo pozycji Rejestru ZWE wymaga potwierdzenia w oknie z nazwą i skutkami — konfiguracja ZWE podaje liczbę raportów, które zostaną usunięte. Dokument dodany w kreatorze audytu zapisuje się (wcześniej błąd 400).",
+        },
+        {
+          category: "fixed",
+          scope: "Kopie zapasowe: ręczna kopia nie usuwa nocnej, import po potwierdzeniu",
+          body: "Ręczne `omnimes backup` nie usuwa wcześniejszej kopii z tego samego dnia — każdy zestaw z ostatnich 48 godzin zostaje, także na serwerze zdalnym. „Import” z listy eksportów konfiguracji otwiera okno z datą i zakresem zmian, a konfiguracja zmienia się dopiero po „Zastąp konfigurację”.",
+        },
+        {
+          category: "fixed",
+          scope: "Instalacja: logowanie z innego komputera",
+          body: "Nowa instalacja proponuje wykryty adres IP serwera zamiast localhost i ustawia z niego adresy podglądu na żywo i Redasha, a preflight ostrzega o adresie localhost. Logowanie odróżnia brak połączenia z API i odrzucony adres od złego hasła.",
+        },
+        {
+          category: "fixed",
+          scope: "Instalacja: kontener MCP bez ciągłych restartów",
+          body: "Na świeżej instalacji bez skonfigurowanego asystenta AI kontener mcp nie restartuje się już co ok. 1,5 minuty.",
+        },
+        {
+          category: "fixed",
+          scope: "Aktualizacja ze starszych wersji 4.x",
+          body: "Aktualizacja z brokerem EMQX 4.4 do wersji 5.x nie jest już wycofywana przez błędne sprawdzenie brokera, przy jednym scalonym workerze Redasha ani przez chwilowy błąd Redasha zaraz po starcie. Ponowna próba po wycofaniu startuje od czystego stanu brokera, a po wycofaniu stream sam wznawia zapis telemetrii.",
+        },
+        {
+          category: "fixed",
+          scope: "Studio „Analiza SPC i zdolności procesu”: filtr parku",
+          body: "Ranking zdolności procesu nie miesza cech z różnych parków; pole „Park” zawęża wyniki do wybranego zakładu i zapamiętuje wybór.",
+        },
+        {
+          category: "fixed",
+          scope: "Asystent AI (MCP): poprawne dane w odpowiedziach",
+          body: "Podsumowanie odczytów za okres bierze prawdziwy pierwszy odczyt (wcześniej przy dużej liczbie odczytów pochodził z końca okresu), a pobranie aplikacji Studia oddaje asystentowi jej kod.",
+        },
+        {
+          category: "fixed",
+          scope: "Pola dat, teksty i tryb ciemny",
+          body: "Data wpisana z klawiatury nie jest przeformatowywana w trakcie pisania, a pola okresu mieszczą cały zakres. Poprawiono wiele tekstów i tłumaczeń (literówki, polska odmiana, nazwy pól, numery w komunikatach), czytelność statystyk i wykresów w trybie ciemnym oraz drobne układy ekranów, m.in. w Kartotece wyrobów, Historii ruchów materiału, Instrukcjach stanowiskowych i Zdarzeniach maszyn.",
+        },
+        {
+          category: "security",
+          scope: "Ustawienia: sekrety tylko dla administratora",
+          body: "Token MCP, hasło poczty, hasło streamu i klucz Redasha asystenta nie są zwracane w żadnym trybie uprawnień, a login i hasło brokera widzi tylko administrator. Podgląd na żywo dla pozostałych kont używa osobnego konta brokera tylko do odczytu.",
+        },
+        {
+          category: "security",
+          scope: "Dane innych kont niedostępne",
+          body: "Zapytanie o listę ekranów i profil konta zwraca dane zalogowanego konta; dane innego konta tylko z odpowiednim uprawnieniem administracyjnym. Wcześniej każdy zalogowany mógł pobrać listę ekranów grupy albo profil (e-mail, telefon, kod RFID) dowolnego konta.",
+        },
+        {
+          category: "security",
+          scope: "Strona startowa według uprawnień",
+          body: "Konto bez dostępu do Panelu głównego trafia po zalogowaniu na pierwszy dostępny ekran, a nie na Panel z danymi, których nie powinno widzieć; konto bez ekranów widzi stronę „Brak przypisanych ekranów”.",
+        },
+        {
+          category: "security",
+          scope: "Pulpity → Zapytania: zamaskowany klucz dostępu",
+          body: "Klucz dostępu do danych OmniMES w treści zapytania Redasha jest zamaskowany; pełny klucz skopiujesz osobnym przyciskiem „Kopiuj klucz”.",
+        },
+        {
+          category: "security",
+          scope: "Użytkownicy: zmiana hasła przy pierwszym logowaniu",
+          body: "W oknie „Dodaj” przełącznik „Wymagaj zmiany hasła przy pierwszym logowaniu” jest domyślnie włączony, więc hasło nadane przez administratora służy tylko do pierwszego wejścia.",
+        },
+        {
+          category: "security",
+          scope: "OmniEnergy: komunikaty bez szczegółów serwera",
+          body: "Historia i „Uruchom teraz” w harmonogramie automatyzacji pokazują zrozumiały komunikat zamiast śladu stosu ze ścieżkami serwera; szczegóły trafiają tylko do logu.",
+        },
+        {
+          category: "security",
+          scope: "Instalacja: chroniony plik .env",
+          body: "Nowa instalacja na Linuksie ustawia plikom `.env` OmniMES i Redasha prawa dostępu tylko dla właściciela (600).",
+        },
+      ],
+    },
+    {
       version: "5.3.2",
       date: "2026-11-29",
       entries: [
@@ -1351,6 +1628,283 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.4.0",
+      name: "OmniMES 5.4",
+      date: "2026-12-03",
+      entries: [
+        {
+          category: "added",
+          scope: "Side menu: collapsible modules",
+          body: "Clicking a module header (e.g. Analysis, Production, OmniEnergy) collapses or expands its screens, and the arrow on the right shows the state. Clicking a collapsed module expands only that module and collapses the others, so in a long menu you immediately see what you are working on; the “Expand all” and “Collapse all” buttons change all modules at once. The module with the open screen expands by itself, after a page refresh the menu is fully expanded again, and the App Studio no longer has the [Beta] tag.",
+        },
+        {
+          category: "added",
+          scope: "Machine events: “Signal values” tab",
+          body: "New diagnostics of state signals in the event timeline look: segments of consecutive values in the colour of the assigned status, counters of values with and without a status, a chart with signal labels and a legend, and a “To: now” period. You can add values without a status right away with “Add status” (a list of machine and plant state profiles), and the data loads quickly even for many machines. The tab is available to accounts with write access to the Status configurator.",
+        },
+        {
+          category: "added",
+          scope: "Production dictionaries: “Applies to” field",
+          body: "You can assign plants, lines or machines to pause reasons and defect codes. The Operator panel then shows only the items for the given workstation in the “Pause” and “Report quantity” dialogs, so operators do not scroll through codes from other departments. Items without a scope apply to the whole factory, as before.",
+        },
+        {
+          category: "added",
+          scope: "Maintenance: “Machine running again since”",
+          body: "In the dialog for finishing a work order and closing a request, the system suggests the moment from which the machine is running again according to the state signal; the “Use” button fills it in.",
+        },
+        {
+          category: "added",
+          scope: "Users: accounts without an e-mail address",
+          body: "E-mail and phone are optional. An account without an address signs in with a login, an RFID card or a PIN — convenient for shop-floor operators; it then gets no Redash account, no e-mail notifications and no password reset by e-mail, and alarms show which recipients did not get a message.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy: plant selection on the Main panel",
+          body: "With several plants, the “Plant (site)” field switches the SEU report and the EnPI trend to the selected site, and the choice is remembered. After choosing a plant, Consumption breakdown shows the tree from that plant and starts from the primary electricity consumption by default.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy → Measurement points: manual points and exclusions",
+          body: "A point added or changed manually is permanent (“Manual” tag) — synchronisation does not remove it. A deleted point does not come back after a refresh or after saving a machine, and the “Excluded” list lets you restore it. “Refresh points” first shows a preview of what will be added and what will be removed.",
+        },
+        {
+          category: "added",
+          scope: "Backups: failed or overdue backup alarm on every installation",
+          body: "The “Backup failed or overdue” alarm rule is created automatically during installation and update, so the administrator learns about backup problems without manual configuration. `omnimes status` warns when no such active rule exists.",
+        },
+        {
+          category: "added",
+          scope: "omnimes tool: HTTPS with one command",
+          body: "`omnimes https wlacz` and `omnimes https wylacz` turn the built-in proxy with a certificate on or off. The command first shows a plan of changes and backs up the `.env` file before writing.",
+        },
+        {
+          category: "added",
+          scope: "omnimes tool: update from a downloaded package",
+          body: "`omnimes update --paczka <directory>` updates the installation from an unpacked package, e.g. on a server without internet access. The tool verifies checksums, refuses an older package, leaves `.env`, backups and the licence key untouched, and keeps the replaced files and restores them on rollback.",
+        },
+        {
+          category: "added",
+          scope: "AI assistant (MCP): read and write tool annotations",
+          body: "Each of the 101 MCP tools is marked as read-only, append-only or changing/deleting data. Thanks to this, Claude Desktop tells tools that only read apart from those that change data and can ask for consent only for writes.",
+        },
+        {
+          category: "changed",
+          scope: "Dashboards and Main panel: Redash in dark mode",
+          body: "The Redash dashboard on the Main panel and in Dashboards follows the OmniMES theme and language, and the refresh time is shown in the interface language (“14 minutes ago”). The dashboard list has a “Set as main panel” button, “Edit in Redash” opens the dashboard or query already signed in, and choosing a dashboard without a public link ends with a message on how to share it instead of an empty panel.",
+        },
+        {
+          category: "changed",
+          scope: "Dashboards → Queries: more reliable chart creation",
+          body: "The “Save and test” button makes it clear that testing saves the query. A chart suggested by the AI assistant is checked before “Execute” (columns from the result, separate columns on the axes), “Suggest SQL” knows the kind of data in the query (events or measurements), and the refresh field has a “Never” option.",
+        },
+        {
+          category: "changed",
+          scope: "App Studio: full-width apps",
+          body: "Studio apps fill the whole screen width and sit on a card in the theme colours — light or dark. The AI assistant fetches the Studio guide faster (in parts, without exceeding the response limit), gets a hint with the correct tool name after a wrong one, and the Event log marks its changes with the “AI assistant (MCP)” source.",
+        },
+        {
+          category: "changed",
+          scope: "Monitoring: more readable tiles",
+          body: "The colour of the state text and icon adapts to the background brightness when the profile colour would be almost invisible, and widget values are readable in dark mode. The tile shows “State since” instead of “Last seen”, the default sort is “Custom” (the same line order for all accounts), and the Appearance panel has a sticky, collapsible tile preview and fetches widget data right after saving. An empty threshold in a custom appearance means no threshold.",
+        },
+        {
+          category: "changed",
+          scope: "Status configurator: more accurate signal detection",
+          body: "Automatic detection treats an integer with a counter name as a measurement and merges a signal with many different values in live listening into a single measurement row. The signal preview has a “Remove selected from list” button, and the CSV import has a clear machine plant field.",
+        },
+        {
+          category: "changed",
+          scope: "Planogram: editor fitted to the window",
+          body: "The editor shows the whole plan at once without scrolling, has a “Fit to window” button and a current-scale button (click = 100%), and Ctrl + wheel zooms around the cursor. Connection dots sit outside the tile and do not cover the name, arrows follow the tile order from Monitoring, sub-statuses do not cover neighbouring tiles, and messages and the legend are visible in full-screen mode too.",
+        },
+        {
+          category: "changed",
+          scope: "3D Hall: more information about the machine",
+          body: "Instead of “no data”, the hall shows why OEE is missing and the availability. “Since” means the start of the current state, the warning about a too-low measurement does not appear during downtime (e.g. 0 A current), and the hall actions fit in one row of icons with tooltips.",
+        },
+        {
+          category: "changed",
+          scope: "Working time and OEE: plant filter and clear results",
+          body: "OEE above 100% has its own level “above 100% — check the data” with a hint about the likely cause, instead of a green “good”. The OEE screen has a plant filter, lines with the same name show the plant name, and the OEE tab remembers the range, line and resource like Working time. Pareto shows the names of loss types, and the daily trend has no overlapping labels.",
+        },
+        {
+          category: "changed",
+          scope: "Access permissions and Event log",
+          body: "The permission matrix shows the same screens as the side menu, and a new “Studio apps” row shows how many apps each group can see. Permission grant and revoke entries in the Event log show the screen, group and access level instead of numbers, and the Event log CSV export uses the YYYY-MM-DD HH:MM:SS time format.",
+        },
+        {
+          category: "changed",
+          scope: "Production planning: schedule and plan comparison",
+          body: "“Operations without a plan” are sorted by priority and due date, so the list shows the most urgent ones, and dropping a dragged operation no longer opens the details panel. Plan comparison has a “Orders overdue or not fully planned” row, and the Resource calendar shows a summary of the exception range before saving.",
+        },
+        {
+          category: "changed",
+          scope: "Product catalogue, routings and Operator panel",
+          body: "Process limits show whether the product's own value or the routing value applies, with “Set own” and “Restore routing limits” buttons; a routing has a switch for BOM material consumption at the stage. Work instruction content supports lists and parameter tables, and “Start” in the Operator panel starts the work session of an operator signed in with a code.",
+        },
+        {
+          category: "changed",
+          scope: "ERP integration: order release and message status",
+          body: "Releasing an order by a planner or through the API sends a status change message to the ERP. Messages without a webhook have the status “to be fetched by ERP (API)” in the Message queue instead of “skipped”.",
+        },
+        {
+          category: "changed",
+          scope: "Machine control: data type and values",
+          body: "“Fill from machine signal” also sets the data type from the signal. Readings are rounded to 3 decimal places with the full value in a tooltip, numbers (including tolerance) use the interface language format, and when the account is disabled or there are no rules, the badge says so directly.",
+        },
+        {
+          category: "changed",
+          scope: "AI assistant: readable change proposals",
+          body: "Proposals in the “To approve” inbox have a description with the object name, the OmniMES screen and field labels instead of a technical record, and the inbox shows the number of pending items. Lack of credit with the AI provider has its own message, the “Advanced” level is a recommendation rather than missing configuration, and the connection guide gives the current extension installation path in Claude Desktop. The assistant calculates machine energy consumption in one way, so the same question gives the same result.",
+        },
+        {
+          category: "changed",
+          scope: "Alarms: recipients, names and e-mail",
+          body: "A rule without recipients shows a warning, the name of a new rule follows the selected type, and silence days are shown as a short range (Mon–Fri). Energy alarms have “EnPI deviation” and “EnPI CUSUM” in the title and e-mail subject, and the alarm e-mail has an “Open in OmniMES” button.",
+        },
+        {
+          category: "changed",
+          scope: "Reports: periods, files and e-mail",
+          body: "The “until now” period ends at the moment the report is generated, and “Schedule recurring” shows how the period will change (e.g. Today → Previous day). Downloaded PDF and CSV files are named after the report and location, the report e-mail has the same numbers as the PDF and a Total row, and Enter no longer saves a schedule by accident.",
+        },
+        {
+          category: "changed",
+          scope: "Maintenance: failure time consistent with the signal",
+          body: "MTBF and MTTR from requests no longer count as failure the time in which the state signal shows the machine running; the screen adds “excluding … h of running per signal”, and the report has a column with this time. Inspections have an “every 2 weeks” interval, and operating hours and history fields are easier to read.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: SEU reports, snapshots and readings",
+          body: "The SEU list shows TOP N with Share and Cumulative columns, and the SEU report has readable dates, the names of all lines and period comparison with times. EnPI snapshots have a clickable legend and the unit from the indicator definition, an EnB snapshot covers the whole last day, and a manual reading is checked while you type.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: Energy carriers and emissions, audits and automation schedule",
+          body: "Carrier and audit reports show a note about plants without a main meter (coverage “incomplete”) and about meters changed after months were closed, with recalculation from scratch after confirmation. Audits compare the result with the baseline as “expected X, difference ±Y”, and the automation schedule e-mail has the report type and data period in its subject.",
+        },
+        {
+          category: "changed",
+          scope: "System status and Backup",
+          body: "System status shows disks by location name (one bar per physical disk) and the last task error of the day. The Backup screen is named after its content (“Configuration export”), describes the export scope and points to the full database backup.",
+        },
+        {
+          category: "changed",
+          scope: "Installation and update: clearer omnimes tool",
+          body: "`omnimes status` says directly when containers are created but not running, `omnimes rollback` shows the plan once and gives the time of the actual database backup, and preflight no longer reports broker ports 8083–8084 as taken. After an update and a rollback the database and the backup service run with the current `.env`, and `omnimes backup --lista` shows a readable summary. The update to 5.4 includes database migrations (database backup and a short API stop) and rebuilds the Redash image.",
+        },
+        {
+          category: "changed",
+          scope: "New installation: tidy starting data",
+          body: "The clean database from the package has correct units (e.g. °C, pcs) without duplicates, test aliases or parameters, and the “Planned downtime” profile has a readable blue background with a pause icon. Applies to new installations.",
+        },
+        {
+          category: "fixed",
+          scope: "OEE: shift performance without inflation from production reports",
+          body: "The quantity from a production report is assigned to shifts in proportion to the batch work, not to the moment of the report. Previously, the end of a batch started on the previous shift gave a shift performance of up to 117–150%. After the update, the system recalculates the affected days in the background, and Overview shows the same numbers as the Shifts and Products tabs.",
+        },
+        {
+          category: "fixed",
+          scope: "Orders: no duplicate batches or interrupted recalculations",
+          body: "Releasing an order while its forecast is being recalculated no longer reverts it to draft, so duplicate batches are not created. Deleting an order during recalculation does not stop the forecast of the other orders, and the ERP integration no longer sends “Order delay” about every 10 minutes for an order without progress.",
+        },
+        {
+          category: "fixed",
+          scope: "Analysis → Errors, Failures, Downtimes: correct numbers",
+          body: "Event analyses count only status values, not all signal values, so the numbers are no longer inflated. “Occurrences” in the Summary dialog matches the bar, and a downtime reason correction no longer covers a neighbouring downtime touching at the boundary.",
+        },
+        {
+          category: "fixed",
+          scope: "Structure: “Visible on monitoring” works as named",
+          body: "A checked box now means the machine is visible on Monitoring — previously it worked the other way round. The add machine form has this field, checked by default.",
+        },
+        {
+          category: "fixed",
+          scope: "Machine control: the approver sees the value from the list",
+          body: "The “To approve” list, the approval dialog and History show the label of the selected list value (e.g. “P2 – …”), not just the code.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: energy points and meters",
+          body: "Moving a machine to another line no longer creates a duplicate energy point, and “Refresh points” handles duplicates. A virtual meter without a parent no longer doubles consumption in Energy carriers and emissions, and missing meter readings give a warning instead of a silent zero in bills and reports.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: deletion after confirmation and audit documents",
+          body: "Deleting an SEU configuration, a measurement source, a measurement point or an SEU register item requires confirmation in a dialog with the name and consequences — the SEU configuration shows the number of reports that will be deleted. A document added in the audit wizard is saved (previously error 400).",
+        },
+        {
+          category: "fixed",
+          scope: "Backups: a manual backup does not remove the nightly one, import after confirmation",
+          body: "A manual `omnimes backup` no longer removes an earlier backup from the same day — every set from the last 48 hours is kept, also on the remote server. “Import” in the configuration export list opens a dialog with the date and scope of changes, and the configuration changes only after “Replace configuration”.",
+        },
+        {
+          category: "fixed",
+          scope: "Installation: signing in from another computer",
+          body: "A new installation suggests the detected server IP address instead of localhost and uses it for the live preview and Redash addresses, and preflight warns about a localhost address. Sign-in distinguishes a missing API connection or a rejected address from a wrong password.",
+        },
+        {
+          category: "fixed",
+          scope: "Installation: MCP container without constant restarts",
+          body: "On a fresh installation without a configured AI assistant, the mcp container no longer restarts about every 1.5 minutes.",
+        },
+        {
+          category: "fixed",
+          scope: "Update from older 4.x versions",
+          body: "An update with the EMQX 4.4 broker to version 5.x is no longer rolled back by a faulty broker check, by a single merged Redash worker or by a temporary Redash error right after start. A new attempt after a rollback starts from a clean broker state, and after a rollback the stream resumes saving telemetry by itself.",
+        },
+        {
+          category: "fixed",
+          scope: "Studio “SPC analysis and process capability”: plant filter",
+          body: "The process capability ranking no longer mixes characteristics from different plants; the “Plant” field narrows the results to the selected site and remembers the choice.",
+        },
+        {
+          category: "fixed",
+          scope: "AI assistant (MCP): correct data in answers",
+          body: "The summary of readings for a period takes the real first reading (previously, with many readings, it came from the end of the period), and fetching a Studio app gives the assistant its code.",
+        },
+        {
+          category: "fixed",
+          scope: "Date fields, texts and dark mode",
+          body: "A date typed on the keyboard is not reformatted while typing, and period fields fit the whole range. Many texts and translations were corrected (typos, Polish inflection, field names, numbers in messages), as well as the readability of statistics and charts in dark mode and small screen layouts, e.g. in the Product catalogue, Material movement history, Work instructions and Machine events.",
+        },
+        {
+          category: "security",
+          scope: "Settings: secrets for the administrator only",
+          body: "The MCP token, mail password, stream password and the assistant's Redash key are not returned in any permission mode, and only the administrator sees the broker login and password. The live preview for other accounts uses a separate read-only broker account.",
+        },
+        {
+          category: "security",
+          scope: "Other accounts' data unavailable",
+          body: "A request for the screen list and account profile returns the data of the signed-in account; another account's data only with the appropriate administrative permission. Previously, any signed-in user could fetch the group screen list or profile (e-mail, phone, RFID code) of any account.",
+        },
+        {
+          category: "security",
+          scope: "Start page according to permissions",
+          body: "An account without access to the Main panel lands on the first available screen after signing in, not on the panel with data it should not see; an account without screens sees a “No screens assigned” page.",
+        },
+        {
+          category: "security",
+          scope: "Dashboards → Queries: masked access key",
+          body: "The OmniMES data access key in the Redash query text is masked; you can copy the full key with a separate “Copy key” button.",
+        },
+        {
+          category: "security",
+          scope: "Users: password change at first sign-in",
+          body: "In the “Add” dialog, the “Require password change at first sign-in” switch is on by default, so the password set by the administrator is used only for the first sign-in.",
+        },
+        {
+          category: "security",
+          scope: "OmniEnergy: messages without server details",
+          body: "History and “Run now” in the automation schedule show an understandable message instead of a stack trace with server paths; details go only to the log.",
+        },
+        {
+          category: "security",
+          scope: "Installation: protected .env file",
+          body: "A new installation on Linux sets owner-only access rights (600) on the OmniMES and Redash `.env` files.",
+        },
+      ],
+    },
     {
       version: "5.3.2",
       date: "2026-11-29",
