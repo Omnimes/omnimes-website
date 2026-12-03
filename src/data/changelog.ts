@@ -28,6 +28,17 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.4.1",
+      date: "2026-12-03",
+      entries: [
+        {
+          category: "changed",
+          scope: "Konfigurator statusów: kategoria stanu parametru",
+          body: "Parametr typu „Zdarzenie” ma pole „Kategoria stanu”: Praca, Przestój nieplanowany, Awaria, Postój planowany albo Inny. Na jej podstawie OEE, Pareto strat, MTBF/MTTR, Zdarzenia maszyn, Monitoring, Planogram i Hala 3D rozpoznają stan maszyny, a kolor statusu służy tylko do wyglądu. Parametry wbudowane (Produkcja, Postój nieplanowany, Awaria, Postój planowany) mają kategorię stałą. Dla własnych parametrów ustaw ją w Konfiguratorze statusów — do tego czasu ich statusy nie liczą się ani jako praca, ani jako przestój. Po zmianie kategorii OEE i Pareto z ostatnich 7 dni przeliczają się same.",
+        },
+      ],
+    },
+    {
       version: "5.4.0",
       name: "OmniMES 5.4",
       date: "2026-12-03",
@@ -1628,6 +1639,17 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.4.1",
+      date: "2026-12-03",
+      entries: [
+        {
+          category: "changed",
+          scope: "Status configurator: parameter state category",
+          body: "An “Event” parameter has a “State category” field: Work, Unplanned stop, Failure, Planned stop or Other. OEE, the loss Pareto, MTBF/MTTR, Machine events, Monitoring, Planogram and Factory 3D use it to recognise the machine state, while the status colour is only about appearance. Built-in parameters (Production, Unplanned stop, Failure, Planned stop) have a fixed category. Set it for your own parameters in the Status configurator — until then their statuses count neither as work nor as a stop. After a category change, OEE and the Pareto for the last 7 days are recalculated automatically.",
+        },
+      ],
+    },
     {
       version: "5.4.0",
       name: "OmniMES 5.4",
