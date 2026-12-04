@@ -28,6 +28,52 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.4.2",
+      date: "2026-12-04",
+      entries: [
+        {
+          category: "fixed",
+          scope: "Brak danych zamiast ostatniego stanu maszyny",
+          body: "Gdy z maszyny nie przychodzą dane (rozłączenie bramki Sparkplug B, przerwa w zbieraniu danych, cisza dłuższa niż nowe pole maszyny „Maks. czas ciszy [min]”, próbka pusta), system pokazuje stan „Brak danych”, a nie przedłuża ostatniego stanu. OEE oznacza wtedy wynik jako „OEE niepełne”, a ekrany pokazują „Łączność nieznana” tam, gdzie historii łączności jeszcze nie ma. Krótka przerwa w środku przestoju nie dzieli go na dwa.",
+        },
+        {
+          category: "fixed",
+          scope: "Liczniki energii: skok w górę i wymiana licznika",
+          body: "Chwilowy skok licznika w górę i wymiana licznika nie są już liczone jako zużycie. Niepotwierdzony skok ma stan „do przeglądu”: wskaźniki EnPI i ZWE, bilans liczników, taryfa, nośniki, energia zleceń i partii pokazują sumę jako niepełną, zamiast doliczać fałszywe kWh. Wymianę licznika albo potwierdzenie skoku wpisuje administrator OmniEnergy.",
+        },
+        {
+          category: "fixed",
+          scope: "Błąd odczytu danych z maszyn",
+          body: "Błąd odczytu telemetrii nie zapisuje już zer do migawek OEE, EnPI i ZWE — wynik jest „nieznany” i zostaje przeliczony, gdy dane wrócą. Korekta meldunku liczy się w dobie meldunku, energia partii z części maszyn jest oznaczona jako niepełna („co najmniej”), a błąd obliczenia etapu daje alarm.",
+        },
+        {
+          category: "fixed",
+          scope: "ZWE: punkty bez danych poza sumą",
+          body: "Punkt znaczącego wykorzystania energii bez odczytów w okresie nie dostaje 0 kWh i nie trafia do rankingu — lista „Suma niepełna — punkty bez danych w okresie” pokazuje go osobno.",
+        },
+        {
+          category: "fixed",
+          scope: "Przyczyny przestojów",
+          body: "Reguła przyczyny dla sygnału typu Boolean bez warunku nie dopasowuje się już do wartości „false”, a pauza operatora przypisuje przyczynę tylko do swojego odcinka przestoju, a nie do całego przestoju.",
+        },
+        {
+          category: "changed",
+          scope: "Analiza: koszt zdarzeń według kategorii stanu",
+          body: "Okno „Podsumowanie” w analizach awarii i przestojów pokazuje czas, energię i koszt w stanach maszyny według kategorii stanu — te same liczby co raport „Energia i stany maszyn”. Brak licznika, taryfy albo kategorii stanu jest opisany wprost, zamiast 0. Usunięto stare kafelki energii.",
+        },
+        {
+          category: "fixed",
+          scope: "Asystent AI (MCP): dane bez zgadywania",
+          body: "Asystent AI bierze typ danych, jednostkę i kategorię stanu z konfiguracji systemu, liczy zużycie z liczników tak jak raporty i nie traktuje pustego wyniku jako maszyny bez nazwy.",
+        },
+        {
+          category: "fixed",
+          scope: "Wbudowane proxy: ustawienia w przeglądarce",
+          body: "Przekierowania adresów API zachowują prefiks /api, więc ekran ustawień działa także na instalacjach z wbudowanym proxy.",
+        },
+      ],
+    },
+    {
       version: "5.4.1",
       date: "2026-12-03",
       entries: [
@@ -1639,6 +1685,52 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.4.2",
+      date: "2026-12-04",
+      entries: [
+        {
+          category: "fixed",
+          scope: "No data instead of the last machine state",
+          body: "When no data arrives from a machine (Sparkplug B gateway disconnected, a gap in data collection, silence longer than the new machine field “Max. silence time [min]”, an empty sample), the system shows the “No data” state instead of extending the last state. OEE then marks the result as “OEE incomplete”, and screens show “Connectivity unknown” where there is no connectivity history yet. A short gap in the middle of a stop no longer splits it in two.",
+        },
+        {
+          category: "fixed",
+          scope: "Energy meters: upward jump and meter replacement",
+          body: "A momentary upward meter jump and a meter replacement are no longer counted as consumption. An unconfirmed jump is “awaiting review”: EnPI and SEU indicators, the meter balance, tariff, carriers, order and batch energy show the total as incomplete instead of adding false kWh. The OmniEnergy administrator enters a meter replacement or confirms the jump.",
+        },
+        {
+          category: "fixed",
+          scope: "Machine data read errors",
+          body: "A telemetry read error no longer writes zeros to OEE, EnPI and SEU snapshots — the result is “unknown” and is recalculated when the data returns. A report correction counts in the day of the report, batch energy from some of the machines is marked as incomplete (“at least”), and a stage calculation error raises an alarm.",
+        },
+        {
+          category: "fixed",
+          scope: "SEU: points without data outside the total",
+          body: "A significant energy use point without readings in the period no longer gets 0 kWh and is not ranked — the “Incomplete total — points without data in the period” list shows it separately.",
+        },
+        {
+          category: "fixed",
+          scope: "Downtime reasons",
+          body: "A reason rule for a Boolean signal without a condition no longer matches the value “false”, and an operator pause assigns its reason only to its own stop segment, not to the whole stop.",
+        },
+        {
+          category: "changed",
+          scope: "Analysis: event cost by state category",
+          body: "The “Summary” window in failure and stop analyses shows time, energy and cost in machine states by state category — the same figures as the “Energy and machine states” report. A missing meter, tariff or state category is stated explicitly instead of 0. The old energy tiles have been removed.",
+        },
+        {
+          category: "fixed",
+          scope: "AI assistant (MCP): data without guessing",
+          body: "The AI assistant takes the data type, unit and state category from the system configuration, calculates meter consumption the same way as the reports and does not treat an empty result as a machine without a name.",
+        },
+        {
+          category: "fixed",
+          scope: "Built-in proxy: settings in the browser",
+          body: "API address redirects keep the /api prefix, so the settings screen also works on installations with the built-in proxy.",
+        },
+      ],
+    },
     {
       version: "5.4.1",
       date: "2026-12-03",
