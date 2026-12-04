@@ -171,7 +171,10 @@ export const DowntimeCost = () => {
               }}
             />
           ))}
-          <span className="downtime-scan absolute inset-y-0 w-0.5 bg-white shadow-[0_0_12px_4px_rgba(255,255,255,0.6)]" />
+          {/* BO-1769: przesuwana jest warstwa na całą szerokość (transform), a nie `left` linii — bez przeliczania układu strony co klatkę */}
+          <span className="downtime-scan pointer-events-none absolute inset-0">
+            <span className="absolute inset-y-0 left-0 w-0.5 bg-white shadow-[0_0_12px_4px_rgba(255,255,255,0.6)]" />
+          </span>
         </div>
         <div className="mt-1.5 flex justify-between font-mono text-xs text-gray-500">
           <span>06:00</span>

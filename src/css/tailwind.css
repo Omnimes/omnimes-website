@@ -614,10 +614,10 @@ img[data-testid="grid-gallery-item_thumbnail"] {
    a każdy przestój rozbłyska, gdy skaner go mija */
 @keyframes downtime-scan {
   from {
-    left: 0%;
+    transform: translateX(0%);
   }
   to {
-    left: 100%;
+    transform: translateX(100%);
   }
 }
 @keyframes downtime-hit {
@@ -637,6 +637,7 @@ img[data-testid="grid-gallery-item_thumbnail"] {
 }
 .downtime-scan {
   animation: downtime-scan 6s linear infinite;
+  will-change: transform;
 }
 .downtime-stop {
   opacity: 0.85;

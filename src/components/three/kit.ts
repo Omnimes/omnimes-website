@@ -725,7 +725,8 @@ export function createStage(
   const renderer = new THREE.WebGLRenderer({
     canvas,
     antialias: true,
-    powerPreference: "high-performance",
+    // BO-1769: "high-performance" budził w laptopach mocną kartę graficzną (wentylator, bateria)
+    powerPreference: "default",
   })
   renderer.setClearColor(0x000000, 1)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -743,7 +744,7 @@ export function createStage(
   const sun = new THREE.DirectionalLight(0xffffff, 2.2)
   sun.position.set(6, 14, 10)
   sun.castShadow = !options.compact
-  sun.shadow.mapSize.set(2048, 2048)
+  sun.shadow.mapSize.set(1024, 1024)
   sun.shadow.bias = -0.0004
   sun.shadow.normalBias = 0.03
   sun.shadow.radius = 5
@@ -778,7 +779,7 @@ export function createStage(
   // Efekty renderują do osobnego bufora, więc wygładzanie krawędzi trzeba włączyć tutaj
   const target = new THREE.WebGLRenderTarget(1, 1, {
     type: THREE.HalfFloatType,
-    samples: options.compact ? 4 : 8,
+    samples: 4,
   })
   const composer = new EffectComposer(renderer, target)
   composer.addPass(new RenderPass(scene, camera))
@@ -786,7 +787,8 @@ export function createStage(
   if (!options.compact) composer.addPass(bloom)
   composer.addPass(new OutputPass())
 
-  let limit = 2
+  // BO-1769: powyżej 1,5 różnicy nie widać, a liczba pikseli rośnie prawie dwukrotnie
+  let limit = 1.5
   const resize = () => {
     const width = canvas.clientWidth
     const height = canvas.clientHeight
@@ -854,9 +856,19 @@ export function createStage(
 
 // Pierwsze klatki kompilują resztę shaderów, więc nie liczą się do oceny płynności
 const WARM_FRAMES = 20
+// BO-1769: 30 klatek na sekundę wystarcza tym animacjom, a obciążenie spada o połowę
+const FRAME_MS = 1000 / 30
+// Przeglądarka wywołuje pętlę co odświeżenie ekranu, więc klatka może przyjść trochę wcześniej
+const FRAME_SLACK_MS = 4
+// Poniżej ok. 22 kl./s animacja wygląda na zacinającą się, lepiej zrezygnować z efektów
+const SLOW_FRAME_S = 1 / 22
+// BO-1769: bez ruchu myszy, przewijania ani klawiatury animacja staje po tym czasie
+const IDLE_MS = 30_000
+const ACTIVITY_EVENTS = ["pointermove", "pointerdown", "wheel", "scroll", "keydown", "touchstart"]
 
 /**
- * Pętla rysowania, która stoi, gdy scena jest poza ekranem albo karta jest ukryta.
+ * Pętla rysowania do 30 kl./s, która stoi, gdy scena jest poza ekranem, karta jest ukryta
+ * albo użytkownik przez 30 s nic nie robi. Wraca przy pierwszym ruchu.
  * `onShown` dostaje sygnał po kilku narysowanych klatkach: wtedy scenę można pokazać bez zacięcia.
  */
 export function runLoop(
@@ -870,21 +882,26 @@ export function runLoop(
   let spent = 0
   let visible = true
   let paused = false
+  let idle = false
   let handle = 0
   let last = 0
   let time = 0
+  let idleTimer = 0
 
   const tick = (now: number) => {
     handle = 0
+    if (last && now - last < FRAME_MS - FRAME_SLACK_MS) {
+      schedule()
+      return
+    }
     const raw = (now - last) / 1000 || 0
     const delta = Math.min(raw, 0.05)
     last = now
     if (onSlow && raw < 0.5 && drawn > WARM_FRAMES) {
       frames += 1
       spent += raw
-      if (frames === 90) {
-        // Poniżej ok. 30 kl./s animacja wygląda na zacinającą się, lepiej zrezygnować z efektów
-        if (spent / frames > 1 / 30) onSlow()
+      if (frames === 45) {
+        if (spent / frames > SLOW_FRAME_S) onSlow()
         onSlow = undefined
       }
     }
@@ -895,35 +912,52 @@ export function runLoop(
     schedule()
   }
   const schedule = () => {
-    if (!handle && visible && !paused && !document.hidden) {
+    if (!handle && visible && !paused && !idle && !document.hidden) {
       handle = requestAnimationFrame(tick)
     }
   }
-  const intersection = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting
-    last = performance.now()
-    schedule()
-  })
-  intersection.observe(canvas)
-  const onVisibility = () => {
+  const restart = () => {
     last = performance.now()
     schedule()
   }
-  document.addEventListener("visibilitychange", onVisibility)
+  const goIdle = () => {
+    idle = true
+    if (handle) cancelAnimationFrame(handle)
+    handle = 0
+  }
+  const onActivity = () => {
+    window.clearTimeout(idleTimer)
+    idleTimer = window.setTimeout(goIdle, IDLE_MS)
+    if (idle) {
+      idle = false
+      restart()
+    }
+  }
+  for (const name of ACTIVITY_EVENTS) {
+    window.addEventListener(name, onActivity, { passive: true })
+  }
+  idleTimer = window.setTimeout(goIdle, IDLE_MS)
+  const intersection = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting
+    restart()
+  })
+  intersection.observe(canvas)
+  document.addEventListener("visibilitychange", restart)
   schedule()
 
   return {
     setPaused(value: boolean) {
       paused = value
-      last = performance.now()
-      schedule()
+      restart()
     },
     stop() {
       if (handle) cancelAnimationFrame(handle)
       handle = 0
       visible = false
+      window.clearTimeout(idleTimer)
+      for (const name of ACTIVITY_EVENTS) window.removeEventListener(name, onActivity)
       intersection.disconnect()
-      document.removeEventListener("visibilitychange", onVisibility)
+      document.removeEventListener("visibilitychange", restart)
     },
   }
 }

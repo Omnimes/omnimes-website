@@ -184,17 +184,6 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
-        {/* Google Tag Manager */}
-        <script
-          id="gtm"
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${GTM_ID}');`,
-          }}
-        />
         {/* Consent Mode v2 */}
         <script
           id="consent-default"
@@ -221,6 +210,20 @@ gtag('consent', 'default', {
     });
   } catch (e) {}
 })();`,
+          }}
+        />
+        {/* Google Tag Manager — BO-1769: po ustawieniu zgody i dopiero po wyświetleniu strony,
+            żeby nie spowalniał pierwszego ekranu */}
+        <script
+          id="gtm"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];
+function load(){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+function later(){(w.requestIdleCallback||function(c){setTimeout(c,1)})(load,{timeout:2000});}
+if(d.readyState==='complete'){later();}else{w.addEventListener('load',later,{once:true});}
+})(window,document,'script','dataLayer','${GTM_ID}');`,
           }}
         />
         {/* Schema.org — rendered on the server, so crawlers see it without JS */}
