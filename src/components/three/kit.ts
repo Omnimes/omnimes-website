@@ -862,13 +862,11 @@ const FRAME_MS = 1000 / 30
 const FRAME_SLACK_MS = 4
 // Poniżej ok. 22 kl./s animacja wygląda na zacinającą się, lepiej zrezygnować z efektów
 const SLOW_FRAME_S = 1 / 22
-// BO-1769: bez ruchu myszy, przewijania ani klawiatury animacja staje po tym czasie
-const IDLE_MS = 30_000
-const ACTIVITY_EVENTS = ["pointermove", "pointerdown", "wheel", "scroll", "keydown", "touchstart"]
 
 /**
- * Pętla rysowania do 30 kl./s, która stoi, gdy scena jest poza ekranem, karta jest ukryta
- * albo użytkownik przez 30 s nic nie robi. Wraca przy pierwszym ruchu.
+ * Pętla rysowania do 30 kl./s, która stoi, gdy scena jest poza ekranem albo karta jest ukryta.
+ * Nie staje, gdy użytkownik tylko patrzy: animacje to oglądane wycieczki (pauza po bezczynności
+ * z BO-1769 zatrzymywała je w trakcie oglądania).
  * `onShown` dostaje sygnał po kilku narysowanych klatkach: wtedy scenę można pokazać bez zacięcia.
  */
 export function runLoop(
@@ -882,11 +880,9 @@ export function runLoop(
   let spent = 0
   let visible = true
   let paused = false
-  let idle = false
   let handle = 0
   let last = 0
   let time = 0
-  let idleTimer = 0
 
   const tick = (now: number) => {
     handle = 0
@@ -912,7 +908,7 @@ export function runLoop(
     schedule()
   }
   const schedule = () => {
-    if (!handle && visible && !paused && !idle && !document.hidden) {
+    if (!handle && visible && !paused && !document.hidden) {
       handle = requestAnimationFrame(tick)
     }
   }
@@ -920,23 +916,6 @@ export function runLoop(
     last = performance.now()
     schedule()
   }
-  const goIdle = () => {
-    idle = true
-    if (handle) cancelAnimationFrame(handle)
-    handle = 0
-  }
-  const onActivity = () => {
-    window.clearTimeout(idleTimer)
-    idleTimer = window.setTimeout(goIdle, IDLE_MS)
-    if (idle) {
-      idle = false
-      restart()
-    }
-  }
-  for (const name of ACTIVITY_EVENTS) {
-    window.addEventListener(name, onActivity, { passive: true })
-  }
-  idleTimer = window.setTimeout(goIdle, IDLE_MS)
   const intersection = new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting
     restart()
@@ -954,8 +933,6 @@ export function runLoop(
       if (handle) cancelAnimationFrame(handle)
       handle = 0
       visible = false
-      window.clearTimeout(idleTimer)
-      for (const name of ACTIVITY_EVENTS) window.removeEventListener(name, onActivity)
       intersection.disconnect()
       document.removeEventListener("visibilitychange", restart)
     },
