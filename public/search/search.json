@@ -1,5 +1,47 @@
 [
   {
+    "title": "OEE, na którym można podejmować decyzje. Skąd biorą się zawyżone wskaźniki i jak je naprawić",
+    "slug": "oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic",
+    "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia sprawiają, że wskaźnik da się obronić przed zarządem.",
+    "lang": "pl",
+    "tags": "OEE, Production efficiency, MES System, OmniMES"
+  },
+  {
+    "title": "OEE you can make decisions on: where inflated figures come from and how to fix them",
+    "slug": "oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them",
+    "description": "In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules that make the figure defensible in front of the board.",
+    "lang": "en",
+    "tags": "OEE, Production efficiency, MES System, OmniMES"
+  },
+  {
+    "title": "Hala 3D: cały zakład w jednym widoku. Ile jest wart lekki cyfrowy bliźniak dla średniego zakładu",
+    "slug": "hala-3d-caly-zaklad-w-jednym-widoku-ile-jest-wart-lekki-cyfrowy-blizniak-dla-sredniego-zakladu",
+    "description": "Duzi producenci wydają na cyfrowe bliźniaki setki milionów euro, a w Polsce korzysta z nich 7% firm przemysłowych. Pokazujemy rozwiązanie pośrednie: model 3D hali, na którym MES pokazuje stany maszyn, OEE, zużycie energii i podpowiedzi. Co to daje kierownikowi i zarządowi, ile kosztuje, gdzie są granice i od czego zacząć.",
+    "lang": "pl",
+    "tags": "Digital Twin, Smart Factory, MES System, OmniMES"
+  },
+  {
+    "title": "The 3D Hall: the whole plant in one view. What a light digital twin is worth to a mid-sized plant",
+    "slug": "the-3d-hall-the-whole-plant-in-one-view-what-a-light-digital-twin-is-worth-to-a-mid-sized-plant",
+    "description": "Large manufacturers spend hundreds of millions of euros on digital twins, while in Poland only 7% of industrial companies use them. We look at the middle ground: a 3D model of the shop floor on which the MES shows machine states, OEE, energy use and hints. What it gives plant managers and the board, what it costs, where its limits are and how to start.",
+    "lang": "en",
+    "tags": "Digital Twin, Smart Factory, MES System, OmniMES"
+  },
+  {
+    "title": "MCP Apps od środka: jak bezpiecznie wpuścić aplikację z danymi zakładu do rozmowy z AI",
+    "slug": "mcp-apps-od-srodka-jak-bezpiecznie-wpuscic-aplikacje-z-danymi-zakladu-do-rozmowy-z-ai",
+    "description": "MCP Apps pozwala serwerowi MCP pokazać w rozmowie z asystentem AI interaktywną aplikację: wykres OEE, tablicę zleceń, kartę SPC. Opisujemy, jak to działa na poziomie protokołu, jakie warstwy ochrony daje specyfikacja, a jakie trzeba dołożyć samemu, gdy w ramce są dane produkcyjne. Przykład: OmniMES 5.0.",
+    "lang": "pl",
+    "tags": "MCP, AGENT AI, AI, OmniMES"
+  },
+  {
+    "title": "MCP Apps under the hood: how to put a plant-data app inside an AI chat, safely",
+    "slug": "mcp-apps-under-the-hood-how-to-put-a-plant-data-app-inside-an-ai-chat-safely",
+    "description": "MCP Apps lets an MCP server show an interactive app inside a conversation with an AI assistant: an OEE chart, an order board, an SPC chart. We explain how it works at the protocol level, which protections the specification gives you and which ones you have to add yourself when the frame holds production data. Example: OmniMES 5.0.",
+    "lang": "en",
+    "tags": "MCP, AGENT AI, AI, OmniMES"
+  },
+  {
     "title": "Studio aplikacji w OmniMES: własne narzędzia produkcyjne budowane rozmową z Claude",
     "slug": "studio-aplikacji-w-omnimes-wlasne-narzedzia-produkcyjne-budowane-rozmowa-z-claude",
     "description": "OmniMES 4.9.0 wprowadza Studio aplikacji (wersja Beta). Kierownik produkcji, utrzymanie ruchu czy dział jakości opisują w rozmowie z Claude, czego potrzebują, a Claude buduje interaktywną aplikację na bieżących danych zakładu. Pokazujemy, jak to działa, dwa przykłady z liczbami, zasady bezpieczeństwa oraz to, kiedy wybrać aplikację, a kiedy pulpit BI.",
