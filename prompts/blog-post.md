@@ -60,7 +60,8 @@ Model językowy potrafi wygenerować „fakty", które brzmią wiarygodnie, a ni
    - **Alternatywa:** Wygeneruj prostą grafikę SVG z tytułem posta i ikoną tematyczną, zapisz jako plik w katalogu obrazów
    - **Fallback:** Jeśli żadna z powyższych metod nie działa, ustaw w frontmatter ścieżkę cover image na pusty string i wypisz komunikat: `⚠️ Cover image nie został dodany — dodaj ręcznie obraz do [ścieżka]`
 3. Zapisz obraz w odpowiednim katalogu z nazwą pasującą do sluga posta
-4. **Okładka z tekstem = osobna wersja dla każdego języka.** Wersja polska i angielska to osobne pliki, a każdy ma własne pole `coverImage`. Jeśli na grafice jest jakikolwiek tekst (tytuł, plakietka, etykiety), zrób dwie okładki: `cover-<nazwa>-pl.png` z polskim tekstem dla wpisu PL i `cover-<nazwa>-en.png` z angielskim dla wpisu EN. Wspólna okładka dla obu wersji jest dopuszczalna tylko wtedy, gdy nie ma na niej żadnego tekstu. Inaczej czytelnik angielskiej wersji widzi polskie napisy.
+4. **Okładka: 1600×900 px (16:9), PNG.** Lista bloga i strona główna pokazują okładkę zawsze w całości (`object-contain` z rozmytą kopią grafiki w tle, BO-1869), więc nic nie jest przycinane. Tytuł na okładce ma około 94 px, a najmniejszy napis co najmniej 26 px, bo miniatura na stronie głównej ma około 414 px szerokości. Marginesy co najmniej 90 px. Po wygenerowaniu obejrzyj obraz (Read) i sprawdź, czy napisy na siebie nie nachodzą. Styl jak w ostatnich wpisach: granatowe tło z siatką kropek, poświata, biały tytuł, plakietka z kluczowym faktem, ilustracja liniowa, stopka OMNIMES.COM (wzór: `public/images/post-oee-zaufanie/`). SVG renderuj do PNG przez `sharp` z `node_modules` repozytorium.
+5. **Okładka z tekstem = osobna wersja dla każdego języka.** Wersja polska i angielska to osobne pliki, a każdy ma własne pole `coverImage`. Jeśli na grafice jest jakikolwiek tekst (tytuł, plakietka, etykiety), zrób dwie okładki: `cover-<nazwa>-pl.png` z polskim tekstem dla wpisu PL i `cover-<nazwa>-en.png` z angielskim dla wpisu EN. Wspólna okładka dla obu wersji jest dopuszczalna tylko wtedy, gdy nie ma na niej żadnego tekstu. Inaczej czytelnik angielskiej wersji widzi polskie napisy.
 
 ### Krok 5: Napisanie artykułu
 Napisz **dwie wersje językowe**:
@@ -175,14 +176,19 @@ Format wpisu (skopiuj z istniejących entry w `metadata.json` i podmień pola):
 }
 ```
 
-Po dopisaniu wpisów (PL+EN) posortuj cały `metadata` array po `__outstatic.path` i zapisz z indentem 2 + alfabetycznymi kluczami (tak robi Outstatic przez `json-stable-stringify`).
+Wpisy wstawiaj punktowo: `json.loads`, `items.insert` w miejscu wynikającym ze ścieżki, `json.dumps(ensure_ascii=False, indent=2)`, bez `sort_keys` i bez sortowania całej listy. Zachowaj końcówki linii pliku. Po zapisie `git diff --stat` ma pokazać około 74 dodanych linii i 0 usuniętych dla pary PL i EN. Pełne sortowanie przepisuje około 2000 linii.
 
-### Krok 7: Git
-```bash
-git add .
-git commit -m "blog: dodano post [TYTUŁ PL] (PL/EN) - publikacja [DATA]"
-git push
-```
+### Krok 7: Build i Git
+W głównej kopii `omnimes_www` często leżą cudze, niezacommitowane zmiany, a lokalny `main` bywa za GitHubem. Dlatego:
+1. `git fetch origin`, potem `git worktree add C:/wwt_<karta> -b <KARTA> origin/main` (krótka ścieżka).
+2. `node_modules` jako junction: `MSYS_NO_PATHCONV=1 cmd /c mklink /J "C:\wwt_<karta>
+ode_modules" "<omnimes_www>
+ode_modules"`.
+3. W worktree: `npm run build` musi przejść; sprawdź w `.next` (albo `npm run start`), że strony wpisu PL i EN, lista bloga i strona główna się renderują.
+4. Commit tylko po ścieżkach, nigdy `git add .`: `git add <pliki> && git commit -m "BO-XXXX: blog — [TYTUŁ PL] (PL i EN), publikacja [DATA]" -- <pliki>`. Hook pre-commit trwa ponad 90 s (limit polecenia co najmniej 280 s).
+5. `git push origin HEAD:main` (push na `main` publikuje przez Vercel w około 20 minut).
+6. Junction usuń przed `git worktree remove` (`cmd /c rmdir C:\wwt_<karta>
+ode_modules`), inaczej przepadnie prawdziwe `node_modules`.
 
 ---
 
@@ -283,3 +289,19 @@ Przy artykułach dotyczących wdrożeń u konkretnego partnera lub klienta:
 4. **Screenshoty z systemu** klienta prawie zawsze pokazują dane wrażliwe — nazwy maszyn, wartości pomiarów, koszty. **Nie umieszczaj ich domyślnie.** Nawet niereferowane pliki w `public/` są publicznie dostępne pod przewidywalnymi URL.
 5. Bezpieczne obrazki: **zdjęcia marketingowe** (uścisk dłoni na targach, ludzie z badge'ami), **zdjęcia produktu partnera** (jeżeli publiczne z ich katalogu), **logo** — te są zwykle dozwolone jako materiał referencyjny.
 6. W razie wątpliwości: **napisz ogólnie**. „System monitoruje kilka obszarów parku maszynowego" zamiast „System monitoruje Drążarki, Frezarki, Galwanizernię 1 oraz Galwanizernię 2".
+
+---
+
+## Cotygodniowy wpis (co poniedziałek) — BO-1869
+
+Decyzja Martina z 08.12.2026: **w każdy poniedziałek na omnimes.com pojawia się nowy artykuł** (PL i EN, `publishedAt` = ten poniedziałek, `T08:00:00.000Z`). Pilnuje tego zadanie Harmonogramu zadań Windows na serwerze OMNI-DEMO (`omnimes_system/narzedzia/blog_tydzien`), które uruchamia `claude -p` z tą procedurą. Zadanie ręczne w sesji przebiega tak samo.
+
+1. **Czy wpis już jest.** Jeśli w `origin/main` istnieje wpis z `publishedAt` w tym tygodniu (od poniedziałku), nic nie rób.
+2. **Karta w Jirze.** Projekt BO, sprint aktywny z `originBoardId` 41 (odpytaj, nie zgaduj), status „Claude: do zrobienia”, etykiety `claude`, `claude-pracuje`, `www`, komentarz „zaczynam”.
+3. **Temat z bieżącego rozwoju OmniMES.** Przejrzyj: `src/data/changelog.ts` (ostatnie wydania), karty BO przeniesione na „Gotowe” w ostatnich 14 dniach (JQL `project = BO AND status CHANGED TO Done AFTER -14d`), ostatnie 8 wpisów na blogu (żeby nie powtarzać tematu). Wybierz temat biznesowy, techniczny albo łączony, ważny dla kierownika produkcji, utrzymania ruchu, energetyka albo zarządu. Na zmianę: raz bardziej biznesowy, raz bardziej techniczny. Funkcje OmniMES opisuj tylko wtedy, gdy są w wydanej wersji (lista zmian `stable`), nie w becie.
+4. **Fakty tylko ze źródeł otwartych w tej sesji** (Krok 3 i Krok 5.5). Liczby z PDF-ów wyciągaj z pliku (np. `pypdf`), nie ze streszczenia. Własne przykłady obliczeń oznaczaj jako przykład.
+5. **Treść** według Kroku 5: 1500–2500 słów na język, sekcje „Bariery i ograniczenia”, „Od czego zacząć” i „Źródła”, linki wewnętrzne `/pl/system-mes`, `/pl/lista-zmian` (EN: `/en/mes-system`, `/en/changelog`). Bez „darmowego wdrożenia” (dozwolone: bezpłatna prezentacja, demo). Bez danych klientów (nazw, liczb z ich instalacji).
+6. **Grafiki:** okładka PL i EN według Kroku 4 oraz, gdy pomaga, jeden wykres PL i EN z danymi ze źródeł (podpis źródła na wykresie).
+7. **Publikacja** według Kroków 6, 6.5 i 7.
+8. **Ślad:** wpis w części II audytu (procedura z `CLAUDE.md` w katalogu `omnimes`, `_biznes/audyt/CZESC_II.md`), komentarz w karcie z tabelą „twierdzenie → źródło” i adresami wpisu, karta na „Claude: weryfikacja”, zdjęta etykieta `claude-pracuje`.
+9. **Gdy coś blokuje** (brak narzędzi wyszukiwania, odrzucone uprawnienie, build nie przechodzi): nie publikuj. Etykieta `claude-blokada`, komentarz z konkretną przyczyną, zdjęta `claude-pracuje`.

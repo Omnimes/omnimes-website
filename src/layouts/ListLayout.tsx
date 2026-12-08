@@ -7,9 +7,9 @@ import { useLocale, useTranslations } from "next-intl"
 import { LuCalendar, LuSearch } from "react-icons/lu"
 
 import getFormattedDate from "@/lib/getFormattedDate"
+import { tagSlug } from "@/lib/tagSlug"
 import { CustomLink } from "@/components/Link"
 import { ExtendedOstDocument } from "@/app/[locale]/(marketing)/blog/page"
-import { tagSlug } from "@/lib/tagSlug"
 
 interface PaginationProps {
   totalPages: number
@@ -20,6 +20,7 @@ interface ListLayoutProps {
   title: string
   initialDisplayPosts?: ExtendedOstDocument[]
   pagination?: PaginationProps
+  /** Bez znaczenia od BO-1869: okładki zawsze w całości (contain z rozmytym tłem). */
   imageFit?: "cover" | "contain"
   /** BO-1559: zdanie wstępu pod widocznym nagłówkiem */
   intro?: string
@@ -72,7 +73,6 @@ export default function ListLayout({
   title,
   initialDisplayPosts = [],
   pagination,
-  imageFit = "cover",
   intro,
   archiveBefore,
 }: ListLayoutProps) {
@@ -107,16 +107,14 @@ export default function ListLayout({
           {coverImage ? (
             <div className="ol-card-cover">
               {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={coverImage} alt="" aria-hidden loading="lazy" className="ol-card-cover-bg" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={coverImage}
                 alt={`${lang === "pl" ? "Okładka" : "Cover"}: ${title}`}
                 loading="lazy"
-                style={{ objectFit: post.coverFit ?? imageFit }}
+                className="ol-card-cover-img"
               />
-              <div className="ol-card-date">
-                <LuCalendar aria-hidden />
-                <time dateTime={publishedAt}>{getFormattedDate(publishedAt, lang)}</time>
-              </div>
             </div>
           ) : (
             <div className="ol-card-cover ol-card-cover-empty">
@@ -126,6 +124,13 @@ export default function ListLayout({
         </CustomLink>
 
         <div className="ol-card-body">
+          {/* BO-1869: data pod okładką, nie na niej — plakietka zasłaniała napisy okładki */}
+          {publishedAt && (
+            <div className="ol-card-date">
+              <LuCalendar aria-hidden />
+              <time dateTime={publishedAt}>{getFormattedDate(publishedAt, lang)}</time>
+            </div>
+          )}
           {tagList.length > 0 && (
             <div className="ol-card-tags">
               {tagList.map((tag, i) => (
@@ -349,18 +354,30 @@ export default function ListLayout({
         .ol-card-cover-link { display: block; }
         .ol-card-cover {
           position: relative;
-          aspect-ratio: 16 / 10;
+          aspect-ratio: 16 / 9;
           overflow: hidden;
-          background: var(--paper2);
+          background: #111c33;
         }
-        .ol-card-cover img {
+        /* Okładka zawsze w całości (BO-1869): pierwszy plan contain, tło to rozmyta kopia grafiki. */
+        .ol-card-cover-bg {
+          position: absolute;
+          inset: 0;
           width: 100%;
           height: 100%;
           object-fit: cover;
+          filter: blur(24px);
+          opacity: .6;
+          transform: scale(1.1);
           transition: transform .6s ease;
         }
-        .ol-card:hover .ol-card-cover img {
-          transform: scale(1.06);
+        .ol-card-cover-img {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
+        .ol-card:hover .ol-card-cover-bg {
+          transform: scale(1.2);
         }
         .ol-card-cover-empty {
           display: flex;
@@ -371,25 +388,13 @@ export default function ListLayout({
         .ol-card-cover-empty svg { width: 28px; height: 28px; }
 
         .ol-card-date {
-          position: absolute;
-          top: 14px;
-          left: 14px;
           display: inline-flex;
           align-items: center;
           gap: 6px;
-          padding: 6px 12px;
-          border-radius: 999px;
-          background: rgba(255, 255, 255, 0.92);
-          backdrop-filter: blur(6px);
           font-family: var(--mono);
-          font-size: .65rem;
-          letter-spacing: .05em;
-          color: var(--ink);
-        }
-        html.dark .ol-card-date,
-        .dark .ol-card-date {
-          background: rgba(15, 14, 13, 0.82);
-          color: var(--ink);
+          font-size: .68rem;
+          letter-spacing: .04em;
+          color: var(--ink3);
         }
         .ol-card-date svg { color: var(--copper); width: 12px; height: 12px; }
 

@@ -52,7 +52,13 @@ export const LastUpdates = ({
               slug={"/news/" + item.slug}
               title={item.title}
               description={item.description}
-              header={<SkeletonCover src={item.coverImage} position={item.coverPosition} />}
+              header={
+                <SkeletonCover
+                  src={item.coverImage}
+                  position={item.coverPosition}
+                  wide={i === 3 || i === 6}
+                />
+              }
               className={i === 3 || i === 6 ? "md:col-span-2" : ""}
               date={item.publishedAt}
               locale={locale}
@@ -83,7 +89,13 @@ export const LastUpdates = ({
               slug={"/blog/" + item.slug}
               title={item.title}
               description={item.description}
-              header={<SkeletonCover src={item.coverImage} position={item.coverPosition} />}
+              header={
+                <SkeletonCover
+                  src={item.coverImage}
+                  position={item.coverPosition}
+                  wide={i === 0 || i === 5}
+                />
+              }
               className={i === 0 || i === 5 ? "md:col-span-2" : ""}
               date={item.publishedAt}
               locale={locale}
@@ -115,21 +127,41 @@ const Skeleton = ({ src }: { src: string | undefined }) => {
   }
 }
 
-const SkeletonCover = ({ src, position }: { src: string | undefined; position?: string }) => {
+const SkeletonCover = ({
+  src,
+  position,
+  wide,
+}: {
+  src: string | undefined
+  position?: string
+  wide?: boolean
+}) => {
+  // Okładka zawsze w całości (object-contain): wolne pola wypełnia rozmyta kopia tej samej grafiki.
+  const size = wide ? "aspect-video md:aspect-auto md:h-64" : "aspect-video"
   if (src == undefined || src == "") {
     return (
-      <div className="flex h-44 w-full bg-gradient-to-br from-neutral-200 to-neutral-100 dark:from-neutral-900 dark:to-neutral-800"></div>
+      <div
+        className={`flex w-full ${size} bg-gradient-to-br from-neutral-200 to-neutral-100 dark:from-neutral-900 dark:to-neutral-800`}
+      ></div>
     )
   } else {
     return (
-      <div className="relative h-44 w-full overflow-hidden bg-neutral-100 dark:bg-neutral-900">
+      <div className={`relative w-full ${size} overflow-hidden bg-neutral-900`}>
+        <Image
+          src={src}
+          alt=""
+          aria-hidden
+          width={1096}
+          height={617}
+          style={{ objectPosition: position ?? "center" }}
+          className="absolute inset-0 size-full scale-110 object-cover opacity-60 blur-2xl transition-transform duration-500 group-hover/bento:scale-125"
+        />
         <Image
           src={src}
           alt={"Post photo"}
           width={1096}
-          height={282}
-          style={{ objectPosition: position ?? "center" }}
-          className="size-full object-cover transition-transform duration-500 group-hover/bento:scale-105"
+          height={617}
+          className="relative size-full object-contain"
         />
       </div>
     )

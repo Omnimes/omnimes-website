@@ -500,6 +500,80 @@
       "__outstatic": {
         "commit": "pending",
         "hash": "0",
+        "path": "outstatic/content/posts/oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-pl.png",
+      "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia sprawiają, że wskaźnik da się obronić przed zarządem.",
+      "lang": "pl",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "slug": "oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic",
+      "status": "published",
+      "tags": [
+        {
+          "value": "OEE",
+          "label": "OEE"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "OEE, na którym można podejmować decyzje. Skąd biorą się zawyżone wskaźniki i jak je naprawić"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-en.png",
+      "description": "In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules that make the figure defensible in front of the board.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "slug": "oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them",
+      "status": "published",
+      "tags": [
+        {
+          "value": "OEE",
+          "label": "OEE"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "OEE you can make decisions on: where inflated figures come from and how to fix them"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
         "path": "outstatic/content/posts/omnimes-relpol-partnership-smart-energy-metering-network.md"
       },
       "author": {
