@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'mcp-dotarl-do-sterownikow-jak-podlaczyc-agenta-ai-do-linii-zeby-czytal-dane-a-zmiany-zatwierdzal-czlowiek'
 description: 'W 2026 r. serwery MCP dostały Ignition, CODESYS i OPC UA, a Rockwell i Siemens pokazali agentów inżynierskich. Pokazujemy przetestowany serwer MCP dla linii w Pythonie: odczyt z listy tagów, zmiana nastawy dopiero po zatwierdzeniu człowieka i miejsce takiego serwera w architekturze zakładu.'
-coverImage: '/images/post-mcp-sterownik/cover-mcp-sterownik-pl.png'
+coverImage: '/images/post-mcp-sterownik/cover-mcp-sterownik-pl-v2.png'
 lang: 'pl'
 tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"value":"AI","label":"AI"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-02T08:00:00.000Z'
@@ -18,7 +18,7 @@ Dla zakładu pytanie nie brzmi już, czy agent dostanie dostęp do danych linii,
 
 ## Co przyniósł 2026 rok
 
-![Oś czasu 2026: moduł MCP dla Ignition, specyfikacje OPC UA pod RAG i MCP, serwer MCP CODESYS, agent Siemens Eigen, nowa specyfikacja MCP, serwer MCP OPC Foundation i Rockwell FactoryTalk Conductor](/images/post-mcp-sterownik/mcp-os-czasu-pl.png)
+![Oś czasu 2026: moduł MCP dla Ignition, specyfikacje OPC UA pod RAG i MCP, serwer MCP CODESYS, agent Siemens Eigen, nowa specyfikacja MCP, serwer MCP OPC Foundation i Rockwell FactoryTalk Conductor](/images/post-mcp-sterownik/mcp-os-czasu-pl-v2.png)
 
 **Serwery MCP w narzędziach automatyki.** Inductive Automation udostępnił 13 lutego moduł MCP dla Ignition w wersji early access. Do czasu wydania Ignition 8.3.5 wymaga on nocnej kompilacji platformy, dostęp opiera się na uprawnieniach i tokenach API, a producent zastrzega, że dla tej wersji nie ma wsparcia. CODESYS wydał serwer MCP dla swojego środowiska programistycznego: wersję 1.0 28 kwietnia i 1.1 22 lipca. Według karty produktu jego narzędzia przeglądają drzewo projektu, czytają i podmieniają kod w ST, odczytują konfigurację urządzeń i wejść-wyjść oraz sprawdzają błędy. OPC Foundation opublikowała 7 października stabilną wersję 2.0.0 serwera MCP dla OPC UA w pakiecie NuGet, a pięć dni później wersję 2.0.1. Serwer wystawia usługi z części 4 specyfikacji OPC UA jako narzędzia MCP, a ich zestaw ogranicza się profilem, np. `--profile core`.
 
@@ -42,7 +42,7 @@ Z tego wynikają trzy zasady, które zastosowaliśmy w przykładzie:
 
 ## Gdzie postawić serwer MCP
 
-![Architektura: sterownik i bramka w strefie OT wypychają dane przez MQTT Sparkplug B do brokera i TimescaleDB w strefie MES, serwer MCP czyta tę kopię, a zmiana nastawy wraca do sterownika przez kolejkę propozycji i operatora](/images/post-mcp-sterownik/mcp-architektura-pl.png)
+![Architektura: sterownik i bramka w strefie OT wypychają dane przez MQTT Sparkplug B do brokera i TimescaleDB w strefie MES, serwer MCP czyta tę kopię, a zmiana nastawy wraca do sterownika przez kolejkę propozycji i operatora](/images/post-mcp-sterownik/mcp-architektura-pl-v2.png)
 
 W produkcji serwer MCP nie powinien łączyć się ze sterownikiem. Dane z linii trafiają przez bramkę i MQTT Sparkplug B do brokera i bazy szeregów czasowych poza siecią OT, a agent czyta ich kopię. Tak zbudowany jest OmniMES: system nie łączy się ze sterownikami, telemetria przychodzi przez MQTT Sparkplug B i trafia do TimescaleDB, a z tych danych korzysta serwer MCP. Zmiana nastawy wraca do OT jedyną drogą, przez człowieka.
 
@@ -232,13 +232,13 @@ Z prawdziwym klientem serwer uruchamia się poleceniem `python line_mcp.py` i ko
 
 ## Ile danych trafia do modelu
 
-![Rozmiar odpowiedzi narzędzia: 37 397 bajtów dla całej przestrzeni nazw sterownika z 304 zmiennymi, 465 bajtów dla czterech tagów z listy](/images/post-mcp-sterownik/mcp-rozmiar-pl.png)
+![Rozmiar odpowiedzi narzędzia: 37 397 bajtów dla całej przestrzeni nazw sterownika z 304 zmiennymi, 465 bajtów dla czterech tagów z listy](/images/post-mcp-sterownik/mcp-rozmiar-pl-v2.png)
 
 Narzędzie „pokaż wszystkie tagi” kusi, bo działa od razu. Na naszym symulatorze zrzut całej przestrzeni nazw sterownika, czyli 304 zmiennych, zajął 37 397 bajtów, a odczyt czterech tagów z listy 465 bajtów. To 80 razy mniej. Każdy z tych bajtów trafia do kontekstu modelu, kosztuje i rozprasza. Prawdziwy sterownik ma inną liczbę zmiennych, więc proporcja będzie inna, ale kierunek pozostaje ten sam.
 
 ## Ile swobody dać agentowi
 
-![Cztery poziomy dostępu agenta: odczyt z listy, propozycja zatwierdzana przez człowieka, zapis w wąskich granicach bez zatwierdzenia, pełna autonomia](/images/post-mcp-sterownik/mcp-poziomy-pl.png)
+![Cztery poziomy dostępu agenta: odczyt z listy, propozycja zatwierdzana przez człowieka, zapis w wąskich granicach bez zatwierdzenia, pełna autonomia](/images/post-mcp-sterownik/mcp-poziomy-pl-v2.png)
 
 Proponujemy cztery poziomy. Odczyt z listy tagów to punkt startu dla każdej linii. Propozycja zatwierdzana przez człowieka to rozsądny cel dla większości zastosowań. Zapis w wąskich granicach bez zatwierdzenia ma sens tylko po ocenie ryzyka i nigdy dla funkcji bezpieczeństwa. Pełnej autonomii w OT nie zalecamy. To nasza propozycja, a nie norma, oparta na cytowanych wytycznych CISA i specyfikacji MCP.
 

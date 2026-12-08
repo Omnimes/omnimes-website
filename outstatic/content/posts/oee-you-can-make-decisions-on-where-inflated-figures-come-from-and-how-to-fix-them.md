@@ -1,12 +1,12 @@
 ---
-title: 'OEE you can make decisions on: where inflated figures come from and how to fix them'
+title: 'OEE in your MES system: a number you can make decisions on. Where inflated figures come from and how to fix them'
 status: 'published'
 author:
   name: 'Martin Szerment'
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them'
-description: 'In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules that make the figure defensible in front of the board.'
-coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-en.png'
+description: 'In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules in an MES system that make the figure defensible in front of the board.'
+coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-en-v2.png'
 lang: 'en'
 tags: [{"value":"OEE","label":"OEE"},{"value":"productionEfficiency","label":"Production efficiency"},{"value":"mesSystem","label":"MES System"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-12-07T08:00:00.000Z'
@@ -16,7 +16,7 @@ The board compares two lines. Line A runs at 82% OEE, line B at 64%. The decisio
 
 This is not a hypothetical. Below we look at where inflated OEE figures come from, what research says about them, and which calculation rules let you put a number from your [MES system](/en/mes-system) in front of the board without footnotes.
 
-## What the standard says, and what ends up in the report
+## What ISO 22400 says, and what ends up in the MES report
 
 OEE is the product of three factors: availability, performance and quality. The formulas from ISO 22400-2 are restated, among others, in the OPC UA specification for machine tools (OPC Foundation, 2024):
 
@@ -24,7 +24,7 @@ OEE is the product of three factors: availability, performance and quality. The 
 - **Effectiveness** (performance) = planned run time per item (PRI) × produced quantity (PQ) ÷ APT,
 - **Quality rate** = good quantity (GQ) ÷ produced quantity (PQ).
 
-The same specification notes that the planned values, busy time and run time per item, usually come from an MES or ERP and not from the machine (OPC Foundation, 2024). That sentence matters. A machine can tell you when it ran and how many parts it counted. It cannot tell you how long it was supposed to run or how many parts it should have made. A person has to enter those two numbers. When nobody does, the system has to assume something.
+The same specification notes that the planned values, busy time and run time per item, usually come from an MES or ERP and not from the machine (OPC Foundation, 2024). That sentence matters. A machine can tell you when it ran and how many parts it counted. It cannot tell you how long it was supposed to run or how many parts it should have made. A person has to enter those two numbers. When nobody does, the system has to assume something. That is why the reliability of OEE depends on the manufacturing execution system (MES), not on the controller alone. How MES shares the work with ERP and APS in a wider [production management system](/en/mes-system#production-management-system) is described on a separate page.
 
 The usual benchmark is 85%. It goes back to Seiichi Nakajima, the father of TPM, whose 1984 book named 90% availability, 95% performance and 99% quality as world class. Vorne, which runs OEE.com, points out that these figures come from 1970s Japan and the automotive industry, and that most plants today sit closer to 60% (OEE.com). Evocon, which collects data from more than 3,500 machines in over 50 countries, puts typical averages at 55–60% and estimates that around 6% of companies reach 85% (Evocon, 2024).
 
@@ -41,7 +41,7 @@ What sat underneath the average is more telling:
 - **100% was the default value** in the measurement system. The authors state plainly that it is unlikely such a large share of machines ran at full efficiency.
 - **Unclassified losses took up about 19% of scheduled production time**, more than half of all recorded loss time. Loss categories were either missing or so poorly described that the time could not be assigned.
 
-![Study of 884 machines at 23 companies: 79% reported 100% performance, 90% reported 100% quality, and unclassified losses made up more than half of recorded loss time](/images/post-oee-zaufanie/study-884-machines-en.png)
+![Study of 884 machines at 23 companies: 79% reported 100% performance, 90% reported 100% quality, and unclassified losses made up more than half of recorded loss time](/images/post-oee-zaufanie/study-884-machines-en-v2.png)
 
 The authors draw a conclusion that matters to management. Operators and technicians on the floor may know what hides behind an unexplained loss. For decision makers higher up, who set priorities and approve investments, much of the improvement potential stays hidden when loss causes are not passed on (Hedman et al., 2016).
 
@@ -86,7 +86,7 @@ This is our own illustrative calculation, not data from a specific plant.
 
 That is a 14-point gap. With incomplete data the line looks close to world class. Calculated honestly, the same line sits in the typical range. If the board compares two lines and only one of them has standards, it is comparing two different measures.
 
-## Rules that make the number defensible
+## OEE calculation rules in an MES system that make the number defensible
 
 After reviewing how OmniMES calculates its figures, we adopted a simple rule: a number in the system is either true or absent. In the 5.4.x releases this translates into specific behaviour:
 
@@ -117,7 +117,7 @@ The consequence is uncomfortable: once these rules apply, OEE drops on some mach
 1. **Count machines with performance of exactly 100%.** If that is most of your fleet, the problem is missing standards, not exceptional work.
 2. **Check shift calendars.** Every machine in the OEE report should have planned time that matches the real work plan.
 3. **Review the downtime reason list.** How much loss time is "other" or has no reason? The list should be short and clear to operators.
-4. **Find out what your system does with missing data.** Ask your vendor directly: does a connectivity gap count as running, downtime or no data?
+4. **Find out what your system does with missing data.** Ask your MES vendor directly: does a connectivity gap count as running, downtime or no data?
 5. **Pick one pilot line.** Fill in standards, calendar and reasons, then compare OEE and its components with the previous month.
 6. **Show the board the components, not just the result.** Availability, performance and quality separately, plus the number of days with incomplete data.
 

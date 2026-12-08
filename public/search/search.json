@@ -1,15 +1,15 @@
 [
   {
-    "title": "OEE, na którym można podejmować decyzje. Skąd biorą się zawyżone wskaźniki i jak je naprawić",
+    "title": "OEE w systemie MES: liczba, na której można podejmować decyzje. Skąd biorą się zawyżone wskaźniki i jak je naprawić",
     "slug": "oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic",
-    "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia sprawiają, że wskaźnik da się obronić przed zarządem.",
+    "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia w systemie MES sprawiają, że wskaźnik da się obronić przed zarządem.",
     "lang": "pl",
     "tags": "OEE, Production efficiency, MES System, OmniMES"
   },
   {
-    "title": "OEE you can make decisions on: where inflated figures come from and how to fix them",
+    "title": "OEE in your MES system: a number you can make decisions on. Where inflated figures come from and how to fix them",
     "slug": "oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them",
-    "description": "In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules that make the figure defensible in front of the board.",
+    "description": "In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules in an MES system that make the figure defensible in front of the board.",
     "lang": "en",
     "tags": "OEE, Production efficiency, MES System, OmniMES"
   },

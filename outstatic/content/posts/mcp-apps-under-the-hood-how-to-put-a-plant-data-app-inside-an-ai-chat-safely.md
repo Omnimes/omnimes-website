@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'mcp-apps-under-the-hood-how-to-put-a-plant-data-app-inside-an-ai-chat-safely'
 description: 'MCP Apps lets an MCP server show an interactive app inside a conversation with an AI assistant: an OEE chart, an order board, an SPC chart. We explain how it works at the protocol level, which protections the specification gives you and which ones you have to add yourself when the frame holds production data. Example: OmniMES 5.0.'
-coverImage: '/images/post-mcp-apps/cover-mcp-apps-en.png'
+coverImage: '/images/post-mcp-apps/cover-mcp-apps-en-v2.png'
 lang: 'en'
 tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"value":"AI","label":"AI"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-23T08:00:00.000Z'
@@ -41,7 +41,7 @@ Three pieces make it work.
 
 **3. The frame talks to the host over `postMessage`.** The document runs in an isolated frame and exchanges JSON-RPC 2.0 messages with the client, which the specification calls the host. First comes `ui/initialize`, answered with theme, locale and time zone. Then the host passes in the tool arguments and result, and the app can call a server tool on its own with `tools/call`. That last channel is what turns a static report into an app: the user changes the date range and the app asks the server for fresh data.
 
-![MCP Apps in OmniMES: a chat in Claude Desktop calls an MCP server tool, the host reads the ui:// resource and draws the frame, and the frame fetches data via postMessage and the omnimes_app_call tool, which goes through the OmniMES API with the user's permissions](/images/post-mcp-apps/mcp-apps-przeplyw-en.png)
+![MCP Apps in OmniMES: a chat in Claude Desktop calls an MCP server tool, the host reads the ui:// resource and draws the frame, and the frame fetches data via postMessage and the omnimes_app_call tool, which goes through the OmniMES API with the user's permissions](/images/post-mcp-apps/mcp-apps-przeplyw-en-v2.png)
 
 In a Python server (the `mcp` package from 1.26 on) the registration looks like this. A simplified excerpt from the OmniMES server:
 
@@ -89,7 +89,7 @@ The MCP Apps specification has its own threat model: malicious HTML from the ser
 
 That is a solid base, but not enough for a MES. The specification protects the host from the app. It does not decide whose eyes the app uses to look at the data, or who is accountable for a write. So in OmniMES 5.0 we added layers on the server side.
 
-![Six protection layers in OmniMES between the app frame and the data: sandbox without allow-same-origin, CSP with connect-src none, proxy frame with frame-src none, tool visibility, viewer's and author's permissions, a write in Claude as a proposal](/images/post-mcp-apps/mcp-apps-warstwy-en.png)
+![Six protection layers in OmniMES between the app frame and the data: sandbox without allow-same-origin, CSP with connect-src none, proxy frame with frame-src none, tool visibility, viewer's and author's permissions, a write in Claude as a proposal](/images/post-mcp-apps/mcp-apps-warstwy-en-v2.png)
 
 ### The frame: sandbox, CSP and proxy frame
 

@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'mcp-has-reached-the-plc-how-to-connect-an-ai-agent-to-a-line-so-it-reads-data-and-a-human-approves-changes'
 description: 'In 2026 Ignition, CODESYS and OPC UA gained MCP servers, and Rockwell and Siemens showed engineering agents. Here is a tested MCP server for a production line in Python: reads from a tag allow-list, setpoint changes only after a person approves, and where such a server belongs in a plant.'
-coverImage: '/images/post-mcp-sterownik/cover-mcp-sterownik-en.png'
+coverImage: '/images/post-mcp-sterownik/cover-mcp-sterownik-en-v2.png'
 lang: 'en'
 tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"value":"AI","label":"AI"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-02T08:00:00.000Z'
@@ -18,7 +18,7 @@ So the question for a plant is no longer whether an agent will get access to lin
 
 ## What 2026 brought
 
-![2026 timeline: Ignition MCP Module, OPC UA specifications for RAG and MCP, CODESYS MCP server, Siemens Eigen agent, new MCP specification, OPC Foundation MCP server and Rockwell FactoryTalk Conductor](/images/post-mcp-sterownik/mcp-os-czasu-en.png)
+![2026 timeline: Ignition MCP Module, OPC UA specifications for RAG and MCP, CODESYS MCP server, Siemens Eigen agent, new MCP specification, OPC Foundation MCP server and Rockwell FactoryTalk Conductor](/images/post-mcp-sterownik/mcp-os-czasu-en-v2.png)
 
 **MCP servers in automation tools.** Inductive Automation released an MCP Module for Ignition as early access on 13 February. Until Ignition 8.3.5 ships it needs a nightly build, access is governed by permissions and API tokens, and the vendor says plainly that the release comes without support. CODESYS shipped an MCP server for its development system: version 1.0 on 28 April and 1.1 on 22 July. According to its data sheet, the tools browse the project tree, read and replace Structured Text, return the device and I/O configuration and check for errors. The OPC Foundation published a stable 2.0.0 of its OPC UA MCP server on NuGet on 7 October, followed by 2.0.1 five days later. It exposes OPC UA Part 4 service calls as MCP tools, and you narrow the tool set with a profile such as `--profile core`.
 
@@ -42,7 +42,7 @@ That gives three rules, and the example follows all of them:
 
 ## Where the MCP server belongs
 
-![Architecture: PLC and gateway in the OT zone push data over MQTT Sparkplug B to a broker and TimescaleDB in the MES zone, the MCP server reads that copy, and a setpoint change returns to the PLC through a proposal queue and an operator](/images/post-mcp-sterownik/mcp-architektura-en.png)
+![Architecture: PLC and gateway in the OT zone push data over MQTT Sparkplug B to a broker and TimescaleDB in the MES zone, the MCP server reads that copy, and a setpoint change returns to the PLC through a proposal queue and an operator](/images/post-mcp-sterownik/mcp-architektura-en-v2.png)
 
 In production, the MCP server should not talk to the controller at all. Line data travels through a gateway and MQTT Sparkplug B to a broker and a time-series database outside the OT network, and the agent reads that copy. OmniMES, our [MES system](/en/mes-system), is built this way: the manufacturing execution system never connects to controllers, telemetry arrives over MQTT Sparkplug B and lands in TimescaleDB, and that is the data the MCP server uses. A setpoint change goes back into OT by one route only, through a person.
 
@@ -232,13 +232,13 @@ With a real client, start the server with `python line_mcp.py`; it talks over st
 
 ## How much data reaches the model
 
-![Tool response size: 37,397 bytes for the whole controller namespace of 304 variables, 465 bytes for four allow-listed tags](/images/post-mcp-sterownik/mcp-rozmiar-en.png)
+![Tool response size: 37,397 bytes for the whole controller namespace of 304 variables, 465 bytes for four allow-listed tags](/images/post-mcp-sterownik/mcp-rozmiar-en-v2.png)
 
 A "show me every tag" tool is tempting because it works straight away. On our simulator a dump of the controller's whole namespace, 304 variables, came to 37,397 bytes; reading the four listed tags took 465 bytes, about 80 times less. Every one of those bytes lands in the model's context, costs money and dilutes its attention. A real controller has a different number of variables, so the ratio will differ, but the direction holds.
 
 ## How much freedom to give the agent
 
-![Four levels of agent access: read from a tag list, a proposal a person approves, writes within narrow limits without approval, full autonomy](/images/post-mcp-sterownik/mcp-poziomy-en.png)
+![Four levels of agent access: read from a tag list, a proposal a person approves, writes within narrow limits without approval, full autonomy](/images/post-mcp-sterownik/mcp-poziomy-en-v2.png)
 
 We suggest four levels. Reading from a tag list is where every line should start. Proposals approved by a person are a sensible target for most uses. Writing within narrow limits without approval only makes sense after a risk assessment, and never for safety functions. We do not recommend full autonomy in OT. This is our proposal rather than a standard, drawn from the CISA guidance and MCP specification cited above.
 

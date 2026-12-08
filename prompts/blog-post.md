@@ -60,7 +60,7 @@ Model językowy potrafi wygenerować „fakty", które brzmią wiarygodnie, a ni
    - **Alternatywa:** Wygeneruj prostą grafikę SVG z tytułem posta i ikoną tematyczną, zapisz jako plik w katalogu obrazów
    - **Fallback:** Jeśli żadna z powyższych metod nie działa, ustaw w frontmatter ścieżkę cover image na pusty string i wypisz komunikat: `⚠️ Cover image nie został dodany — dodaj ręcznie obraz do [ścieżka]`
 3. Zapisz obraz w odpowiednim katalogu z nazwą pasującą do sluga posta
-4. **Okładka: 1600×900 px (16:9), PNG.** Lista bloga i strona główna pokazują okładkę zawsze w całości (`object-contain` z rozmytą kopią grafiki w tle, BO-1869), więc nic nie jest przycinane. Tytuł na okładce ma około 94 px, a najmniejszy napis co najmniej 26 px, bo miniatura na stronie głównej ma około 414 px szerokości. Marginesy co najmniej 90 px. Po wygenerowaniu obejrzyj obraz (Read) i sprawdź, czy napisy na siebie nie nachodzą. Styl jak w ostatnich wpisach: granatowe tło z siatką kropek, poświata, biały tytuł, plakietka z kluczowym faktem, ilustracja liniowa, stopka OMNIMES.COM (wzór: `public/images/post-oee-zaufanie/`). SVG renderuj do PNG przez `sharp` z `node_modules` repozytorium.
+4. **Okładka: 1600×900 px (16:9), PNG.** Lista bloga i strona główna pokazują okładkę zawsze w całości (`object-contain` z rozmytą kopią grafiki w tle, BO-1869), więc nic nie jest przycinane. Tytuł na okładce ma około 94 px, a najmniejszy napis co najmniej 26 px, bo miniatura na stronie głównej ma około 414 px szerokości. Marginesy co najmniej 90 px. Po wygenerowaniu obejrzyj obraz (Read) i sprawdź, czy napisy na siebie nie nachodzą. Styl jak w ostatnich wpisach: granatowe tło z siatką kropek, poświata, biały tytuł, plakietka z kluczowym faktem, ilustracja liniowa, stopka OMNIMES.COM (wzór: `public/images/post-oee-zaufanie/`). **Kolor akcentu to niebieski marki `#1a8cff`**, ten sam co na stronie: paski u góry i u dołu, nadtytuł, podtytuł, plakietka, obrysy. Jasnego błękitu (`#4cc9f0`, cyjan) nie używaj, bo Martin 08.12.2026 uznał go za zbyt błękitny i niezgodny ze stroną. Dodatkowe kolory tylko z palety marki (fiolet `#7b3fff`, purpura `#b249f8`, róż `#ff1cf7`) i stonowane kolory statusów na wykresach (zielony, żółty, czerwony). SVG renderuj do PNG przez `sharp` z `node_modules` repozytorium.
 5. **Okładka z tekstem = osobna wersja dla każdego języka.** Wersja polska i angielska to osobne pliki, a każdy ma własne pole `coverImage`. Jeśli na grafice jest jakikolwiek tekst (tytuł, plakietka, etykiety), zrób dwie okładki: `cover-<nazwa>-pl.png` z polskim tekstem dla wpisu PL i `cover-<nazwa>-en.png` z angielskim dla wpisu EN. Wspólna okładka dla obu wersji jest dopuszczalna tylko wtedy, gdy nie ma na niej żadnego tekstu. Inaczej czytelnik angielskiej wersji widzi polskie napisy.
 
 ### Krok 5: Napisanie artykułu
@@ -181,14 +181,11 @@ Wpisy wstawiaj punktowo: `json.loads`, `items.insert` w miejscu wynikającym ze 
 ### Krok 7: Build i Git
 W głównej kopii `omnimes_www` często leżą cudze, niezacommitowane zmiany, a lokalny `main` bywa za GitHubem. Dlatego:
 1. `git fetch origin`, potem `git worktree add C:/wwt_<karta> -b <KARTA> origin/main` (krótka ścieżka).
-2. `node_modules` jako junction: `MSYS_NO_PATHCONV=1 cmd /c mklink /J "C:\wwt_<karta>
-ode_modules" "<omnimes_www>
-ode_modules"`.
+2. `node_modules` jako junction: `MSYS_NO_PATHCONV=1 cmd /c mklink /J "C:\wwt_<karta>\node_modules" "<omnimes_www>\node_modules"`. Ścieżka `<omnimes_www>` musi zaczynać się od wielkiego `C:\Users\…`: przy `c:\` Next.js ładuje zdublowane moduły i strona daje błąd „invariant expected layout router to be mounted”.
 3. W worktree: `npm run build` musi przejść; sprawdź w `.next` (albo `npm run start`), że strony wpisu PL i EN, lista bloga i strona główna się renderują.
 4. Commit tylko po ścieżkach, nigdy `git add .`: `git add <pliki> && git commit -m "BO-XXXX: blog — [TYTUŁ PL] (PL i EN), publikacja [DATA]" -- <pliki>`. Hook pre-commit trwa ponad 90 s (limit polecenia co najmniej 280 s).
 5. `git push origin HEAD:main` (push na `main` publikuje przez Vercel w około 20 minut).
-6. Junction usuń przed `git worktree remove` (`cmd /c rmdir C:\wwt_<karta>
-ode_modules`), inaczej przepadnie prawdziwe `node_modules`.
+6. Junction usuń przed `git worktree remove` (`cmd /c rmdir C:\wwt_<karta>\node_modules`), inaczej przepadnie prawdziwe `node_modules`.
 
 ---
 
@@ -292,6 +289,22 @@ Przy artykułach dotyczących wdrożeń u konkretnego partnera lub klienta:
 
 ---
 
+## Frazy SEO — każdy wpis (decyzja Martina 08.12.2026)
+
+Każdy wpis na blogu, zarówno cotygodniowy, jak i zlecony ręcznie, ma wspierać pozycję omnimes.com na frazy: **„MES”, „system MES”, „MES system”, „system realizacji produkcji”, „system zarządzania produkcją”**. Stroną docelową dla tych fraz jest jedna strona filarowa: `/pl/system-mes` (EN `/en/mes-system`). Wpis do niej prowadzi, a nie z nią konkuruje.
+
+1. **Tytuł:** zawiera „system MES” albo „MES” (w odmianie, np. „w systemie MES”), najlepiej w pierwszej połowie. Temat wpisu zostaje główny, fraza ma pasować do treści, a nie być doklejona.
+2. **`description`:** zawiera „system MES” albo „system realizacji produkcji”. Tę samą zmianę wprowadź w `metadata.json`.
+3. **Nagłówki:** co najmniej jeden H2 z „MES” albo „systemie MES”.
+4. **Treść:** każda z pięciu fraz co najmniej raz, naturalnie i w odmianie, bez upychania (nie więcej niż kilka razy każda). „System realizacji produkcji (MES)” wyjaśnij przy pierwszym użyciu, a „system zarządzania produkcją” pokaż jako szerszą całość (ERP, APS, MES).
+5. **Linki wewnętrzne:**
+   - `[system MES](/pl/system-mes)` albo `[system realizacji produkcji](/pl/system-mes)`, jeden raz we wstępie;
+   - `[system zarządzania produkcją](/pl/system-mes#system-zarzadzania-produkcja)`, jeden raz w treści;
+   - EN: `[MES system](/en/mes-system)` i `[production management system](/en/mes-system#production-management-system)`.
+6. **Wersja EN:** frazy „MES”, „MES system”, „manufacturing execution system”, „production management system” w tytule, opisie, H2 i treści według tych samych zasad.
+7. **Czego nie robić:** nie zakładaj osobnych stron pod pokrewne frazy i nie zmieniaj tytułu `/pl/system-mes` (decyzje z 01.12, BO-1568). Nie zmieniaj `slug` opublikowanych wpisów. Gdy poprawiasz frazy w starszym wpisie, zmieniasz tytuł, opis, nagłówki i zdania, a adres zostaje.
+8. **Kontrola:** `node scripts/sprawdz-seo.mjs` po buildzie. Przed publikacją sprawdź w pliku `.md` (np. `grep -ci`), czy każda fraza występuje.
+
 ## Cotygodniowy wpis (co poniedziałek) — BO-1869
 
 Decyzja Martina z 08.12.2026: **w każdy poniedziałek na omnimes.com pojawia się nowy artykuł** (PL i EN, `publishedAt` = ten poniedziałek, `T08:00:00.000Z`). Pilnuje tego zadanie Harmonogramu zadań Windows na serwerze OMNI-DEMO (`omnimes_system/narzedzia/blog_tydzien`), które uruchamia `claude -p` z tą procedurą. Zadanie ręczne w sesji przebiega tak samo.
@@ -300,7 +313,7 @@ Decyzja Martina z 08.12.2026: **w każdy poniedziałek na omnimes.com pojawia si
 2. **Karta w Jirze.** Projekt BO, sprint aktywny z `originBoardId` 41 (odpytaj, nie zgaduj), status „Claude: do zrobienia”, etykiety `claude`, `claude-pracuje`, `www`, komentarz „zaczynam”.
 3. **Temat z bieżącego rozwoju OmniMES.** Przejrzyj: `src/data/changelog.ts` (ostatnie wydania), karty BO przeniesione na „Gotowe” w ostatnich 14 dniach (JQL `project = BO AND status CHANGED TO Done AFTER -14d`), ostatnie 8 wpisów na blogu (żeby nie powtarzać tematu). Wybierz temat biznesowy, techniczny albo łączony, ważny dla kierownika produkcji, utrzymania ruchu, energetyka albo zarządu. Na zmianę: raz bardziej biznesowy, raz bardziej techniczny. Funkcje OmniMES opisuj tylko wtedy, gdy są w wydanej wersji (lista zmian `stable`), nie w becie.
 4. **Fakty tylko ze źródeł otwartych w tej sesji** (Krok 3 i Krok 5.5). Liczby z PDF-ów wyciągaj z pliku (np. `pypdf`), nie ze streszczenia. Własne przykłady obliczeń oznaczaj jako przykład.
-5. **Treść** według Kroku 5: 1500–2500 słów na język, sekcje „Bariery i ograniczenia”, „Od czego zacząć” i „Źródła”, linki wewnętrzne `/pl/system-mes`, `/pl/lista-zmian` (EN: `/en/mes-system`, `/en/changelog`). Bez „darmowego wdrożenia” (dozwolone: bezpłatna prezentacja, demo). Bez danych klientów (nazw, liczb z ich instalacji).
+5. **Treść** według Kroku 5: 1500–2500 słów na język, sekcje „Bariery i ograniczenia”, „Od czego zacząć” i „Źródła”, linki wewnętrzne `/pl/system-mes`, `/pl/system-mes#system-zarzadzania-produkcja`, `/pl/lista-zmian` (EN: `/en/mes-system`, `/en/changelog`). Frazy SEO według sekcji „Frazy SEO — każdy wpis”: tytuł, opis, H2 i treść. Bez „darmowego wdrożenia” (dozwolone: bezpłatna prezentacja, demo). Bez danych klientów (nazw, liczb z ich instalacji).
 6. **Grafiki:** okładka PL i EN według Kroku 4 oraz, gdy pomaga, jeden wykres PL i EN z danymi ze źródeł (podpis źródła na wykresie).
 7. **Publikacja** według Kroków 6, 6.5 i 7.
 8. **Ślad:** wpis w części II audytu (procedura z `CLAUDE.md` w katalogu `omnimes`, `_biznes/audyt/CZESC_II.md`), komentarz w karcie z tabelą „twierdzenie → źródło” i adresami wpisu, karta na „Claude: weryfikacja”, zdjęta etykieta `claude-pracuje`.
