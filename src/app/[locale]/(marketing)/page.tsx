@@ -76,6 +76,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <div className="home-section px-3 sm:px-0">
         <PromoVideo />
       </div>
+      {/* BO-1867: drugi film — Hala 3D na parku „Fabryka wież” (260 m, 53 maszyny): monitoring, rekomendacje, symulacja */}
+      <div className="home-section px-3 sm:px-0">
+        <PromoVideo ns="PromoVideoHall" file="omnimes-fabryka-wiez" id="film-hala-3d" />
+      </div>
       <div className="home-section">
         <EcosystemFlow />
       </div>

@@ -896,6 +896,13 @@
     "aria": "Video about OmniMES 5.0 (1:12)",
     "play": "Play the OmniMES 5.0 video"
   },
+  "PromoVideoHall": {
+    "smallSubtitle": "Video · 0:40 · 3D Hall",
+    "heading": "Your whole plant in live 3D",
+    "description": "A 260 × 80 m hall, 53 machines and 13 lines in a single view. The OmniMES 3D Hall shows the state and stops of every machine, suggests why it stopped and where to start, and the flow simulation points out the bottleneck. The video shows a demo park with simulated data.",
+    "aria": "Video about the OmniMES 3D Hall on the “Wind Tower Factory” demo park (0:40)",
+    "play": "Play the 3D Hall video"
+  },
   "McpSpotlight": {
     "badge": "New since version 4.3",
     "smallSubtitle": "AI over MCP",

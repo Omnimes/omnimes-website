@@ -897,6 +897,13 @@
     "aria": "Film o systemie OmniMES 5.0 (1:12)",
     "play": "Odtwórz film o OmniMES 5.0"
   },
+  "PromoVideoHall": {
+    "smallSubtitle": "Film · 0:40 · Hala 3D",
+    "heading": "Cała fabryka w 3D, na żywo",
+    "description": "Hala 260 × 80 m, 53 maszyny i 13 linii w jednym widoku. Hala 3D w OmniMES pokazuje stan i postoje każdej maszyny, podpowiada, dlaczego stoi i od czego zacząć, a symulacja przepływu wskazuje wąskie gardło. Na filmie park demonstracyjny z danymi z symulatora.",
+    "aria": "Film o Hali 3D w OmniMES na parku demonstracyjnym „Fabryka wież wiatrowych” (0:40)",
+    "play": "Odtwórz film o Hali 3D"
+  },
   "McpSpotlight": {
     "badge": "Nowość od wersji 4.3",
     "smallSubtitle": "AI przez MCP",
