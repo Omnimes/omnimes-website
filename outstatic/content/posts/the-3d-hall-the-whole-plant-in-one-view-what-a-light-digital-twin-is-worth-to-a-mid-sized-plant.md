@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'the-3d-hall-the-whole-plant-in-one-view-what-a-light-digital-twin-is-worth-to-a-mid-sized-plant'
 description: 'Large manufacturers spend hundreds of millions of euros on digital twins, while in Poland only 7% of industrial companies use them. We look at the middle ground: a 3D model of the shop floor on which the MES shows machine states, OEE, energy use and hints. What it gives plant managers and the board, what it costs, where its limits are and how to start.'
-coverImage: '/images/post-hala-3d/cover-hala-3d-en-v2.png'
+coverImage: '/images/post-hala-3d/cover-hala-3d-en-v3.png'
 lang: 'en'
 tags: [{"value":"digitalTwin","label":"Digital Twin"},{"value":"smartFactory","label":"Smart Factory"},{"value":"mesSystem","label":"MES System"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-30T08:00:00.000Z'
@@ -78,7 +78,7 @@ It is no substitute for discrete-event simulation software. It is enough for the
 
 The biggest worry in projects like this is the model: who builds it and how long it takes. OmniMES offers two routes.
 
-![From a file to a live hall in three steps: a model from a .glb file or the AI assistant, linking model parts to machines in the OmniMES structure, and the live view with state, OEE, readings and utility use](/images/post-hala-3d/hala-3d-kroki-en-v2.png)
+![From a file to a live hall in three steps: a model from a .glb file or the AI assistant, linking model parts to machines in the OmniMES structure, and the live view with state, OEE, readings and utility use](/images/post-hala-3d/hala-3d-kroki-en-v3.png)
 
 **A .glb file.** The hall is imported from a glTF 2.0 file (up to 48 MB) exported from CAD, from Blender or supplied by the machine maker. glTF 2.0 is an open, royalty-free standard, ISO/IEC 12113:2022, designed for efficient transmission and loading of 3D scenes (Khronos Group, 2022). Khronos and the Alliance for OpenUSD have agreed on a split of roles: OpenUSD for authoring scenes, glTF for delivering them, including in the browser (Linux Foundation, 2023). The model can also be exported back to .glb, for example for fixes in Blender.
 

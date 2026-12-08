@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: '48-mld-zl-dla-przemyslu-energochlonnego-polowe-pomocy-trzeba-zainwestowac-co-policzyc-przed-naborem'
 description: 'Sejm przyjął 5 listopada poprawki Senatu do ustawy o wsparciu sektorów energochłonnych: 4,8 mld zł na lata 2027–2030, podział proporcjonalny zamiast konkursu i obowiązek zainwestowania co najmniej połowy pomocy w 48 miesięcy. Wyjaśniamy mechanizm, liczymy przykład i podpowiadamy, jakie dane zebrać już teraz.'
-coverImage: '/images/post-energochlonni/cover-energochlonni-pl.png'
+coverImage: '/images/post-energochlonni/cover-energochlonni-pl-v2.png'
 lang: 'pl'
 tags: [{"value":"omniEnergy","label":"OmniEnergy"},{"value":"ems","label":"EMS"},{"value":"ue","label":"UE"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-09T08:00:00.000Z'
@@ -18,7 +18,7 @@ Dla zakładu to jednak nie jest zwykła dopłata. Co najmniej połowę otrzymane
 
 ## Co dokładnie uchwalono
 
-![Oś czasu: Sejm uchwala ustawę 22.10.2026, Senat wprowadza 13 poprawek 27.10, Sejm przyjmuje je 5.11, ustawa czeka na podpis prezydenta, wejście w życie 1.01.2027, program rządowy do 31.03.2027, nabór w BGK po decyzji Komisji Europejskiej i 48 miesięcy na inwestycję](/images/post-energochlonni/energo-kalendarz-pl.png)
+![Oś czasu: Sejm uchwala ustawę 22.10.2026, Senat wprowadza 13 poprawek 27.10, Sejm przyjmuje je 5.11, ustawa czeka na podpis prezydenta, wejście w życie 1.01.2027, program rządowy do 31.03.2027, nabór w BGK po decyzji Komisji Europejskiej i 48 miesięcy na inwestycję](/images/post-energochlonni/energo-kalendarz-pl-v2.png)
 
 Sejm uchwalił ustawę 22 października, przy 230 głosach za, 64 przeciw i 145 wstrzymujących się. Senat 27 października wprowadził 13 poprawek. Najważniejsza zastępuje konkurs proporcjonalnym podziałem: jeśli wnioski przekroczą pulę danego naboru, wszystkie wypłaty zostaną obniżone w tej samej proporcji. W uzasadnieniu Senat wskazał, że wytyczne UE nie wymagają konkursu, a w innych krajach takie programy działają bez niego. Hutnicza Izba Przemysłowo-Handlowa oceniała wcześniej, że w trybie konkursowym z 350 uprawnionych firm pomoc dostałoby około 7. Media donosiły też o rozważanym przez prezydenta wecie właśnie z powodu konkursu.
 
@@ -26,7 +26,7 @@ Senat zdjął z wniosku o wsparcie obowiązek opisywania inwestycji i usunął z
 
 Ustawa ma wejść w życie 1 stycznia 2027 r. Pieniądze pochodzą z budżetu państwa, a w tej samej ustawie podniesiono CIT dla największych firm wydobywających ropę i gaz, handlujących paliwami oraz przesyłających energię (przychody powyżej 50 mln euro): 30% w 2027 r., 26% w 2028 r., 23% w 2029 r. i powrót do 19% od 2030 r.
 
-![Limit wydatków budżetu państwa na wsparcie: 800 mln zł w 2027 r., po 1600 mln zł w 2028 i 2029 r., 800 mln zł w 2030 r.](/images/post-energochlonni/energo-budzet-pl.png)
+![Limit wydatków budżetu państwa na wsparcie: 800 mln zł w 2027 r., po 1600 mln zł w 2028 i 2029 r., 800 mln zł w 2030 r.](/images/post-energochlonni/energo-budzet-pl-v2.png)
 
 ## Kto może dostać wsparcie
 
@@ -50,7 +50,7 @@ Mechanizm opisuje art. 3 ustawy:
 
 Dla energii zużytej od 1 marca do 31 grudnia 2026 r. art. 28 pozwala w 2027 r. podnieść pułap o 20 punktów procentowych, do 70% ceny RK. Wynika to z tymczasowych ram pomocy publicznej METSAF, które Komisja Europejska przyjęła 29 kwietnia 2026 r. w związku z kryzysem na Bliskim Wschodzie. Ta nadwyżka nie zwiększa obowiązku inwestycyjnego.
 
-![Wsparcie na 1 MWh w zależności od ceny RK: przy pułapie 50% i 70%, z progiem 50 euro za MWh. Przy cenie RK około 458 zł wychodzi 247 zł zamiast 229 zł](/images/post-energochlonni/energo-mechanizm-pl.png)
+![Wsparcie na 1 MWh w zależności od ceny RK: przy pułapie 50% i 70%, z progiem 50 euro za MWh. Przy cenie RK około 458 zł wychodzi 247 zł zamiast 229 zł](/images/post-energochlonni/energo-mechanizm-pl-v2.png)
 
 Wykres pokazuje rzecz łatwą do przeoczenia. Przy kursie NBP z 31 grudnia 2025 r. (4,2267 zł) próg 50 euro to 211,34 zł za MWh. Przy cenie RK około 458 zł, czyli średniej z 2025 r. wyliczonej przez e-magazyny.pl, pułap 50% daje 229 zł na MWh. Pułap 70% dałby 321 zł, ale wtedy cena po dopłacie spadłaby poniżej progu, więc wsparcie zatrzymuje się na 247 zł. Podwyżka pułapu dodaje w tym przykładzie około 18 zł na MWh, a nie 92 zł. To nasze wyliczenie: dla zużycia z 2026 r. liczyć się będzie średnia cena RK z 2026 r. i kurs euro z 31 grudnia 2026 r., których jeszcze nie znamy.
 
@@ -65,7 +65,7 @@ Art. 3 ust. 9 wymaga, by przedsiębiorca przeznaczył co najmniej 50% łącznej 
 - odnawialne źródła energii i ich integrację z profilem zużycia przedsiębiorcy, także finansowane przez PPA;
 - infrastrukturę, która pozwala instalacjom zakładu pracować elastycznie i bezpiecznie.
 
-![Scenariusz: zakład zużywający 20 GWh prądu rocznie dostaje przez 3 lata 6,87 mln zł i musi zainwestować co najmniej 3,44 mln zł; przy wypłacie 60% kwoty to 4,12 mln zł i 2,06 mln zł](/images/post-energochlonni/energo-scenariusz-pl.png)
+![Scenariusz: zakład zużywający 20 GWh prądu rocznie dostaje przez 3 lata 6,87 mln zł i musi zainwestować co najmniej 3,44 mln zł; przy wypłacie 60% kwoty to 4,12 mln zł i 2,06 mln zł](/images/post-energochlonni/energo-scenariusz-pl-v2.png)
 
 Poniżej scenariusz przykładowy i nasz szacunek. Zakład kupuje i zużywa 20 GWh energii rocznie, więc kwalifikujące się zużycie to 10 GWh. Przy pułapie 50% i cenie RK około 458 zł dopłata wynosi około 2,29 mln zł rocznie. Przez trzy lata daje to 6,87 mln zł i obowiązek zainwestowania co najmniej 3,44 mln zł. Gdyby wnioski przekroczyły pulę i wypłaty spadły proporcjonalnie do 60%, zakład dostałby 4,12 mln zł, a inwestycja musiałaby wynieść co najmniej 2,06 mln zł. Po poprawce Senatu łączna kwota wsparcia to suma faktycznie wypłaconych kwot, więc obowiązek inwestycyjny maleje razem z wypłatą.
 

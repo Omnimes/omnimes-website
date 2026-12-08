@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'oee-you-can-make-decisions-on-where-inflated-figures-come-from-and-how-to-fix-them'
 description: 'In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules in an MES system that make the figure defensible in front of the board.'
-coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-en-v2.png'
+coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-en-v3.png'
 lang: 'en'
 tags: [{"value":"OEE","label":"OEE"},{"value":"productionEfficiency","label":"Production efficiency"},{"value":"mesSystem","label":"MES System"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-12-07T08:00:00.000Z'
@@ -41,7 +41,7 @@ What sat underneath the average is more telling:
 - **100% was the default value** in the measurement system. The authors state plainly that it is unlikely such a large share of machines ran at full efficiency.
 - **Unclassified losses took up about 19% of scheduled production time**, more than half of all recorded loss time. Loss categories were either missing or so poorly described that the time could not be assigned.
 
-![Study of 884 machines at 23 companies: 79% reported 100% performance, 90% reported 100% quality, and unclassified losses made up more than half of recorded loss time](/images/post-oee-zaufanie/study-884-machines-en-v2.png)
+![Study of 884 machines at 23 companies: 79% reported 100% performance, 90% reported 100% quality, and unclassified losses made up more than half of recorded loss time](/images/post-oee-zaufanie/study-884-machines-en-v3.png)
 
 The authors draw a conclusion that matters to management. Operators and technicians on the floor may know what hides behind an unexplained loss. For decision makers higher up, who set priorities and approve investments, much of the improvement potential stays hidden when loss causes are not passed on (Hedman et al., 2016).
 

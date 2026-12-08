@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'mcp-apps-od-srodka-jak-bezpiecznie-wpuscic-aplikacje-z-danymi-zakladu-do-rozmowy-z-ai'
 description: 'MCP Apps pozwala serwerowi MCP pokazać w rozmowie z asystentem AI interaktywną aplikację: wykres OEE, tablicę zleceń, kartę SPC. Opisujemy, jak to działa na poziomie protokołu, jakie warstwy ochrony daje specyfikacja, a jakie trzeba dołożyć samemu, gdy w ramce są dane produkcyjne. Przykład: OmniMES 5.0.'
-coverImage: '/images/post-mcp-apps/cover-mcp-apps-pl-v2.png'
+coverImage: '/images/post-mcp-apps/cover-mcp-apps-pl-v3.png'
 lang: 'pl'
 tags: [{"value":"mcp","label":"MCP"},{"value":"agentAi","label":"AGENT AI"},{"value":"AI","label":"AI"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-23T08:00:00.000Z'
@@ -41,7 +41,7 @@ Mechanizm opiera się na trzech elementach.
 
 **3. Ramka rozmawia z gospodarzem przez `postMessage`.** Dokument działa w izolowanej ramce. Z klientem (w specyfikacji: gospodarzem) wymienia wiadomości JSON-RPC 2.0. Najpierw `ui/initialize`, w odpowiedzi motyw, język i strefa czasowa. Potem gospodarz przekazuje argumenty i wynik narzędzia, a aplikacja może sama wywołać narzędzie serwera metodą `tools/call`. Ten ostatni kanał zamienia statyczny raport w aplikację: użytkownik zmienia zakres dat, a aplikacja prosi serwer o nowe dane.
 
-![Schemat MCP Apps w OmniMES: rozmowa w Claude Desktop wywołuje narzędzie serwera MCP, gospodarz czyta zasób ui:// i rysuje ramkę, a ramka pobiera dane przez postMessage i narzędzie omnimes_app_call, które przechodzi przez API OmniMES z uprawnieniami użytkownika](/images/post-mcp-apps/mcp-apps-przeplyw-pl-v2.png)
+![Schemat MCP Apps w OmniMES: rozmowa w Claude Desktop wywołuje narzędzie serwera MCP, gospodarz czyta zasób ui:// i rysuje ramkę, a ramka pobiera dane przez postMessage i narzędzie omnimes_app_call, które przechodzi przez API OmniMES z uprawnieniami użytkownika](/images/post-mcp-apps/mcp-apps-przeplyw-pl-v3.png)
 
 W serwerze w Pythonie (pakiet `mcp` od wersji 1.26) rejestracja wygląda tak. Poniżej uproszczony fragment serwera OmniMES:
 
@@ -89,7 +89,7 @@ Specyfikacja MCP Apps ma własny model zagrożeń: złośliwy HTML z serwera, uc
 
 To dobra podstawa, ale w MES za mało. Specyfikacja chroni gospodarza przed aplikacją. Nie rozstrzyga natomiast, czyimi oczami aplikacja patrzy na dane i kto odpowiada za zapis. W OmniMES 5.0 dołożyliśmy więc warstwy po stronie serwera.
 
-![Sześć warstw ochrony w OmniMES między ramką aplikacji a danymi: piaskownica bez allow-same-origin, CSP z connect-src none, ramka pośrednia z frame-src none, widoczność narzędzi, uprawnienia oglądającego i autora, zapis w Claude jako propozycja](/images/post-mcp-apps/mcp-apps-warstwy-pl-v2.png)
+![Sześć warstw ochrony w OmniMES między ramką aplikacji a danymi: piaskownica bez allow-same-origin, CSP z connect-src none, ramka pośrednia z frame-src none, widoczność narzędzi, uprawnienia oglądającego i autora, zapis w Claude jako propozycja](/images/post-mcp-apps/mcp-apps-warstwy-pl-v3.png)
 
 ### Ramka: piaskownica, CSP i ramka pośrednia
 

@@ -173,7 +173,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-energochlonni/cover-energochlonni-pl.png",
+      "coverImage": "/images/post-energochlonni/cover-energochlonni-pl-v2.png",
       "description": "Sejm przyjął 5 listopada poprawki Senatu do ustawy o wsparciu sektorów energochłonnych: 4,8 mld zł na lata 2027–2030, podział proporcjonalny zamiast konkursu i obowiązek zainwestowania co najmniej połowy pomocy w 48 miesięcy. Wyjaśniamy mechanizm, liczymy przykład i podpowiadamy, jakie dane zebrać już teraz.",
       "lang": "pl",
       "publishedAt": "2026-11-09T08:00:00.000Z",
@@ -210,7 +210,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-basal-decyzje/cover-basal-decyzje-en.png",
+      "coverImage": "/images/post-basal-decyzje/cover-basal-decyzje-en-v2.png",
       "description": "Remigiusz Kinas's Basal is a family of open-weight typed-decision models for Polish and English that run on your own server. Using a downtime event in OmniMES, we walk through the request, the cost matrix, deferral to a human and an honest comparison with Jev.",
       "lang": "en",
       "publishedAt": "2026-10-19T08:00:00.000Z",
@@ -247,7 +247,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-basal-decyzje/cover-basal-decyzje-pl.png",
+      "coverImage": "/images/post-basal-decyzje/cover-basal-decyzje-pl-v2.png",
       "description": "Basal Remigiusza Kinasa to otwarte modele typowanych decyzji dla polskiego i angielskiego, uruchamiane na własnym serwerze. Na przykładzie przestoju w OmniMES pokazujemy zapytanie, macierz kosztów, odsyłanie niepewnych przypadków do człowieka i uczciwe porównanie z Jevem.",
       "lang": "pl",
       "publishedAt": "2026-10-19T08:00:00.000Z",
@@ -284,7 +284,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-cra-zglaszanie-podatnosci/cover-cra-zglaszanie-podatnosci-pl.png",
+      "coverImage": "/images/post-cra-zglaszanie-podatnosci/cover-cra-zglaszanie-podatnosci-pl-v2.png",
       "description": "Od 11 września 2026 producent oprogramowania, także systemu MES, ma 24 godziny na wczesne ostrzeżenie o aktywnie wykorzystywanej podatności i 72 godziny na pełne zgłoszenie do CSIRT i ENISA. Wyjaśniamy, kogo obejmuje art. 14 CRA i czego fabryka powinna wymagać od dostawcy.",
       "lang": "pl",
       "publishedAt": "2026-10-05T08:00:00.000Z",
@@ -321,7 +321,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-cra-zglaszanie-podatnosci/cover-cra-zglaszanie-podatnosci-en.png",
+      "coverImage": "/images/post-cra-zglaszanie-podatnosci/cover-cra-zglaszanie-podatnosci-en-v2.png",
       "description": "Since 11 September 2026, software manufacturers, MES vendors included, must send an early warning of an actively exploited vulnerability within 24 hours and a full notification within 72 hours to the CSIRT and ENISA. Who Article 14 of the CRA covers and what factories should ask of their vendor.",
       "lang": "en",
       "publishedAt": "2026-10-05T08:00:00.000Z",
@@ -358,7 +358,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-audyt-eed/cover-audyt-eed-en.png",
+      "coverImage": "/images/post-audyt-eed/cover-audyt-eed-en-v2.png",
       "description": "The EU date for the first energy audit of firms above 10 TJ passed on 11 October 2026, and Poland's bill UC77 is still with the government. What binds a plant today, what the bill changes, and what fresh Eurostat prices say about the cost of waiting.",
       "lang": "en",
       "publishedAt": "2026-10-26T08:00:00.000Z",
@@ -395,7 +395,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-mcp-sterownik/cover-mcp-sterownik-pl-v2.png",
+      "coverImage": "/images/post-mcp-sterownik/cover-mcp-sterownik-pl-v3.png",
       "description": "W 2026 r. serwery MCP dostały Ignition, CODESYS i OPC UA, a Rockwell i Siemens pokazali agentów inżynierskich. Pokazujemy przetestowany serwer MCP dla linii w Pythonie: odczyt z listy tagów, zmiana nastawy dopiero po zatwierdzeniu człowieka i miejsce takiego serwera w architekturze zakładu.",
       "lang": "pl",
       "publishedAt": "2026-11-02T08:00:00.000Z",
@@ -432,7 +432,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-mcp-sterownik/cover-mcp-sterownik-en-v2.png",
+      "coverImage": "/images/post-mcp-sterownik/cover-mcp-sterownik-en-v3.png",
       "description": "In 2026 Ignition, CODESYS and OPC UA gained MCP servers, and Rockwell and Siemens showed engineering agents. Here is a tested MCP server for a production line in Python: reads from a tag allow-list, setpoint changes only after a person approves, and where such a server belongs in a plant.",
       "lang": "en",
       "publishedAt": "2026-11-02T08:00:00.000Z",
@@ -507,7 +507,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-pl-v2.png",
+      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-pl-v3.png",
       "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia w systemie MES sprawiają, że wskaźnik da się obronić przed zarządem.",
       "lang": "pl",
       "publishedAt": "2026-12-07T08:00:00.000Z",
@@ -544,7 +544,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-en-v2.png",
+      "coverImage": "/images/post-oee-zaufanie/cover-oee-zaufanie-en-v3.png",
       "description": "In a study of 884 machines at 23 companies, 79% of machines reported performance of exactly 100%, because 100% was the default value in the measurement system. We look at five sources of inflated OEE, what a decision based on the wrong number costs, and the calculation rules in an MES system that make the figure defensible in front of the board.",
       "lang": "en",
       "publishedAt": "2026-12-07T08:00:00.000Z",
@@ -4834,7 +4834,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-energochlonni/cover-energochlonni-en.png",
+      "coverImage": "/images/post-energochlonni/cover-energochlonni-en-v2.png",
       "description": "On 5 November the Polish Sejm accepted the Senate's amendments to a PLN 4.8bn electricity support scheme for energy-intensive firms in 2027–2030: a proportional split instead of a contest, and a duty to invest at least half the aid within 48 months. How the support is calculated, a worked example, and the data to start collecting now.",
       "lang": "en",
       "publishedAt": "2026-11-09T08:00:00.000Z",
@@ -5462,7 +5462,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-audyt-eed/cover-audyt-eed-pl.png",
+      "coverImage": "/images/post-audyt-eed/cover-audyt-eed-pl-v2.png",
       "description": "11 października 2026 r. minął unijny termin pierwszego audytu energetycznego dla firm powyżej 10 TJ, a polska nowelizacja UC77 wciąż czeka na rząd. Pokazujemy, kogo co obowiązuje dziś, co zmienia projekt i co mówią najnowsze ceny energii z Eurostatu.",
       "lang": "pl",
       "publishedAt": "2026-10-26T08:00:00.000Z",
@@ -5741,7 +5741,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-uns-sparkplug/cover-uns-sparkplug-en.png",
+      "coverImage": "/images/post-uns-sparkplug/cover-uns-sparkplug-en-v2.png",
       "description": "How to build a Unified Namespace on an MQTT broker and Sparkplug B without replacing your controllers: an ISA-95 topic hierarchy, birth and death certificates, data contracts, broker high availability, IT and OT segmentation and a 30-day plan to get started.",
       "lang": "en",
       "publishedAt": "2026-10-12T08:00:00.000Z",
@@ -5778,7 +5778,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-uns-sparkplug/cover-uns-sparkplug-pl.png",
+      "coverImage": "/images/post-uns-sparkplug/cover-uns-sparkplug-pl-v2.png",
       "description": "Jak zbudować Unified Namespace na brokerze MQTT i Sparkplug B bez wymiany sterowników: hierarchia tematów według ISA-95, certyfikaty narodzin i śmierci, kontrakty danych, wysoka dostępność brokera, segmentacja sieci IT i OT oraz plan na pierwsze 30 dni.",
       "lang": "pl",
       "publishedAt": "2026-10-12T08:00:00.000Z",
@@ -6812,7 +6812,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-pl-v2.png",
+      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-pl-v3.png",
       "description": "MCP Apps pozwala serwerowi MCP pokazać w rozmowie z asystentem AI interaktywną aplikację: wykres OEE, tablicę zleceń, kartę SPC. Opisujemy, jak to działa na poziomie protokołu, jakie warstwy ochrony daje specyfikacja, a jakie trzeba dołożyć samemu, gdy w ramce są dane produkcyjne. Przykład: OmniMES 5.0.",
       "lang": "pl",
       "publishedAt": "2026-11-23T08:00:00.000Z",
@@ -6849,7 +6849,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-en-v2.png",
+      "coverImage": "/images/post-mcp-apps/cover-mcp-apps-en-v3.png",
       "description": "MCP Apps lets an MCP server show an interactive app inside a conversation with an AI assistant: an OEE chart, an order board, an SPC chart. We explain how it works at the protocol level, which protections the specification gives you and which ones you have to add yourself when the frame holds production data. Example: OmniMES 5.0.",
       "lang": "en",
       "publishedAt": "2026-11-23T08:00:00.000Z",
@@ -6886,7 +6886,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-hala-3d/cover-hala-3d-pl-v2.png",
+      "coverImage": "/images/post-hala-3d/cover-hala-3d-pl-v3.png",
       "description": "Duzi producenci wydają na cyfrowe bliźniaki setki milionów euro, a w Polsce korzysta z nich 7% firm przemysłowych. Pokazujemy rozwiązanie pośrednie: model 3D hali, na którym MES pokazuje stany maszyn, OEE, zużycie energii i podpowiedzi. Co to daje kierownikowi i zarządowi, ile kosztuje, gdzie są granice i od czego zacząć.",
       "lang": "pl",
       "publishedAt": "2026-11-30T08:00:00.000Z",
@@ -6923,7 +6923,7 @@
         "picture": "/images/1645307189660-I1OD.jpg"
       },
       "collection": "posts",
-      "coverImage": "/images/post-hala-3d/cover-hala-3d-en-v2.png",
+      "coverImage": "/images/post-hala-3d/cover-hala-3d-en-v3.png",
       "description": "Large manufacturers spend hundreds of millions of euros on digital twins, while in Poland only 7% of industrial companies use them. We look at the middle ground: a 3D model of the shop floor on which the MES shows machine states, OEE, energy use and hints. What it gives plant managers and the board, what it costs, where its limits are and how to start.",
       "lang": "en",
       "publishedAt": "2026-11-30T08:00:00.000Z",

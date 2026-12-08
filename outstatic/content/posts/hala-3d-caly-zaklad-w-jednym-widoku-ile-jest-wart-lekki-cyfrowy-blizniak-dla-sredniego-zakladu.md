@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'hala-3d-caly-zaklad-w-jednym-widoku-ile-jest-wart-lekki-cyfrowy-blizniak-dla-sredniego-zakladu'
 description: 'Duzi producenci wydają na cyfrowe bliźniaki setki milionów euro, a w Polsce korzysta z nich 7% firm przemysłowych. Pokazujemy rozwiązanie pośrednie: model 3D hali, na którym MES pokazuje stany maszyn, OEE, zużycie energii i podpowiedzi. Co to daje kierownikowi i zarządowi, ile kosztuje, gdzie są granice i od czego zacząć.'
-coverImage: '/images/post-hala-3d/cover-hala-3d-pl-v2.png'
+coverImage: '/images/post-hala-3d/cover-hala-3d-pl-v3.png'
 lang: 'pl'
 tags: [{"value":"digitalTwin","label":"Digital Twin"},{"value":"smartFactory","label":"Smart Factory"},{"value":"mesSystem","label":"MES System"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-11-30T08:00:00.000Z'
@@ -82,7 +82,7 @@ To nie zastępuje symulacji dyskretnej w specjalistycznym oprogramowaniu. Wystar
 
 Największa obawa przy takich projektach dotyczy modelu: kto go zrobi i ile to potrwa. W OmniMES są dwie drogi.
 
-![Od pliku do hali na żywo w trzech krokach: model z pliku .glb albo od asystenta AI, podpięcie części modelu do maszyn w strukturze OmniMES, widok na żywo ze stanem, OEE, pomiarami i zużyciem mediów](/images/post-hala-3d/hala-3d-kroki-pl-v2.png)
+![Od pliku do hali na żywo w trzech krokach: model z pliku .glb albo od asystenta AI, podpięcie części modelu do maszyn w strukturze OmniMES, widok na żywo ze stanem, OEE, pomiarami i zużyciem mediów](/images/post-hala-3d/hala-3d-kroki-pl-v3.png)
 
 **Plik .glb.** Halę importuje się z pliku glTF 2.0 (do 48 MB) wyeksportowanego z programu CAD, z Blendera albo otrzymanego od producenta maszyn. glTF 2.0 to otwarta norma ISO/IEC 12113:2022, bez opłat licencyjnych, zaprojektowana do szybkiego przesyłania i wczytywania scen 3D (Khronos Group, 2022). Khronos i Alliance for OpenUSD uzgodniły podział ról: OpenUSD do tworzenia scen, glTF do ich dostarczania, także w przeglądarce (Linux Foundation, 2023). Model można też wyeksportować z powrotem do .glb, np. do poprawek w Blenderze.
 

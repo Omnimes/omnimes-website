@@ -6,7 +6,7 @@ author:
   picture: '/images/1645307189660-I1OD.jpg'
 slug: 'oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic'
 description: 'W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia w systemie MES sprawiają, że wskaźnik da się obronić przed zarządem.'
-coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-pl-v2.png'
+coverImage: '/images/post-oee-zaufanie/cover-oee-zaufanie-pl-v3.png'
 lang: 'pl'
 tags: [{"value":"OEE","label":"OEE"},{"value":"productionEfficiency","label":"Production efficiency"},{"value":"mesSystem","label":"MES System"},{"value":"omniMES","label":"OmniMES"}]
 publishedAt: '2026-12-07T08:00:00.000Z'
@@ -41,7 +41,7 @@ Ciekawsze jest to, co kryło się pod średnią:
 - **Wartość 100% była wartością domyślną** w systemie pomiarowym. Autorzy piszą wprost, że nie jest prawdopodobne, by tak duża część maszyn pracowała z pełną sprawnością.
 - **Straty bez przyczyny stanowiły około 19% czasu planowanej produkcji**, czyli ponad połowę całego zarejestrowanego czasu strat. Kategorii strat brakowało albo miały tak słabe opisy, że nie dało się ich przypisać.
 
-![Badanie 884 maszyn z 23 firm: 79% maszyn miało wydajność równą 100%, 90% jakość równą 100%, a straty bez przyczyny stanowiły ponad połowę zarejestrowanego czasu strat](/images/post-oee-zaufanie/badanie-884-maszyn-pl-v2.png)
+![Badanie 884 maszyn z 23 firm: 79% maszyn miało wydajność równą 100%, 90% jakość równą 100%, a straty bez przyczyny stanowiły ponad połowę zarejestrowanego czasu strat](/images/post-oee-zaufanie/badanie-884-maszyn-pl-v3.png)
 
 Wniosek autorów jest istotny dla zarządu. Operatorzy i technicy na hali mogą wiedzieć, co kryje się za stratą bez opisu. Dla osób wyżej w organizacji, które ustalają priorytety i decydują o inwestycjach, duża część potencjału poprawy pozostaje ukryta, gdy przyczyny strat nie są przekazywane dalej (Hedman i in., 2016).
 
