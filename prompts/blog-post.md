@@ -184,6 +184,7 @@ W głównej kopii `omnimes_www` często leżą cudze, niezacommitowane zmiany, a
 2. `node_modules` jako junction: `MSYS_NO_PATHCONV=1 cmd /c mklink /J "C:\wwt_<karta>\node_modules" "<omnimes_www>\node_modules"`. Ścieżka `<omnimes_www>` musi zaczynać się od wielkiego `C:\Users\…`: przy `c:\` Next.js ładuje zdublowane moduły i strona daje błąd „invariant expected layout router to be mounted”.
 3. W worktree: `npm run build` musi przejść; sprawdź w `.next` (albo `npm run start`), że strony wpisu PL i EN, lista bloga i strona główna się renderują.
 4. Commit tylko po ścieżkach, nigdy `git add .`: `git add <pliki> && git commit -m "BO-XXXX: blog — [TYTUŁ PL] (PL i EN), publikacja [DATA]" -- <pliki>`. Hook pre-commit trwa ponad 90 s (limit polecenia co najmniej 280 s).
+4a. **`public/search/search.json` commituj tylko po sprawdzeniu liczby wpisów** (`python -c "import json;print(len(json.load(open('public/search/search.json',encoding='utf8'))))"`): ma być ok. 160 i więcej, nie mniej niż w `origin/main`. Indeks zapisują dwie strony (blog i realizacje, `generateSearchJSON`) i wygrywa ta, która zbuduje się później; 08.12 build dał 6 wpisów (realizacje) i uszkodzony indeks trafił na `main` (fb180bf, naprawione w 52097d3). Gdy liczba spadła, nie commituj tego pliku.
 5. `git push origin HEAD:main` (push na `main` publikuje przez Vercel w około 20 minut).
 6. Junction usuń przed `git worktree remove` (`cmd /c rmdir C:\wwt_<karta>\node_modules`), inaczej przepadnie prawdziwe `node_modules`.
 
