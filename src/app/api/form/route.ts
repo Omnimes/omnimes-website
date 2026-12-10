@@ -2,6 +2,8 @@ import { NextResponse, type NextRequest } from "next/server"
 import nodemailer from "nodemailer"
 import Mail from "nodemailer/lib/mailer"
 
+import { blockedResponse, checkSubmission, logBlocked } from "@/lib/antispam"
+
 // Target: kontaktowy odbiorca formularza. Override przez env SUPPORT_EMAIL,
 // w innym wypadku hardcoded support@omnimes.com.
 const SUPPORT_EMAIL = process.env.SUPPORT_EMAIL || "support@omnimes.com"
@@ -13,7 +15,19 @@ const SMTP_PORT = Number(process.env.SMTP_PORT) || 465
 const SMTP_SECURE = process.env.SMTP_SECURE !== "false" // domyślnie true (port 465)
 
 export async function POST(request: NextRequest) {
-  const { name, lastName, company, email, phone, country, message } = await request.json()
+  let body: Record<string, unknown>
+  try {
+    body = await request.json()
+  } catch {
+    return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 })
+  }
+  // BO-1881: filtr antyspamowy przed jakąkolwiek wysyłką
+  const verdict = checkSubmission(body)
+  if (!verdict.ok) {
+    logBlocked("form", verdict, body)
+    return blockedResponse(verdict, "sent", SUPPORT_EMAIL)
+  }
+  const { name, lastName, company, email, phone, country, message } = body as Record<string, string>
   // BO-1558: obowiązkowe imię, firma, e-mail i wiadomość; nazwisko i telefon opcjonalne
   if (!name || !email || !message || !company) {
     return NextResponse.json(

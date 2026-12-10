@@ -20,6 +20,8 @@ import { useWindowSize } from "usehooks-ts"
 
 import { localizeHref } from "@/lib/localizeHref"
 
+import { HoneypotField, useFormGuard } from "./forms/FormGuard"
+
 import { DangerAlert, SuccessAlert } from "./ui/Alerts"
 
 export type FormData = {
@@ -40,10 +42,15 @@ export const Form = () => {
   const [validPrivacy, setValidPrivacy] = useState<boolean>(false)
   const [privacyConsent, setPrivacyConsent] = useState<boolean>(false)
   const [alert, setAlert] = useState<boolean>(false)
-  const [responseMessage, setResponseMessage] = useState<{ type: string; message: string }>({
+  const [responseMessage, setResponseMessage] = useState<{
+    type: string
+    message: string
+    code?: string
+  }>({
     message: "",
     type: "",
   })
+  const guard = useFormGuard()
   const [formValues, setFormValues] = useState<FormData>({
     name: "",
     lastName: "",
@@ -128,23 +135,28 @@ export const Form = () => {
 
     setIsPending(true)
 
-    const response = await sendEmail(formValues)
+    const response = await sendEmail(formValues, guard.guardFields())
     if (response) {
       setResponseMessage({
         message: response.message,
         type: response.type,
+        code: response.code,
       })
+      // BO-1881: wygasły token — pobierz nowy, kolejne kliknięcie przejdzie
+      if (response.code == "retry") guard.refresh()
 
       if (response.type != "error") {
         clearForm()
       }
 
-      setTimeout(() => {
-        setResponseMessage({
-          message: "",
-          type: "",
-        })
-      }, 5000)
+      if (response.code != "manual") {
+        setTimeout(() => {
+          setResponseMessage({
+            message: "",
+            type: "",
+          })
+        }, 5000)
+      }
     }
 
     setIsPending(false)
@@ -163,7 +175,8 @@ export const Form = () => {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="mx-auto mt-16 max-w-3xl px-4 sm:mt-20 sm:px-0">
+    <form onSubmit={handleSubmit} className="relative mx-auto mt-16 max-w-3xl px-4 sm:mt-20 sm:px-0">
+      <HoneypotField value={guard.honeypot} onChange={guard.setHoneypot} />
       {/* BO-1558: obowiązkowe tylko imię, firma, e-mail i wiadomość; px-4 — bez poziomego
           przewijania na telefonie (przełącznik zgody wychodził 2 px poza ekran) */}
       <div className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
@@ -420,7 +433,16 @@ export const Form = () => {
         <SuccessAlert title={t("SuccessForm")} text={t("SuccessFormMessage")} />
       )}
       {responseMessage.type == "error" && (
-        <DangerAlert title={t("ErrorForm")} text={t("ErrorFormMessage")} />
+        <DangerAlert
+          title={t("ErrorForm")}
+          text={
+            responseMessage.code == "manual"
+              ? t("SpamManualMessage")
+              : responseMessage.code == "retry"
+                ? t("SpamRetryMessage")
+                : t("ErrorFormMessage")
+          }
+        />
       )}
       <div className="mt-10">
         <Button

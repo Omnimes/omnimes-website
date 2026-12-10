@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server"
 import nodemailer from "nodemailer"
 import Mail from "nodemailer/lib/mailer"
 
+import { blockedResponse, checkSubmission, logBlocked } from "@/lib/antispam"
 import demoConfig from "@/config/demoConfig.json"
 import emailTranslations from "@/config/emailTranslations.json" // <<< WAŻNE: import JSON
 
@@ -39,14 +40,6 @@ export async function POST(request: NextRequest) {
     ["pl", "en"].includes(rawLocale) ? rawLocale : "pl"
   ) as SupportedLocale
 
-  console.log("=== DEBUG API DEMO ===")
-  console.log("Received data:", {
-    name,
-    lastName,
-    company,
-    email,
-    locale,
-  })
 
   // --- TRANSLATIONS (z JSON) ---
   // Jeśli TS krzyczy, włącz w tsconfig: "resolveJsonModule": true
@@ -55,6 +48,17 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Błąd konfiguracji tłumaczeń" }, { status: 500 })
   }
   const t = emailTranslations[locale as keyof typeof emailTranslations]
+
+  // --- ANTISPAM (BO-1881) ---
+  const verdict = checkSubmission(body)
+  if (!verdict.ok) {
+    logBlocked("demo", verdict, body)
+    return blockedResponse(
+      verdict,
+      t?.common?.successMessage ?? "Dane dostępowe zostały wysłane na podany adres e-mail",
+      SUPPORT_EMAIL
+    )
+  }
 
   // --- VALIDATION ---
   if (!name || !lastName || !email || !company) {

@@ -8,6 +8,8 @@ import { LuBuilding, LuMail, LuUser } from "react-icons/lu"
 
 import { localizeHref } from "@/lib/localizeHref"
 
+import { HoneypotField, useFormGuard } from "./forms/FormGuard"
+
 import { DangerAlert, SuccessAlert } from "./ui/Alerts"
 
 export type DemoFormData = {
@@ -27,10 +29,15 @@ export const FormDemo = () => {
   const [validMarketing, setValidMarketing] = useState<boolean>(false)
   const [marketingConsent, setMarketingConsent] = useState<boolean>(false)
   const [alert, setAlert] = useState<boolean>(false)
-  const [responseMessage, setResponseMessage] = useState<{ type: string; message: string }>({
+  const [responseMessage, setResponseMessage] = useState<{
+    type: string
+    message: string
+    code?: string
+  }>({
     message: "",
     type: "",
   })
+  const guard = useFormGuard()
   const [formValues, setFormValues] = useState<DemoFormData>({
     name: "",
     lastName: "",
@@ -84,12 +91,15 @@ export const FormDemo = () => {
 
     setIsPending(true)
 
-    const response = await sendDemoEmail({ ...formValues, locale })
+    const response = await sendDemoEmail({ ...formValues, locale }, guard.guardFields())
     if (response) {
       setResponseMessage({
         message: response.message,
         type: response.type,
+        code: response.code,
       })
+      // BO-1881: wygasły token — pobierz nowy, kolejne kliknięcie przejdzie
+      if (response.code == "retry") guard.refresh()
 
       if (response.type != "error") {
         clearForm()
@@ -97,12 +107,14 @@ export const FormDemo = () => {
         setMarketingConsent(false)
       }
 
-      setTimeout(() => {
-        setResponseMessage({
-          message: "",
-          type: "",
-        })
-      }, 5000)
+      if (response.code != "manual") {
+        setTimeout(() => {
+          setResponseMessage({
+            message: "",
+            type: "",
+          })
+        }, 5000)
+      }
     }
 
     setIsPending(false)
@@ -149,7 +161,8 @@ export const FormDemo = () => {
         className="border border-gray-200/50 bg-white/50 backdrop-blur-xl dark:border-gray-700/50 dark:bg-gray-900/50"
       >
         <CardBody className="p-8 sm:p-12">
-          <form className="flex flex-col gap-8" onSubmit={handleSubmit}>
+          <form className="relative flex flex-col gap-8" onSubmit={handleSubmit}>
+            <HoneypotField value={guard.honeypot} onChange={guard.setHoneypot} />
             {/* Form Fields */}
             <div className="space-y-6">
               <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
@@ -338,7 +351,16 @@ export const FormDemo = () => {
               <SuccessAlert title={t("success")} text={responseMessage.message} />
             )}
             {responseMessage.type == "error" && (
-              <DangerAlert title={t("error")} text={t("errorMessage")} />
+              <DangerAlert
+                title={t("error")}
+                text={
+                  responseMessage.code == "manual"
+                    ? t("spamManualMessage")
+                    : responseMessage.code == "retry"
+                      ? t("spamRetryMessage")
+                      : t("errorMessage")
+                }
+              />
             )}
 
             {/* Submit Button */}
