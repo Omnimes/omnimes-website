@@ -28,6 +28,83 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.5.0",
+      name: "OmniMES 5.5",
+      date: "2026-12-12",
+      entries: [
+        {
+          category: "added",
+          scope: "Monitoring: widżet „Karta KPI”",
+          body: "Nowy widżet pokazuje jedną wartość dużą czcionką, pasek z progami i wykres z ostatnich minut — czytelny z daleka na hali, zamiast prędkościomierzy. Karty KPI układają się we własnym rzędzie o równej wysokości.",
+        },
+        {
+          category: "added",
+          scope: "OEE: ręczny wybór sygnału stanu maszyny",
+          body: "W konfiguracji maszyny wskazujesz, który sygnał jest sygnałem stanu. System nie wybiera go już sam (np. po liczbie statusów), a sygnał przypisany do kilku maszyn liczy się w sumach zakładu raz.",
+        },
+        {
+          category: "changed",
+          scope: "Menu boczne: kilka modułów naraz",
+          body: "Kliknięcie nagłówka modułu rozwija albo zwija tylko ten moduł, więc możesz mieć otwartych kilka sekcji jednocześnie. Podgrupy Studia otwierają się niezależnie i nie zamykają przy zmianie ekranu.",
+        },
+        {
+          category: "changed",
+          scope: "Liczniki energii i produkcji: skoki do przeglądu",
+          body: "Skok licznika ponad próg, para odczytów po przerwie i praca po długim postoju mają stan „do przeglądu” i nie wchodzą po cichu do zużycia ani produkcji. Przekładnia licznika jest brana z sygnału na wszystkich ekranach.",
+        },
+        {
+          category: "fixed",
+          scope: "OEE i analizy przestojów jedną regułą",
+          body: "OEE, Awarie, Postoje, Mikroprzestoje, „Energia i stany” i zlecenia dla ERP liczą te same czasy tak samo: ilości i czas planowany z tego samego okresu, brak danych zamiast 0 %, granice okresu (data końcowa bez godziny = cały dzień), zmiany nachodzące na siebie i sygnał wspólny kilku maszyn liczony raz.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: EnPI, taryfy i brak danych",
+          body: "EnPI porównuje z właściwą linią bazową, zużycie z przerwy między odczytami jest rozdzielane na okresy, taryfy mają okres obowiązywania, moc maszyny z kilku sygnałów to ich suma, a brak odczytu jest pokazany jako brak danych, nie 0 kWh. Automatyzacja „koniec miesiąca” uruchamia się w ostatni dzień każdego miesiąca.",
+        },
+        {
+          category: "fixed",
+          scope: "Hala 3D i karta maszyny",
+          body: "Odczyt nie jest już ucinany na 40 000 próbek, liczniki uwzględniają przekładnię, pasek mediów liczy się według OmniEnergy, a symulacja przepływu wskazuje właściwe wąskie gardło przy maszynach równoległych.",
+        },
+        {
+          category: "fixed",
+          scope: "Produkcja, ERP i Trace",
+          body: "Meldunki do ERP wysyłają przyrost ilości z jednostką ERP, pobieranie zleceń porównuje czas w UTC, jednostki i przeliczniki są jawne zamiast zgadywanych. Partie, bilans materiałów, korekta stanu magazynu, etykiety i genealogia liczą ilości i energię partii poprawnie i nie ucinają list po cichu.",
+        },
+        {
+          category: "fixed",
+          scope: "Utrzymanie ruchu",
+          body: "Motogodziny, MTBF i MTTR liczą się z sygnału stanu i zgłoszeń wszystkich maszyn, przegląd kalendarzowy „po terminie” ma jedną regułę, a koniec awarii nie podstawia się sam jako „teraz”.",
+        },
+        {
+          category: "fixed",
+          scope: "Raporty, Dane BI i Redash",
+          body: "Raporty nie sumują wartości o różnych jednostkach i nie ucinają wierszy po cichu (e-mail, PDF, archiwum), czasy w Danych BI i Redashu uwzględniają brzegi okresu, a raport zlecenia w Archiwum ma poprawne etykiety postojów.",
+        },
+        {
+          category: "fixed",
+          scope: "Asystent AI (MCP) i Studio aplikacji",
+          body: "Narzędzia asystenta i Studia podają kategorię stanu z konfiguracji i mówią wprost, gdy lista została skrócona, zamiast zgadywać stan z nazwy albo koloru.",
+        },
+        {
+          category: "fixed",
+          scope: "Zbieranie danych (stream)",
+          body: "Próbki dosłane później z bufora bramki trafiają na swoje miejsce w czasie, a przerwa w danych jest rozpoznawana także wtedy, gdy nadawca zniknął bez komunikatu NDEATH.",
+        },
+        {
+          category: "fixed",
+          scope: "Konfigurator statusów i chatbot dokumentacji",
+          body: "Zakładka „Parametry” w konfiguratorze statusów znowu się wyświetla. Chatbot dokumentacji podaje tylko prawdziwe ścieżki menu i przy pytaniu o raport wskazuje Raporty.",
+        },
+        {
+          category: "security",
+          scope: "Instalator",
+          body: "Asystent AI działa od razu po nowej instalacji (kontener MCP dostaje własny token), losowe hasło panelu EMQX ma zawsze literę i cyfrę, plik .env i katalogi kopii mają zawężone uprawnienia, a instalacja i aktualizacja sprawdzają wolne miejsce na dysku.",
+        },
+      ],
+    },
+    {
       version: "5.4.2",
       date: "2026-12-04",
       entries: [
@@ -1685,6 +1762,83 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.5.0",
+      name: "OmniMES 5.5",
+      date: "2026-12-12",
+      entries: [
+        {
+          category: "added",
+          scope: "Monitoring: “KPI card” widget",
+          body: "A new widget shows a single value in large type, a bar with thresholds and a chart of the last minutes — readable from across the shop floor, instead of gauges. KPI cards sit in their own row with equal height.",
+        },
+        {
+          category: "added",
+          scope: "OEE: manual choice of the machine state signal",
+          body: "In the machine configuration you choose which signal is the state signal. The system no longer picks it by itself (e.g. by the number of statuses), and a signal shared by several machines counts once in plant totals.",
+        },
+        {
+          category: "changed",
+          scope: "Side menu: several modules at once",
+          body: "Clicking a module header expands or collapses only that module, so several sections can stay open at the same time. Studio subgroups open independently and stay open when you change screens.",
+        },
+        {
+          category: "changed",
+          scope: "Energy and production counters: jumps for review",
+          body: "A counter jump above the threshold, a pair of readings after a gap and work after a long standstill are marked “for review” and are not silently added to consumption or production. The counter ratio is taken from the signal on every screen.",
+        },
+        {
+          category: "fixed",
+          scope: "OEE and downtime analyses use one rule",
+          body: "OEE, Failures, Stops, Micro-stops, “Energy and states” and ERP orders now calculate the same times the same way: quantities and planned time from the same period, no data instead of 0 %, period boundaries (an end date without time = the whole day), overlapping shifts, and a signal shared by several machines counted once.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: EnPI, tariffs and missing data",
+          body: "EnPI compares against the correct baseline, consumption over a gap between readings is split across periods, tariffs have a validity period, machine power from several signals is their sum, and a missing reading is shown as no data rather than 0 kWh. The “end of month” automation runs on the last day of every month.",
+        },
+        {
+          category: "fixed",
+          scope: "3D Hall and machine card",
+          body: "Readings are no longer cut at 40,000 samples, counters respect the ratio, the media bar follows OmniEnergy, and the flow simulation points to the right bottleneck with parallel machines.",
+        },
+        {
+          category: "fixed",
+          scope: "Production, ERP and Trace",
+          body: "Reports to ERP send the quantity increment with the ERP unit, order import compares time in UTC, and units and conversion factors are explicit instead of guessed. Lots, material balance, stock count correction, labels and genealogy calculate lot quantities and energy correctly and no longer truncate lists silently.",
+        },
+        {
+          category: "fixed",
+          scope: "Maintenance",
+          body: "Operating hours, MTBF and MTTR are calculated from the state signal and reports of all machines, a calendar inspection “overdue” follows one rule, and a failure end is no longer filled in as “now” by default.",
+        },
+        {
+          category: "fixed",
+          scope: "Reports, BI data and Redash",
+          body: "Reports no longer add up values with different units or silently drop rows (e-mail, PDF, archive), times in BI data and Redash respect period edges, and the order report in the Archive has correct downtime labels.",
+        },
+        {
+          category: "fixed",
+          scope: "AI assistant (MCP) and App Studio",
+          body: "Assistant and Studio tools provide the state category from configuration and say explicitly when a list was shortened, instead of guessing the state from a name or colour.",
+        },
+        {
+          category: "fixed",
+          scope: "Data collection (stream)",
+          body: "Samples sent later from a gateway buffer land at their correct time, and a data gap is detected even when the sender disappears without an NDEATH message.",
+        },
+        {
+          category: "fixed",
+          scope: "Status configurator and documentation chatbot",
+          body: "The “Parameters” tab in the status configurator is shown again. The documentation chatbot gives only real menu paths and points to Reports when asked about a report.",
+        },
+        {
+          category: "security",
+          scope: "Installer",
+          body: "The AI assistant works right after a new installation (the MCP container gets its own token), the random EMQX dashboard password always contains a letter and a digit, the .env file and backup folders have restricted permissions, and installation and update check free disk space.",
+        },
+      ],
+    },
     {
       version: "5.4.2",
       date: "2026-12-04",
