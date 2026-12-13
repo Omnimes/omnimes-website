@@ -22,7 +22,9 @@ import type { WidgetItem } from "@/components/ui/Widget"
 import { locales } from "../../config"
 import { ClientProviders } from "./ClientProviders"
 
-const GTM_ID = "GTM-W8PM5ZPM"
+// BO-1770: GA4 bezpośrednio (gtag.js) zamiast kontenera GTM — kontener ładował piksel Facebooka
+// przed zgodą na cookies, a reklam na Facebooku nie prowadzimy.
+const GA_ID = "G-VEN8NYHV4F"
 
 const space_grotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -212,18 +214,17 @@ gtag('consent', 'default', {
 })();`,
           }}
         />
-        {/* Google Tag Manager — BO-1769: po ustawieniu zgody i dopiero po wyświetleniu strony,
-            żeby nie spowalniał pierwszego ekranu */}
+        {/* Google Analytics 4 (gtag.js) — BO-1769: po ustawieniu zgody i dopiero po wyświetleniu
+            strony, żeby nie spowalniał pierwszego ekranu. BO-1770: bez GTM, więc bez piksela FB. */}
         <script
-          id="gtm"
+          id="ga4"
           dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];
-function load(){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+            __html: `(function(w,d,i){
+function load(){gtag('js',new Date());gtag('config',i);
+var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtag/js?id='+i;d.head.appendChild(j);}
 function later(){(w.requestIdleCallback||function(c){setTimeout(c,1)})(load,{timeout:2000});}
 if(d.readyState==='complete'){later();}else{w.addEventListener('load',later,{once:true});}
-})(window,document,'script','dataLayer','${GTM_ID}');`,
+})(window,document,'${GA_ID}');`,
           }}
         />
         {/* Schema.org — rendered on the server, so crawlers see it without JS */}
@@ -281,16 +282,6 @@ if(d.readyState==='complete'){later();}else{w.addEventListener('load',later,{onc
         />
       </head>
       <body className="relative h-full min-h-screen overflow-x-hidden" suppressHydrationWarning>
-        {/* GTM noscript */}
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-            title="Google Tag Manager"
-          />
-        </noscript>
         <ClientProviders locale={locale} messages={messages} widgetItems={widgetItems}>
           {children}
         </ClientProviders>
