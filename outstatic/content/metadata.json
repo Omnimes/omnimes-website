@@ -500,6 +500,80 @@
       "__outstatic": {
         "commit": "pending",
         "hash": "0",
+        "path": "outstatic/content/posts/mtbf-i-mttr-w-systemie-mes-skad-brac-czas-awarii-i-naprawy.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-mtbf-mttr/cover-mtbf-mttr-pl.png",
+      "description": "Duży zakład traci średnio 27 godzin miesięcznie na nieplanowane przestoje, a pojedynczy przestój trwa dziś dłużej niż w 2019 r. (Siemens, 2024). Pokazujemy, jak system MES liczy MTBF i MTTR z sygnału stanu maszyny i zgłoszeń utrzymania ruchu, w których miejscach te wskaźniki się rozjeżdżają i od czego zacząć porządkowanie danych.",
+      "lang": "pl",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "slug": "mtbf-i-mttr-w-systemie-mes-skad-brac-czas-awarii-i-naprawy",
+      "status": "published",
+      "tags": [
+        {
+          "value": "maintenance",
+          "label": "Maintenance"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "MTBF i MTTR w systemie MES: skąd brać czas awarii i naprawy, żeby utrzymanie ruchu planowało na faktach"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/mtbf-and-mttr-in-a-mes-system-where-failure-and-repair-times-should-come-from.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-mtbf-mttr/cover-mtbf-mttr-en.png",
+      "description": "A large plant loses 27 hours a month to unplanned downtime on average, and each stop now takes longer to fix than in 2019 (Siemens, 2024). How a MES system calculates MTBF and MTTR from the machine state signal and maintenance requests, where the two metrics go wrong, and where to start cleaning up the data.",
+      "lang": "en",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "slug": "mtbf-and-mttr-in-a-mes-system-where-failure-and-repair-times-should-come-from",
+      "status": "published",
+      "tags": [
+        {
+          "value": "maintenance",
+          "label": "Maintenance"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "MTBF and MTTR in your MES system: where failure and repair times should come from, so maintenance plans on facts"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
         "path": "outstatic/content/posts/oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic.md"
       },
       "author": {
