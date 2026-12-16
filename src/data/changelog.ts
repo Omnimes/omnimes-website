@@ -28,6 +28,48 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.6.0",
+      name: "OmniMES 5.6",
+      date: "2026-12-16",
+      entries: [
+        {
+          category: "changed",
+          scope: "Menu boczne: czytelniejszy układ",
+          body: "Nad tytułem ekranu widać ścieżkę sekcja / ekran, nagłówki modułów mają ikonę, a bieżący ekran jest wyróżniony i menu samo przewija się do niego. Kolor główny jest dobrze widoczny w motywie jasnym i ciemnym, a aplikacje Studia mają tytuł z nazwy w menu.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: szybszy rachunek taryfy",
+          body: "Rachunek za pełny miesiąc z porównaniem liczy się kilka razy szybciej (na danych demo ok. 19 s zamiast ok. 99 s), a seria dobowa licznika — ok. 20 s zamiast 47 s. Liczby są takie same jak dotąd. W czasie liczenia ekran pokazuje licznik sekund i prawdziwy czas oczekiwania zamiast „kilka sekund”.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: e-maile automatyzacji w języku odbiorcy",
+          body: "E-maile z automatyzacji (ZWE, WEE, porównanie ZWE) przychodzą w języku konta odbiorcy — po polsku albo po angielsku — razem z dopiskiem o nieuwzględnionej korekcie licznika.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: przeliczanie migawek po korekcie licznika",
+          body: "Przycisk „Przelicz ponownie” pojawia się także przy znaczniku korekty licznika. Zapis formularza edycji EnLB przelicza linię bazową z kopią, odświeża zależne migawki WEE i zostawia wpis w Dzienniku zdarzeń. Migawka zapisana bez informacji o regułach liczenia ma stan „Aktualność nieznana” z przyciskiem przeliczenia.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: lista ZWE i e-mail ZWE",
+          body: "Załącznik CSV e-maila ZWE liczy kolumnę „Znaczące” tą samą regułą co treść e-maila i migawka. Okno „Szczegóły” na liście ZWE pokazuje rangę, udział i oznaczenie „znaczący” z zapisanej migawki, brak wartości jako „—” zamiast 0, a liczby z separatorem tysięcy i przecinkiem dziesiętnym.",
+        },
+        {
+          category: "fixed",
+          scope: "Migawki WEE: daty, częstotliwość i nazwy",
+          body: "W oknie „Generuj migawkę WEE” (Własny zakres) data ma format dd/mm/rr, a koniec dnia 23:59 liczy się jak 23:59:59 — ponowne generowanie daje ten sam wynik. Szczegóły migawki pokazują przetłumaczoną częstotliwość, a ekran Korekty liczników używa nazw WEE i EnLB jak w menu.",
+        },
+        {
+          category: "fixed",
+          scope: "Integracja ERP: zmiana prognozy zlecenia",
+          body: "Zmiana prognozy zlecenia zapisana w tej samej sekundzie co meldunek „Opóźnienie zlecenia” nie jest już pomijana w meldunkach do ERP.",
+        },
+      ],
+    },
+    {
       version: "5.5.0",
       name: "OmniMES 5.5",
       date: "2026-12-12",
@@ -1762,6 +1804,48 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.6.0",
+      name: "OmniMES 5.6",
+      date: "2026-12-16",
+      entries: [
+        {
+          category: "changed",
+          scope: "Side menu: clearer layout",
+          body: "The section / screen path is shown above the screen title, module headers have an icon, and the current screen is highlighted with the menu scrolling to it automatically. The primary colour is clearly visible in both light and dark themes, and Studio apps take their title from their menu name.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: faster tariff bill",
+          body: "A full-month bill with comparison is calculated several times faster (about 19 s instead of about 99 s on demo data), and a daily meter series takes about 20 s instead of 47 s. The numbers are exactly the same as before. While calculating, the screen shows a seconds counter and the real waiting time instead of “a few seconds”.",
+        },
+        {
+          category: "changed",
+          scope: "OmniEnergy: automation e-mails in the recipient's language",
+          body: "Automation e-mails (SEU, EnPI, SEU comparison) are sent in the language of the recipient's account — Polish or English — including the note about a meter correction not yet included.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: recalculating snapshots after a meter correction",
+          body: "The “Recalculate” button now also appears next to the meter correction marker. Saving the EnB edit form recalculates the baseline with a backup, refreshes dependent EnPI snapshots and leaves an entry in the Audit log. A snapshot saved without information about its calculation rules shows the state “Up-to-dateness unknown” with a recalculate button.",
+        },
+        {
+          category: "fixed",
+          scope: "OmniEnergy: SEU list and SEU e-mail",
+          body: "The CSV attachment of the SEU e-mail calculates the “Significant” column with the same rule as the e-mail body and the snapshot. The “Details” window on the SEU list shows rank, share and the “significant” flag from the saved snapshot, a missing value as “—” instead of 0, and numbers with thousands separators.",
+        },
+        {
+          category: "fixed",
+          scope: "EnPI snapshots: dates, frequency and names",
+          body: "In the “Generate EnPI snapshot” window (Custom range) the date uses the dd/mm/yy format and the end of day 23:59 counts as 23:59:59 — regenerating gives the same result. Snapshot details show a translated frequency, and the Meter corrections screen uses the EnPI and EnB names from the menu.",
+        },
+        {
+          category: "fixed",
+          scope: "ERP integration: order forecast change",
+          body: "An order forecast change saved in the same second as the “Order delayed” report is no longer skipped in reports sent to ERP.",
+        },
+      ],
+    },
     {
       version: "5.5.0",
       name: "OmniMES 5.5",
