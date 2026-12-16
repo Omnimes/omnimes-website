@@ -440,7 +440,14 @@
           "title": "Doskonalenie",
           "description": "Działania korygujące i plany działań z weryfikacją oszczędności zamykają cykl PDCA."
         }
-      ]
+      ],
+      "partner": {
+        "badge": "Partner wdrożeniowy",
+        "title": "ISO 50001 wdrażane przez EffenPRO",
+        "body": "EffenPRO specjalizuje się w kompleksowym wdrażaniu i utrzymaniu systemów zarządzania energią zgodnych z ISO 50001, audytach energetycznych oraz optymalizacji efektywności energetycznej przedsiębiorstw.",
+        "cta": "Poznaj ofertę EffenPRO",
+        "href": "https://effenpro.com/oferta/iso-50001"
+      }
     },
     "tech": {
       "sectionTitle": "Technika w skrócie",

@@ -395,6 +395,35 @@ export default async function OmniEnergyPage({ params }: { params: Promise<{ loc
               </li>
             ))}
           </ol>
+
+          {/* BO-1935: implementation partner for ISO 50001 (reciprocal with EffenPRO's offer page) */}
+          <aside className="mx-auto mt-10 flex max-w-6xl flex-col gap-6 rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm md:flex-row md:items-center md:justify-between md:p-8 dark:border-emerald-700/60 dark:bg-neutral-900/80">
+            <div className="flex items-start gap-4">
+              <span className="hidden size-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white sm:flex">
+                <Icon d={ICONS.check} />
+              </span>
+              <div>
+                <p className="mb-1 text-sm font-semibold uppercase tracking-wide text-emerald-700 dark:text-emerald-400">
+                  {t("iso50001.partner.badge")}
+                </p>
+                <h3 className="mb-2 text-xl font-bold text-gray-900 md:text-2xl dark:text-neutral-100">
+                  {t("iso50001.partner.title")}
+                </h3>
+                <p className="max-w-3xl text-gray-600 dark:text-neutral-400">
+                  {t("iso50001.partner.body")}
+                </p>
+              </div>
+            </div>
+            <a
+              href={t("iso50001.partner.href")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-gradient-to-r from-emerald-600 to-teal-500 px-7 py-3.5 font-bold text-white transition-transform duration-300 hover:scale-105 hover:shadow-lg md:self-center"
+            >
+              {t("iso50001.partner.cta")}
+              <Icon d="M17 8l4 4m0 0l-4 4m4-4H3" className="size-5" />
+            </a>
+          </aside>
         </div>
       </section>
 

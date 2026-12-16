@@ -442,7 +442,14 @@
           "title": "Improvement",
           "description": "Corrective actions and action plans with savings verification close the PDCA cycle."
         }
-      ]
+      ],
+      "partner": {
+        "badge": "Implementation partner",
+        "title": "ISO 50001 implemented by EffenPRO",
+        "body": "EffenPRO specialises in end-to-end implementation and maintenance of ISO 50001 energy management systems, energy audits and improving the energy efficiency of companies.",
+        "cta": "Explore EffenPRO's services (in Polish)",
+        "href": "https://effenpro.com/oferta/iso-50001"
+      }
     },
     "tech": {
       "sectionTitle": "The technology in brief",
