@@ -119,7 +119,7 @@ Ta kalkulacja jest celowo ostrożna. Nie zakłada, że zakład przestanie mieć 
 4. **Oznaczcie pomiary zużycia mediów.** Bez tego nie będzie rankingu odbiorców energii.
 5. **Postawcie ekran w hali.** Po miesiącu porównajcie czas reakcji na awarie i zużycie energii poza produkcją z miesiącem sprzed wdrożenia.
 
-Jak zbudować model, pokazuje film szkoleniowy [A12 · Hala 3D: jak powstaje model zakładu](https://www.youtube.com/watch?v=H7urL2GmkcU). Codzienną pracę z Halą 3D pokazuje [B2 · Planogram i Hala 3D: zakład w jednym spojrzeniu](https://www.youtube.com/watch?v=WTNAJM9G-GQ). Hala 3D jest częścią OmniMES, a zmiany w kolejnych wersjach są na [liście zmian](/pl/lista-zmian).
+Jak zbudować model, pokazuje film szkoleniowy [A12 · Hala 3D: jak powstaje model zakładu](https://www.youtube.com/watch?v=H7urL2GmkcU). Codzienną pracę z Halą 3D pokazuje [B2 · Planogram i Hala 3D: zakład w jednym spojrzeniu](https://www.youtube.com/watch?v=0NncEpaOS4g). Hala 3D jest częścią OmniMES, a zmiany w kolejnych wersjach są na [liście zmian](/pl/lista-zmian).
 
 ## Źródła
 
