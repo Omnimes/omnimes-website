@@ -500,6 +500,80 @@
       "__outstatic": {
         "commit": "pending",
         "hash": "0",
+        "path": "outstatic/content/posts/liczniki-energii-w-systemie-mes-skoki-przekladnie-i-przerwy-w-danych.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-liczniki-energii/cover-liczniki-energii-pl.png",
+      "description": "Przekładnik wpisany jako 400:5 zamiast 800:5 zaniża zużycie o połowę (TESCO, 2018), a przerwa w odczytach wraca jako jeden wielki skok. Pokazujemy, jak system MES powinien sprawdzać dane z liczników energii, zanim trafią do kosztów zleceń, EnPI i raportów, i od czego zacząć porządek.",
+      "lang": "pl",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "slug": "liczniki-energii-w-systemie-mes-skoki-przekladnie-i-przerwy-w-danych",
+      "status": "published",
+      "tags": [
+        {
+          "value": "omniEnergy",
+          "label": "OmniEnergy"
+        },
+        {
+          "value": "ems",
+          "label": "EMS"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "Liczniki energii w systemie MES: skoki, przekładnie i przerwy w danych. Skąd się biorą fałszywe kilowatogodziny"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/energy-meters-in-a-mes-system-spikes-ct-ratios-and-data-gaps.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-liczniki-energii/cover-liczniki-energii-en.png",
+      "description": "A current transformer entered as 400:5 instead of 800:5 halves the recorded usage (TESCO, 2018), and a gap in readings comes back as one huge spike. How a MES system should check energy meter data before it reaches order costs, EnPIs and reports, and where to start cleaning it up.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "slug": "energy-meters-in-a-mes-system-spikes-ct-ratios-and-data-gaps",
+      "status": "published",
+      "tags": [
+        {
+          "value": "omniEnergy",
+          "label": "OmniEnergy"
+        },
+        {
+          "value": "ems",
+          "label": "EMS"
+        },
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "Energy meters in your MES system: spikes, CT ratios and data gaps. Where false kilowatt-hours come from"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
         "path": "outstatic/content/posts/mtbf-i-mttr-w-systemie-mes-skad-brac-czas-awarii-i-naprawy.md"
       },
       "author": {
