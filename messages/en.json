@@ -796,8 +796,7 @@
     "pause": "Pause animation",
     "play": "Resume animation",
     "bookDemo": "Book a presentation (30 min)",
-    "bookDemoAria": "Book a 30-minute OmniMES presentation – contact form",
-    "tryDemoLink": "or see the demo"
+    "bookDemoAria": "Book a 30-minute OmniMES presentation – contact form"
   },
   "Benefits": {
     "title": "What changes in the plant after deploying OmniMES",

@@ -13,44 +13,42 @@ export const Hero = () => {
   // Lista funkcji
   const features = ["heroFeature1", "heroFeature2", "heroFeature3"]
 
-  // BO-1557: „Umów prezentację” główny, „Uruchom w chmurze” drugi, demo jako link
+  // BO-1557: „Umów prezentację” główny; BO-1994: „Uruchom w chmurze” i „Zobacz demo” tej samej wielkości
   const cta = (dir: string) => (
-    <>
-      <div className={`mt-8 flex gap-3 ${dir}`}>
-        <Link
-          href="/contact"
-          className="shadow-primary-600/30 hover:shadow-primary-600/40 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg transition duration-300 hover:shadow-xl hover:brightness-110 sm:w-auto"
-          aria-label={t("bookDemoAria")}
-        >
-          {t("bookDemo")}
-        </Link>
-        <Link
-          href="https://cloud.omnimes.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10 sm:w-auto"
-          aria-label={t("contactSalesAria")}
-          title={t("contactSales")}
-        >
-          {t("contactSales")}
-          <svg className="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-            />
-          </svg>
-        </Link>
-      </div>
+    <div className={`mt-8 flex flex-wrap gap-3 ${dir}`}>
+      <Link
+        href="/contact"
+        className="shadow-primary-600/30 hover:shadow-primary-600/40 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-tr from-[#FF1CF7] to-[#b249f8] px-5 py-3 text-base font-semibold text-white shadow-lg transition duration-300 hover:shadow-xl hover:brightness-110 sm:w-auto"
+        aria-label={t("bookDemoAria")}
+      >
+        {t("bookDemo")}
+      </Link>
+      <Link
+        href="https://cloud.omnimes.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10 sm:w-auto"
+        aria-label={t("contactSalesAria")}
+        title={t("contactSales")}
+      >
+        {t("contactSales")}
+        <svg className="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth="2"
+            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+          />
+        </svg>
+      </Link>
       <Link
         href="/demo"
-        className="mt-3 inline-block text-sm font-semibold text-gray-300 underline-offset-4 hover:text-white hover:underline"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-base font-semibold text-white backdrop-blur transition duration-300 hover:border-white/50 hover:bg-white/10 sm:w-auto"
         aria-label={t("tryDemoAria")}
       >
-        {t("tryDemoLink")} →
+        {t("tryDemo")}
       </Link>
-    </>
+    </div>
   )
 
   return (
