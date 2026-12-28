@@ -28,6 +28,98 @@ export const roadmap: Record<"pl" | "en", UpcomingFeature[]> = {
 export const changelog: Record<"pl" | "en", Release[]> = {
   pl: [
     {
+      version: "5.7.0",
+      name: "OmniMES 5.7",
+      date: "2026-12-28",
+      entries: [
+        {
+          category: "added",
+          scope: "Produkcja: kroki operacji w marszrucie",
+          body: "Operację zlecenia można podzielić na kroki. Operator potwierdza je w panelu przyciskiem „Zrobione” albo mierzy ich czas (start, pauza, koniec), a raport czasów kroków porównuje czasy z normą. Krok potwierdzony bez pomiaru nie dostaje zmyślonego czasu.",
+        },
+        {
+          category: "added",
+          scope: "Produkcja: linia taktowana",
+          body: "Dla linii ustawiasz kolejność stanowisk i czas taktu. Panel operatora pokazuje pasek taktu i przejście wyrobu na następne stanowisko, osobny ekran całą linię na żywo, a raport taktu czasy i wąskie gardło. Funkcję włącza się ręcznie i nie wpływa na OEE.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy: wykres przepływu w Rozkładzie zużycia",
+          body: "Rozkład zużycia można obejrzeć jako tabelę albo wykres przepływu: według struktury zakładu lub drzewa liczników. Straty są podpisane, a brak danych nigdy nie jest pokazany jako 0.",
+        },
+        {
+          category: "added",
+          scope: "Zgłoszenia operatora przy maszynie",
+          body: "Awaria, usterka i przezbrojenie zgłoszone przez operatora są widoczne na kafelku Monitoringu, w Planogramie, Hali 3D i w Zdarzeniach maszyn, z filtrem i kolumnami w eksporcie CSV. OEE i czas pracy liczą się bez zmian.",
+        },
+        {
+          category: "added",
+          scope: "Konfigurator statusów: kategoria „Nie dotyczy”",
+          body: "Parametr, który nie opisuje stanu maszyny, można oznaczyć jako „Nie dotyczy”. Pole nie świeci się wtedy na czerwono, a wynik liczenia jest taki sam jak przy pustej kategorii.",
+        },
+        {
+          category: "changed",
+          scope: "OEE: przestoje, przezbrojenia i postoje planowane osobno",
+          body: "Licznik w zakładce Przestoje rozdziela przestoje, przezbrojenia i postoje planowane, więc zgadza się z MTBF i MTTR. OEE policzone z mniej niż godziny czasu planowanego ma notkę z tym czasem.",
+        },
+        {
+          category: "changed",
+          scope: "Utrzymanie ruchu: MTBF i MTTR tylko z awarii, które zatrzymały maszynę",
+          body: "Awaria, przy której maszyna według sygnału pracowała, nie wchodzi do MTBF i MTTR i jest liczona osobno. Wskaźniki mogą się przez to zmienić także za wcześniejsze okresy. Raporty i wskaźniki mają filtr parku.",
+        },
+        {
+          category: "changed",
+          scope: "Magazyn: wartość bez stanów ujemnych",
+          body: "Wartość szacunkowa pomija pozycje ze stanem ujemnym i mówi, ile ich jest i na jaką kwotę. Gdy suma partii przekracza stan materiału, magazyn i panel operatora pokazują ostrzeżenie.",
+        },
+        {
+          category: "changed",
+          scope: "Dane nieaktualne widoczne na pierwszy rzut oka",
+          body: "Gdy sygnał traci łączność, wartości widżetów i podstatusów w Monitoringu szarzeją, wykres trendu kończy się na ostatniej potwierdzonej wartości, a maszyna jest w legendzie tylko jako „Dane nieaktualne”.",
+        },
+        {
+          category: "changed",
+          scope: "Liczby w formacie języka",
+          body: "Wykresy, tabele i eksporty zapisują liczby według języka interfejsu: przecinek po polsku, kropka po angielsku.",
+        },
+        {
+          category: "changed",
+          scope: "Konfiguracja i konta: jaśniejsze nazwy",
+          body: "Ekran „Kopia zapasowa” ma nazwę zgodną z działaniem: „Eksport i import konfiguracji”. Lista użytkowników pokazuje ostatnie logowanie, a „Wiele partii naraz” ustawisz już przy dodawaniu linii i maszyny.",
+        },
+        {
+          category: "fixed",
+          scope: "Pomiary: zdarzenia na wykresie i porównanie maszyn",
+          body: "Zdarzenia pojawiają się pod wykresem także wtedy, gdy stan zaczął się przed wybranym okresem, a przerwa w danych jest pokazana jako luka. Do porównania można wybrać tylko maszyny z tym samym parametrem.",
+        },
+        {
+          category: "fixed",
+          scope: "Integracje ERP: jeden przelicznik jednostek",
+          body: "Zlecenie, partia i pozycja BOM z ERP przeliczają jednostkę według tej samej reguły z listy jednostek integracji.",
+        },
+        {
+          category: "fixed",
+          scope: "Sygnały i statusy",
+          body: "Po ponownym dodaniu statusów Monitoring od razu pokazuje ostatnią wartość sygnału. Wykrywanie sygnałów nie zgaduje już typu danych z nazwy, a edycja statusu nie pozwala zapisać maszyny z innego parku lub linii.",
+        },
+        {
+          category: "fixed",
+          scope: "Konta MQTT i połączenia asystentów AI przy HTTPS",
+          body: "Ekran Konta MQTT i konfiguracja asystenta AI działają także za reverse proxy. Gdy dostawca wycofa model AI, komunikat mówi to wprost i pozwala sprawdzić połączenie.",
+        },
+        {
+          category: "fixed",
+          scope: "Planogram, Hala 3D i Panel główny",
+          body: "„Dodaj wszystkie maszyny ze strzałkami” łączy maszyny w kolejności z Monitoringu, karta maszyny w Hali 3D podaje prawdziwy czas postoju i miejsce brakującego ustawienia, a wykresy Top 10 mają właściwe proporcje.",
+        },
+        {
+          category: "security",
+          scope: "Instalator",
+          body: "Nowa instalacja nie ma wspólnego hasła bazy: instalator losuje je i zatrzymuje się z komunikatem, jeśli to się nie uda. Status po świeżej instalacji odróżnia brak licencji od błędu.",
+        },
+      ],
+    },
+    {
       version: "5.6.0",
       name: "OmniMES 5.6",
       date: "2026-12-16",
@@ -1804,6 +1896,98 @@ export const changelog: Record<"pl" | "en", Release[]> = {
     },
   ],
   en: [
+    {
+      version: "5.7.0",
+      name: "OmniMES 5.7",
+      date: "2026-12-28",
+      entries: [
+        {
+          category: "added",
+          scope: "Production: operation steps in the routing",
+          body: "An order operation can be split into steps. The operator confirms them in the panel with “Done” or measures their time (start, pause, end), and the step time report compares the times with the standard. A step confirmed without a measurement never gets an invented time.",
+        },
+        {
+          category: "added",
+          scope: "Production: takt line",
+          body: "For a line you set the order of stations and the takt time. The operator panel shows a takt bar and the move of the product to the next station, a separate screen shows the whole line live, and the takt report shows times and the bottleneck. The feature is switched on manually and does not affect OEE.",
+        },
+        {
+          category: "added",
+          scope: "OmniEnergy: flow chart in Consumption breakdown",
+          body: "Consumption breakdown can be viewed as a table or a flow chart: by plant structure or by the meter tree. Losses are labelled and missing data is never shown as 0.",
+        },
+        {
+          category: "added",
+          scope: "Operator reports shown at the machine",
+          body: "A breakdown, fault or changeover reported by the operator is visible on the Monitoring tile, in the Planogram, the 3D Hall and Machine events, with a filter and columns in the CSV export. OEE and working time are calculated as before.",
+        },
+        {
+          category: "added",
+          scope: "Status configurator: “Not applicable” category",
+          body: "A parameter that does not describe the machine state can be marked as “Not applicable”. The field is then no longer highlighted in red, and the calculation result is the same as with an empty category.",
+        },
+        {
+          category: "changed",
+          scope: "OEE: downtimes, changeovers and planned stops counted separately",
+          body: "The counter on the Downtimes tab separates downtimes, changeovers and planned stops, so it matches MTBF and MTTR. OEE calculated from less than one hour of planned time carries a note with that time.",
+        },
+        {
+          category: "changed",
+          scope: "Maintenance: MTBF and MTTR only from breakdowns that stopped the machine",
+          body: "A breakdown during which the machine kept running according to its signal is excluded from MTBF and MTTR and counted separately. The indicators may therefore change for earlier periods as well. Reports and indicators have a park filter.",
+        },
+        {
+          category: "changed",
+          scope: "Warehouse: value without negative stock",
+          body: "The estimated value skips items with negative stock and states how many there are and for what amount. When the sum of lots exceeds the material stock, the warehouse and the operator panel show a warning.",
+        },
+        {
+          category: "changed",
+          scope: "Out-of-date data visible at a glance",
+          body: "When a signal loses its connection, widget and sub-status values in Monitoring turn grey, the trend chart ends at the last confirmed value, and the machine appears in the legend only as “Data out of date”.",
+        },
+        {
+          category: "changed",
+          scope: "Numbers in the format of the language",
+          body: "Charts, tables and exports write numbers according to the interface language: a decimal comma in Polish, a decimal point in English.",
+        },
+        {
+          category: "changed",
+          scope: "Configuration and accounts: clearer names",
+          body: "The “Backup” screen is now named after what it does: “Configuration export and import”. The user list shows the last login, and “Multiple lots at once” can be set already when adding a line or a machine.",
+        },
+        {
+          category: "fixed",
+          scope: "Measurements: events on the chart and machine comparison",
+          body: "Events appear under the chart also when the state began before the selected period, and a break in the data is shown as a gap. Only machines with the same parameter can be selected for comparison.",
+        },
+        {
+          category: "fixed",
+          scope: "ERP integrations: one unit conversion rule",
+          body: "An order, a lot and a BOM item from ERP convert units by the same rule from the integration’s unit list.",
+        },
+        {
+          category: "fixed",
+          scope: "Signals and statuses",
+          body: "After statuses are added again, Monitoring immediately shows the last signal value. Signal detection no longer guesses the data type from the name, and status editing does not allow saving a machine from a different park or line.",
+        },
+        {
+          category: "fixed",
+          scope: "MQTT accounts and AI assistant connections over HTTPS",
+          body: "The MQTT accounts screen and the AI assistant configuration also work behind a reverse proxy. When a provider retires an AI model, the message says so and lets you check the connection.",
+        },
+        {
+          category: "fixed",
+          scope: "Planogram, 3D Hall and Dashboard",
+          body: "“Add all machines with arrows” connects machines in the order used in Monitoring, the machine card in the 3D Hall gives the real stop time and the place of the missing setting, and the Top 10 charts have correct proportions.",
+        },
+        {
+          category: "security",
+          scope: "Installer",
+          body: "A new installation has no shared database password: the installer generates it and stops with a message if that fails. The status after a fresh installation distinguishes a missing licence from an error.",
+        },
+      ],
+    },
     {
       version: "5.6.0",
       name: "OmniMES 5.6",
