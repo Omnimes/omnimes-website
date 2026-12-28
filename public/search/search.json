@@ -1,5 +1,47 @@
 [
   {
+    "title": "Connecting ERP to your MES system: units, increments and due dates. Where parts go missing between plan and shop floor",
+    "slug": "connecting-erp-to-a-mes-system-units-increments-and-due-dates",
+    "description": "ERP software runs in 57.6% of EU manufacturers and 41.3% of Polish ones (Eurostat, 2025), but on its own it cannot see the shop floor. How to connect ERP to a MES system so that units, quantities and due dates agree, what goes wrong most often, and where to start.",
+    "lang": "en",
+    "tags": "MES System, Production efficiency, OmniMES"
+  },
+  {
+    "title": "Integracja ERP z systemem MES: jednostki, przyrosty i terminy. Gdzie giną sztuki między planem a halą",
+    "slug": "integracja-erp-z-systemem-mes-jednostki-przyrosty-i-terminy",
+    "description": "ERP ma 41,3% firm produkcyjnych w Polsce, a w całej UE 57,6% (Eurostat, 2025). Sam ERP nie wie jednak, co dzieje się na hali. Pokazujemy, jak połączyć go z systemem MES, żeby zgadzały się jednostki, ilości i terminy zleceń, i od czego zacząć.",
+    "lang": "pl",
+    "tags": "MES System, Production efficiency, OmniMES"
+  },
+  {
+    "title": "Liczniki energii w systemie MES: skoki, przekładnie i przerwy w danych. Skąd się biorą fałszywe kilowatogodziny",
+    "slug": "liczniki-energii-w-systemie-mes-skoki-przekladnie-i-przerwy-w-danych",
+    "description": "Przekładnik wpisany jako 400:5 zamiast 800:5 zaniża zużycie o połowę (TESCO, 2018), a przerwa w odczytach wraca jako jeden wielki skok. Pokazujemy, jak system MES powinien sprawdzać dane z liczników energii, zanim trafią do kosztów zleceń, EnPI i raportów, i od czego zacząć porządek.",
+    "lang": "pl",
+    "tags": "OmniEnergy, EMS, MES System, OmniMES"
+  },
+  {
+    "title": "Energy meters in your MES system: spikes, CT ratios and data gaps. Where false kilowatt-hours come from",
+    "slug": "energy-meters-in-a-mes-system-spikes-ct-ratios-and-data-gaps",
+    "description": "A current transformer entered as 400:5 instead of 800:5 halves the recorded usage (TESCO, 2018), and a gap in readings comes back as one huge spike. How a MES system should check energy meter data before it reaches order costs, EnPIs and reports, and where to start cleaning it up.",
+    "lang": "en",
+    "tags": "OmniEnergy, EMS, MES System, OmniMES"
+  },
+  {
+    "title": "MTBF i MTTR w systemie MES: skąd brać czas awarii i naprawy, żeby utrzymanie ruchu planowało na faktach",
+    "slug": "mtbf-i-mttr-w-systemie-mes-skad-brac-czas-awarii-i-naprawy",
+    "description": "Duży zakład traci średnio 27 godzin miesięcznie na nieplanowane przestoje, a pojedynczy przestój trwa dziś dłużej niż w 2019 r. (Siemens, 2024). Pokazujemy, jak system MES liczy MTBF i MTTR z sygnału stanu maszyny i zgłoszeń utrzymania ruchu, w których miejscach te wskaźniki się rozjeżdżają i od czego zacząć porządkowanie danych.",
+    "lang": "pl",
+    "tags": "Maintenance, Production efficiency, MES System, OmniMES"
+  },
+  {
+    "title": "MTBF and MTTR in your MES system: where failure and repair times should come from, so maintenance plans on facts",
+    "slug": "mtbf-and-mttr-in-a-mes-system-where-failure-and-repair-times-should-come-from",
+    "description": "A large plant loses 27 hours a month to unplanned downtime on average, and each stop now takes longer to fix than in 2019 (Siemens, 2024). How a MES system calculates MTBF and MTTR from the machine state signal and maintenance requests, where the two metrics go wrong, and where to start cleaning up the data.",
+    "lang": "en",
+    "tags": "Maintenance, Production efficiency, MES System, OmniMES"
+  },
+  {
     "title": "OEE w systemie MES: liczba, na której można podejmować decyzje. Skąd biorą się zawyżone wskaźniki i jak je naprawić",
     "slug": "oee-na-ktorym-mozna-podejmowac-decyzje-skad-biora-sie-zawyzone-wskazniki-i-jak-je-naprawic",
     "description": "W badaniu 884 maszyn z 23 firm 79% maszyn miało wydajność równą dokładnie 100%, bo tyle wynosiła wartość domyślna w systemie pomiarowym. Opisujemy pięć źródeł zawyżonego OEE, ile kosztuje decyzja podjęta na złej liczbie i jakie zasady liczenia w systemie MES sprawiają, że wskaźnik da się obronić przed zarządem.",

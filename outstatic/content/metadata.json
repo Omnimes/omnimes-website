@@ -277,6 +277,39 @@
       "__outstatic": {
         "commit": "pending",
         "hash": "0",
+        "path": "outstatic/content/posts/connecting-erp-to-a-mes-system-units-increments-and-due-dates.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-integracja-erp-mes/cover-integracja-erp-mes-en.png",
+      "description": "ERP software runs in 57.6% of EU manufacturers and 41.3% of Polish ones (Eurostat, 2025), but on its own it cannot see the shop floor. How to connect ERP to a MES system so that units, quantities and due dates agree, what goes wrong most often, and where to start.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "slug": "connecting-erp-to-a-mes-system-units-increments-and-due-dates",
+      "status": "published",
+      "tags": [
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "Connecting ERP to your MES system: units, increments and due dates. Where parts go missing between plan and shop floor"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
         "path": "outstatic/content/posts/cyber-resilience-act-24-godziny-na-zgloszenie-podatnosci-co-to-zmienia-dla-mes-i-fabryki.md"
       },
       "author": {
@@ -383,6 +416,39 @@
         }
       ],
       "title": "The EU energy audit deadline has passed, Poland's law has not: what a plant above 10 TJ should do now"
+    },
+    {
+      "__outstatic": {
+        "commit": "pending",
+        "hash": "0",
+        "path": "outstatic/content/posts/integracja-erp-z-systemem-mes-jednostki-przyrosty-i-terminy.md"
+      },
+      "author": {
+        "name": "Martin Szerment",
+        "picture": "/images/1645307189660-I1OD.jpg"
+      },
+      "collection": "posts",
+      "coverImage": "/images/post-integracja-erp-mes/cover-integracja-erp-mes-pl.png",
+      "description": "ERP ma 41,3% firm produkcyjnych w Polsce, a w całej UE 57,6% (Eurostat, 2025). Sam ERP nie wie jednak, co dzieje się na hali. Pokazujemy, jak połączyć go z systemem MES, żeby zgadzały się jednostki, ilości i terminy zleceń, i od czego zacząć.",
+      "lang": "pl",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "slug": "integracja-erp-z-systemem-mes-jednostki-przyrosty-i-terminy",
+      "status": "published",
+      "tags": [
+        {
+          "value": "mesSystem",
+          "label": "MES System"
+        },
+        {
+          "value": "productionEfficiency",
+          "label": "Production efficiency"
+        },
+        {
+          "value": "omniMES",
+          "label": "OmniMES"
+        }
+      ],
+      "title": "Integracja ERP z systemem MES: jednostki, przyrosty i terminy. Gdzie giną sztuki między planem a halą"
     },
     {
       "__outstatic": {
